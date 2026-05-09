@@ -1,0 +1,2054 @@
+fileFormatVersion: 2
+guid: cbe687c4cf5d9254eb51b0d3944d76f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5589776449924237420
+    second: 03_Tanzania_Main_text_0
+  - first:
+      213: -2322112126036283807
+    second: 03_Tanzania_Main_text_1
+  - first:
+      213: 6840626516218524770
+    second: 03_Tanzania_Main_text_2
+  - first:
+      213: -6010358069003122967
+    second: 03_Tanzania_Main_text_3
+  - first:
+      213: 2368075057585203920
+    second: 03_Tanzania_Main_text_4
+  - first:
+      213: 2126461770608982592
+    second: 03_Tanzania_Main_text_5
+  - first:
+      213: -1836446615084113559
+    second: 03_Tanzania_Main_text_6
+  - first:
+      213: -2356549483827757675
+    second: 03_Tanzania_Main_text_7
+  - first:
+      213: -4405661427066344585
+    second: 03_Tanzania_Main_text_8
+  - first:
+      213: -604826381353879058
+    second: 03_Tanzania_Main_text_9
+  - first:
+      213: 8333875648521102758
+    second: 03_Tanzania_Main_text_10
+  - first:
+      213: -6675172144666292410
+    second: 03_Tanzania_Main_text_11
+  - first:
+      213: 4959342208100452527
+    second: 03_Tanzania_Main_text_12
+  - first:
+      213: -3566378731865951686
+    second: 03_Tanzania_Main_text_13
+  - first:
+      213: -8677294103235728991
+    second: 03_Tanzania_Main_text_14
+  - first:
+      213: 7684768613832252308
+    second: 03_Tanzania_Main_text_15
+  - first:
+      213: 6209771380658167688
+    second: 03_Tanzania_Main_text_16
+  - first:
+      213: 5248318907915240299
+    second: 03_Tanzania_Main_text_17
+  - first:
+      213: 1898717702781165180
+    second: 03_Tanzania_Main_text_18
+  - first:
+      213: -946540804920054971
+    second: 03_Tanzania_Main_text_19
+  - first:
+      213: 6347106166950138717
+    second: 03_Tanzania_Main_text_20
+  - first:
+      213: -389539971663936102
+    second: 03_Tanzania_Main_text_21
+  - first:
+      213: -8280520715212847060
+    second: 03_Tanzania_Main_text_22
+  - first:
+      213: -963401992317475913
+    second: 03_Tanzania_Main_text_23
+  - first:
+      213: 4570531849803617419
+    second: 03_Tanzania_Main_text_24
+  - first:
+      213: 286545304964516597
+    second: 03_Tanzania_Main_text_25
+  - first:
+      213: 675215665352401118
+    second: 03_Tanzania_Main_text_26
+  - first:
+      213: 7710211566340979839
+    second: 03_Tanzania_Main_text_27
+  - first:
+      213: 8591296154243739125
+    second: 03_Tanzania_Main_text_28
+  - first:
+      213: 4439574151306279860
+    second: 03_Tanzania_Main_text_29
+  - first:
+      213: 4925201202154628677
+    second: 03_Tanzania_Main_text_30
+  - first:
+      213: 6437108511526995274
+    second: 03_Tanzania_Main_text_31
+  - first:
+      213: 1357884027006667281
+    second: 03_Tanzania_Main_text_32
+  - first:
+      213: -426169706020034184
+    second: 03_Tanzania_Main_text_33
+  - first:
+      213: 9182729217500254843
+    second: 03_Tanzania_Main_text_34
+  - first:
+      213: 2231506329708442295
+    second: 03_Tanzania_Main_text_35
+  - first:
+      213: -4433122720878834298
+    second: 03_Tanzania_Main_text_36
+  - first:
+      213: -1732797969749646130
+    second: 03_Tanzania_Main_text_37
+  - first:
+      213: 509465726828112775
+    second: 03_Tanzania_Main_text_38
+  - first:
+      213: 7083031039217400713
+    second: 03_Tanzania_Main_text_39
+  - first:
+      213: 5218573570800862382
+    second: 03_Tanzania_Main_text_40
+  - first:
+      213: 6856942486379255605
+    second: 03_Tanzania_Main_text_41
+  - first:
+      213: 6362375815976915008
+    second: 03_Tanzania_Main_text_42
+  - first:
+      213: -8276516341988731152
+    second: 03_Tanzania_Main_text_43
+  - first:
+      213: 796160274737459489
+    second: 03_Tanzania_Main_text_44
+  - first:
+      213: -2546319963507975784
+    second: 03_Tanzania_Main_text_45
+  - first:
+      213: 5547740572833832675
+    second: 03_Tanzania_Main_text_46
+  - first:
+      213: 8342994643964253373
+    second: 03_Tanzania_Main_text_47
+  - first:
+      213: 5598567227172463787
+    second: 03_Tanzania_Main_text_48
+  - first:
+      213: 4350142373928808591
+    second: 03_Tanzania_Main_text_49
+  - first:
+      213: 7002708875966413337
+    second: 03_Tanzania_Main_text_50
+  - first:
+      213: 3584366140650117480
+    second: 03_Tanzania_Main_text_51
+  - first:
+      213: 6450898616666807739
+    second: 03_Tanzania_Main_text_52
+  - first:
+      213: -1552014164263497048
+    second: 03_Tanzania_Main_text_53
+  - first:
+      213: -7047723835898604340
+    second: 03_Tanzania_Main_text_54
+  - first:
+      213: -6239702135099197251
+    second: 03_Tanzania_Main_text_55
+  - first:
+      213: -1924030109832914820
+    second: 03_Tanzania_Main_text_56
+  - first:
+      213: -4110134172699253549
+    second: 03_Tanzania_Main_text_57
+  - first:
+      213: 2163468042673691962
+    second: 03_Tanzania_Main_text_58
+  - first:
+      213: -9030861949204121905
+    second: 03_Tanzania_Main_text_59
+  - first:
+      213: -7259291617476130702
+    second: 03_Tanzania_Main_text_60
+  - first:
+      213: 151790077439609293
+    second: 03_Tanzania_Main_text_61
+  - first:
+      213: 2983540690497704148
+    second: 03_Tanzania_Main_text_62
+  - first:
+      213: -3003177329599723716
+    second: 03_Tanzania_Main_text_63
+  - first:
+      213: -6729227866917113837
+    second: 03_Tanzania_Main_text_64
+  - first:
+      213: 1055432679171013299
+    second: 03_Tanzania_Main_text_65
+  - first:
+      213: 1728281287224106003
+    second: 03_Tanzania_Main_text_66
+  - first:
+      213: 1969912288734980198
+    second: 03_Tanzania_Main_text_67
+  - first:
+      213: -978004070042544366
+    second: 03_Tanzania_Main_text_68
+  - first:
+      213: 1839385933310989014
+    second: 03_Tanzania_Main_text_69
+  - first:
+      213: 261924968505749359
+    second: 03_Tanzania_Main_text_70
+  - first:
+      213: -7282355360396666732
+    second: 03_Tanzania_Main_text_71
+  - first:
+      213: -6615154197601348163
+    second: 03_Tanzania_Main_text_72
+  - first:
+      213: -6611832770691879832
+    second: 03_Tanzania_Main_text_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_0
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 338
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497fb684fef1d62b0800000000000000
+      internalID: -5589776449924237420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_1
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eeafe035336cfd0800000000000000
+      internalID: -2322112126036283807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_2
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 338
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264b254c299ceee50800000000000000
+      internalID: 6840626516218524770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_3
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 338
+        width: 89
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e68a243e2be69ca0800000000000000
+      internalID: -6010358069003122967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_4
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da24d0e7b71dd020800000000000000
+      internalID: 2368075057585203920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_5
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 338
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ab891c6b5b28d10800000000000000
+      internalID: 2126461770608982592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_6
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96161f29881a386e0800000000000000
+      internalID: -1836446615084113559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_7
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59df0d0eabadb4fd0800000000000000
+      internalID: -2356549483827757675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_8
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 338
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77be1173642fbd2c0800000000000000
+      internalID: -4405661427066344585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9fd945c993b97f0800000000000000
+      internalID: -604826381353879058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_10
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 338
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5e0606fbfd7a370800000000000000
+      internalID: 8333875648521102758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_11
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 338
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f459e0d460d53a0800000000000000
+      internalID: -6675172144666292410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_12
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 338
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8cd69667f13d440800000000000000
+      internalID: 4959342208100452527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_13
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a323f98507da18ec0800000000000000
+      internalID: -3566378731865951686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_14
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 338
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9ea05ccfe049780800000000000000
+      internalID: -8677294103235728991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_15
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 338
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bda80b658c5aa60800000000000000
+      internalID: 7684768613832252308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_16
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 338
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f54808b2a8d2650800000000000000
+      internalID: 6209771380658167688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 338
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63014e6d36c5d840800000000000000
+      internalID: 5248318907915240299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_18
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 311
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e540bd0b9995a10800000000000000
+      internalID: 1898717702781165180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_19
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be35527263dd2f0800000000000000
+      internalID: -946540804920054971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_20
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 311
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5311c03e63751850800000000000000
+      internalID: 6347106166950138717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_21
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 311
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95c72ba573189af0800000000000000
+      internalID: -389539971663936102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_22
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 311
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c288976184ea51d80800000000000000
+      internalID: -8280520715212847060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_23
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 311
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b363080efe41a2f0800000000000000
+      internalID: -963401992317475913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_24
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 311
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84572e608acd6f30800000000000000
+      internalID: 4570531849803617419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_25
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa477acf630af300800000000000000
+      internalID: 286545304964516597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_26
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 311
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0eb18f119de5900800000000000000
+      internalID: 675215665352401118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_27
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 311
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cbcd2b19c200b60800000000000000
+      internalID: 7710211566340979839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_28
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fda0e9655a6a3770800000000000000
+      internalID: 8591296154243739125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_29
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbfd923b298c9d30800000000000000
+      internalID: 4439574151306279860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_30
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 311
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546e0c50664d95440800000000000000
+      internalID: 4925201202154628677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_31
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 311
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45c5320614355950800000000000000
+      internalID: 6437108511526995274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_32
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ac8e3045c28d210800000000000000
+      internalID: 1357884027006667281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_33
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 311
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879a4aa09e0f51af0800000000000000
+      internalID: -426169706020034184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_34
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 311
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7214b5329b9f6f70800000000000000
+      internalID: 9182729217500254843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_35
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2be401f27e7fe10800000000000000
+      internalID: 2231506329708442295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_36
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dcd408f526a72c0800000000000000
+      internalID: -4433122720878834298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_37
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 311
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4ed816d6dd3f7e0800000000000000
+      internalID: -1732797969749646130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_38
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 311
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b63d8116cf11700800000000000000
+      internalID: 509465726828112775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_39
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b7e91e33bfb4260800000000000000
+      internalID: 7083031039217400713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_40
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 306
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4c3d173091c6840800000000000000
+      internalID: 5218573570800862382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_41
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5375be99cd0c82f50800000000000000
+      internalID: 6856942486379255605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_42
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 311
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04017d66813bb4850800000000000000
+      internalID: 6362375815976915008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_43
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 311
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6db02ec38e32d80800000000000000
+      internalID: -8276516341988731152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_44
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121f0083d878c0b00800000000000000
+      internalID: 796160274737459489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_45
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 306
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8991f92fb77a9acd0800000000000000
+      internalID: -2546319963507975784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_46
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 311
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee58c568a88dfc40800000000000000
+      internalID: 5547740572833832675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_47
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4d974fc6548c370800000000000000
+      internalID: 8342994643964253373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_48
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 311
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba422ca0b3b12bd40800000000000000
+      internalID: 5598567227172463787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_49
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80b668e07fce5c30800000000000000
+      internalID: 4350142373928808591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_50
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91af379ee9e9e2160800000000000000
+      internalID: 7002708875966413337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_51
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 311
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869536e930a3eb130800000000000000
+      internalID: 3584366140650117480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_52
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 311
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbddb701d12368950800000000000000
+      internalID: 6450898616666807739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_53
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 311
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a213bc2753267ae0800000000000000
+      internalID: -1552014164263497048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_54
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 311
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4d53ef284713e90800000000000000
+      internalID: -7047723835898604340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_55
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db87a2da7ff1869a0800000000000000
+      internalID: -6239702135099197251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_56
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 311
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78d04e1fc87c45e0800000000000000
+      internalID: -1924030109832914820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_57
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 311
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d421111fbed5f6c0800000000000000
+      internalID: -4110134172699253549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_58
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 311
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d9976e8be260e10800000000000000
+      internalID: 2163468042673691962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_59
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6b81e97eeeba280800000000000000
+      internalID: -9030861949204121905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_60
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 311
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2784d5b3cb0d14b90800000000000000
+      internalID: -7259291617476130702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_61
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9873e65444b1200800000000000000
+      internalID: 151790077439609293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_62
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d01a06537aa76920800000000000000
+      internalID: 2983540690497704148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_63
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 311
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37c3b751229256d0800000000000000
+      internalID: -3003177329599723716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_64
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 311
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310feb378eafc92a0800000000000000
+      internalID: -6729227866917113837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_65
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 311
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bab3560e66a5ae00800000000000000
+      internalID: 1055432679171013299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_66
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 311
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c92f48ca61cf710800000000000000
+      internalID: 1728281287224106003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_67
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668a9b02ac8865b10800000000000000
+      internalID: 1969912288734980198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_68
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 311
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2175a30ea7e6d62f0800000000000000
+      internalID: -978004070042544366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_69
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 311
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d21ad7c2cfc68910800000000000000
+      internalID: 1839385933310989014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_70
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 311
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f27910f5b82a300800000000000000
+      internalID: 261924968505749359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_71
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 311
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498156f1260efea90800000000000000
+      internalID: -7282355360396666732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_72
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 311
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5998d4e404234a0800000000000000
+      internalID: -6615154197601348163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Tanzania_Main_text_73
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 311
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86caf94402d0e34a0800000000000000
+      internalID: -6611832770691879832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_Tanzania_Main_text_0: -5589776449924237420
+      03_Tanzania_Main_text_1: -2322112126036283807
+      03_Tanzania_Main_text_10: 8333875648521102758
+      03_Tanzania_Main_text_11: -6675172144666292410
+      03_Tanzania_Main_text_12: 4959342208100452527
+      03_Tanzania_Main_text_13: -3566378731865951686
+      03_Tanzania_Main_text_14: -8677294103235728991
+      03_Tanzania_Main_text_15: 7684768613832252308
+      03_Tanzania_Main_text_16: 6209771380658167688
+      03_Tanzania_Main_text_17: 5248318907915240299
+      03_Tanzania_Main_text_18: 1898717702781165180
+      03_Tanzania_Main_text_19: -946540804920054971
+      03_Tanzania_Main_text_2: 6840626516218524770
+      03_Tanzania_Main_text_20: 6347106166950138717
+      03_Tanzania_Main_text_21: -389539971663936102
+      03_Tanzania_Main_text_22: -8280520715212847060
+      03_Tanzania_Main_text_23: -963401992317475913
+      03_Tanzania_Main_text_24: 4570531849803617419
+      03_Tanzania_Main_text_25: 286545304964516597
+      03_Tanzania_Main_text_26: 675215665352401118
+      03_Tanzania_Main_text_27: 7710211566340979839
+      03_Tanzania_Main_text_28: 8591296154243739125
+      03_Tanzania_Main_text_29: 4439574151306279860
+      03_Tanzania_Main_text_3: -6010358069003122967
+      03_Tanzania_Main_text_30: 4925201202154628677
+      03_Tanzania_Main_text_31: 6437108511526995274
+      03_Tanzania_Main_text_32: 1357884027006667281
+      03_Tanzania_Main_text_33: -426169706020034184
+      03_Tanzania_Main_text_34: 9182729217500254843
+      03_Tanzania_Main_text_35: 2231506329708442295
+      03_Tanzania_Main_text_36: -4433122720878834298
+      03_Tanzania_Main_text_37: -1732797969749646130
+      03_Tanzania_Main_text_38: 509465726828112775
+      03_Tanzania_Main_text_39: 7083031039217400713
+      03_Tanzania_Main_text_4: 2368075057585203920
+      03_Tanzania_Main_text_40: 5218573570800862382
+      03_Tanzania_Main_text_41: 6856942486379255605
+      03_Tanzania_Main_text_42: 6362375815976915008
+      03_Tanzania_Main_text_43: -8276516341988731152
+      03_Tanzania_Main_text_44: 796160274737459489
+      03_Tanzania_Main_text_45: -2546319963507975784
+      03_Tanzania_Main_text_46: 5547740572833832675
+      03_Tanzania_Main_text_47: 8342994643964253373
+      03_Tanzania_Main_text_48: 5598567227172463787
+      03_Tanzania_Main_text_49: 4350142373928808591
+      03_Tanzania_Main_text_5: 2126461770608982592
+      03_Tanzania_Main_text_50: 7002708875966413337
+      03_Tanzania_Main_text_51: 3584366140650117480
+      03_Tanzania_Main_text_52: 6450898616666807739
+      03_Tanzania_Main_text_53: -1552014164263497048
+      03_Tanzania_Main_text_54: -7047723835898604340
+      03_Tanzania_Main_text_55: -6239702135099197251
+      03_Tanzania_Main_text_56: -1924030109832914820
+      03_Tanzania_Main_text_57: -4110134172699253549
+      03_Tanzania_Main_text_58: 2163468042673691962
+      03_Tanzania_Main_text_59: -9030861949204121905
+      03_Tanzania_Main_text_6: -1836446615084113559
+      03_Tanzania_Main_text_60: -7259291617476130702
+      03_Tanzania_Main_text_61: 151790077439609293
+      03_Tanzania_Main_text_62: 2983540690497704148
+      03_Tanzania_Main_text_63: -3003177329599723716
+      03_Tanzania_Main_text_64: -6729227866917113837
+      03_Tanzania_Main_text_65: 1055432679171013299
+      03_Tanzania_Main_text_66: 1728281287224106003
+      03_Tanzania_Main_text_67: 1969912288734980198
+      03_Tanzania_Main_text_68: -978004070042544366
+      03_Tanzania_Main_text_69: 1839385933310989014
+      03_Tanzania_Main_text_7: -2356549483827757675
+      03_Tanzania_Main_text_70: 261924968505749359
+      03_Tanzania_Main_text_71: -7282355360396666732
+      03_Tanzania_Main_text_72: -6615154197601348163
+      03_Tanzania_Main_text_73: -6611832770691879832
+      03_Tanzania_Main_text_8: -4405661427066344585
+      03_Tanzania_Main_text_9: -604826381353879058
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

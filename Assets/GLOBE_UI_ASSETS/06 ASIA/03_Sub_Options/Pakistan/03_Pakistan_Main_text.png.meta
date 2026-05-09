@@ -1,0 +1,3952 @@
+fileFormatVersion: 2
+guid: ef638e2407c0dea4f8f1e1c043655c7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7424903474086768573
+    second: 03_Pakistan_Main_text_0
+  - first:
+      213: 7954508985552892519
+    second: 03_Pakistan_Main_text_1
+  - first:
+      213: 732571916698291842
+    second: 03_Pakistan_Main_text_2
+  - first:
+      213: 3240488711190510376
+    second: 03_Pakistan_Main_text_3
+  - first:
+      213: -4623444167574135087
+    second: 03_Pakistan_Main_text_4
+  - first:
+      213: 3074956841578480690
+    second: 03_Pakistan_Main_text_5
+  - first:
+      213: -966664906451366193
+    second: 03_Pakistan_Main_text_6
+  - first:
+      213: -39407948446342038
+    second: 03_Pakistan_Main_text_7
+  - first:
+      213: 8872336201024976955
+    second: 03_Pakistan_Main_text_8
+  - first:
+      213: 5545485113638804337
+    second: 03_Pakistan_Main_text_9
+  - first:
+      213: 7793190026011177182
+    second: 03_Pakistan_Main_text_10
+  - first:
+      213: -7863180067667380492
+    second: 03_Pakistan_Main_text_11
+  - first:
+      213: 1596560484628064979
+    second: 03_Pakistan_Main_text_12
+  - first:
+      213: -8382476307901036804
+    second: 03_Pakistan_Main_text_13
+  - first:
+      213: 5215692033562597013
+    second: 03_Pakistan_Main_text_14
+  - first:
+      213: 5923503715057033167
+    second: 03_Pakistan_Main_text_15
+  - first:
+      213: -2486299818931492609
+    second: 03_Pakistan_Main_text_16
+  - first:
+      213: -4831564735619350465
+    second: 03_Pakistan_Main_text_17
+  - first:
+      213: -6402504955933067360
+    second: 03_Pakistan_Main_text_18
+  - first:
+      213: 2256312124652449645
+    second: 03_Pakistan_Main_text_19
+  - first:
+      213: -5182984503261166389
+    second: 03_Pakistan_Main_text_20
+  - first:
+      213: -2436393460909156918
+    second: 03_Pakistan_Main_text_21
+  - first:
+      213: -5895945938382083625
+    second: 03_Pakistan_Main_text_22
+  - first:
+      213: -682185042070831865
+    second: 03_Pakistan_Main_text_23
+  - first:
+      213: -3195517862300601275
+    second: 03_Pakistan_Main_text_24
+  - first:
+      213: -1143558805157231853
+    second: 03_Pakistan_Main_text_25
+  - first:
+      213: -7818512610801769979
+    second: 03_Pakistan_Main_text_26
+  - first:
+      213: -5415370127021125926
+    second: 03_Pakistan_Main_text_27
+  - first:
+      213: -8758202309996912311
+    second: 03_Pakistan_Main_text_28
+  - first:
+      213: 3451114551186763118
+    second: 03_Pakistan_Main_text_29
+  - first:
+      213: 3547093118157020023
+    second: 03_Pakistan_Main_text_30
+  - first:
+      213: -1121354060893338520
+    second: 03_Pakistan_Main_text_31
+  - first:
+      213: 8438828834740992699
+    second: 03_Pakistan_Main_text_32
+  - first:
+      213: -7160916848036129316
+    second: 03_Pakistan_Main_text_33
+  - first:
+      213: 1035929520803361511
+    second: 03_Pakistan_Main_text_34
+  - first:
+      213: 1264867158095470629
+    second: 03_Pakistan_Main_text_35
+  - first:
+      213: 5249523459008492441
+    second: 03_Pakistan_Main_text_36
+  - first:
+      213: 3059525066614724150
+    second: 03_Pakistan_Main_text_37
+  - first:
+      213: -8908417487946049166
+    second: 03_Pakistan_Main_text_38
+  - first:
+      213: -4264654371055413286
+    second: 03_Pakistan_Main_text_39
+  - first:
+      213: -4077883751786225548
+    second: 03_Pakistan_Main_text_40
+  - first:
+      213: -3450952156103081164
+    second: 03_Pakistan_Main_text_41
+  - first:
+      213: 2354381671070826143
+    second: 03_Pakistan_Main_text_42
+  - first:
+      213: -2374789328737230233
+    second: 03_Pakistan_Main_text_43
+  - first:
+      213: -455832367811179613
+    second: 03_Pakistan_Main_text_44
+  - first:
+      213: 6711429786639399634
+    second: 03_Pakistan_Main_text_45
+  - first:
+      213: -1339125753360494455
+    second: 03_Pakistan_Main_text_46
+  - first:
+      213: -904530426596139894
+    second: 03_Pakistan_Main_text_47
+  - first:
+      213: 7714341043796147524
+    second: 03_Pakistan_Main_text_48
+  - first:
+      213: -8779934385285652728
+    second: 03_Pakistan_Main_text_49
+  - first:
+      213: 3229122665014641381
+    second: 03_Pakistan_Main_text_50
+  - first:
+      213: -243928316262952765
+    second: 03_Pakistan_Main_text_51
+  - first:
+      213: -6555596903965617613
+    second: 03_Pakistan_Main_text_52
+  - first:
+      213: -3393303573740653187
+    second: 03_Pakistan_Main_text_53
+  - first:
+      213: -7129021927219110687
+    second: 03_Pakistan_Main_text_54
+  - first:
+      213: 4329331167366395425
+    second: 03_Pakistan_Main_text_55
+  - first:
+      213: 7623174292308324236
+    second: 03_Pakistan_Main_text_56
+  - first:
+      213: 647339024366294012
+    second: 03_Pakistan_Main_text_57
+  - first:
+      213: -6496942709409929631
+    second: 03_Pakistan_Main_text_58
+  - first:
+      213: 8887771386255631268
+    second: 03_Pakistan_Main_text_59
+  - first:
+      213: -7267438573177688749
+    second: 03_Pakistan_Main_text_60
+  - first:
+      213: -8681265747128123788
+    second: 03_Pakistan_Main_text_61
+  - first:
+      213: 5155160631144080629
+    second: 03_Pakistan_Main_text_62
+  - first:
+      213: 8849732126671952367
+    second: 03_Pakistan_Main_text_63
+  - first:
+      213: 3979324386723130514
+    second: 03_Pakistan_Main_text_64
+  - first:
+      213: 4704027902342017057
+    second: 03_Pakistan_Main_text_65
+  - first:
+      213: -1287007309624145208
+    second: 03_Pakistan_Main_text_66
+  - first:
+      213: -1200850496757019801
+    second: 03_Pakistan_Main_text_67
+  - first:
+      213: -3954755308348751102
+    second: 03_Pakistan_Main_text_68
+  - first:
+      213: 5778722434768441440
+    second: 03_Pakistan_Main_text_69
+  - first:
+      213: 6766987374509066577
+    second: 03_Pakistan_Main_text_70
+  - first:
+      213: -8201058644775679482
+    second: 03_Pakistan_Main_text_71
+  - first:
+      213: -2204998090083980579
+    second: 03_Pakistan_Main_text_72
+  - first:
+      213: -295889931476425612
+    second: 03_Pakistan_Main_text_73
+  - first:
+      213: 7612011809809849993
+    second: 03_Pakistan_Main_text_74
+  - first:
+      213: 5416702569992766124
+    second: 03_Pakistan_Main_text_75
+  - first:
+      213: -3986644028864511588
+    second: 03_Pakistan_Main_text_76
+  - first:
+      213: 1388797302746424358
+    second: 03_Pakistan_Main_text_77
+  - first:
+      213: 6710026966360533835
+    second: 03_Pakistan_Main_text_78
+  - first:
+      213: 6903189645546289844
+    second: 03_Pakistan_Main_text_79
+  - first:
+      213: -5525942558956195463
+    second: 03_Pakistan_Main_text_80
+  - first:
+      213: 4758092899276400330
+    second: 03_Pakistan_Main_text_81
+  - first:
+      213: -6882512975892019183
+    second: 03_Pakistan_Main_text_82
+  - first:
+      213: -2587281145359469854
+    second: 03_Pakistan_Main_text_83
+  - first:
+      213: -947504037046591603
+    second: 03_Pakistan_Main_text_84
+  - first:
+      213: -2292752155465679881
+    second: 03_Pakistan_Main_text_85
+  - first:
+      213: -7925908064785953321
+    second: 03_Pakistan_Main_text_86
+  - first:
+      213: 264190263729446466
+    second: 03_Pakistan_Main_text_87
+  - first:
+      213: 2352216744310778991
+    second: 03_Pakistan_Main_text_88
+  - first:
+      213: 479358380258935267
+    second: 03_Pakistan_Main_text_89
+  - first:
+      213: -1086518300584311678
+    second: 03_Pakistan_Main_text_90
+  - first:
+      213: 4304228555049579588
+    second: 03_Pakistan_Main_text_91
+  - first:
+      213: 4745600978835255987
+    second: 03_Pakistan_Main_text_92
+  - first:
+      213: -4875486987944351111
+    second: 03_Pakistan_Main_text_93
+  - first:
+      213: -5903393401285458881
+    second: 03_Pakistan_Main_text_94
+  - first:
+      213: -1854095457023172958
+    second: 03_Pakistan_Main_text_95
+  - first:
+      213: 485758725491351723
+    second: 03_Pakistan_Main_text_96
+  - first:
+      213: -4333392944549742596
+    second: 03_Pakistan_Main_text_97
+  - first:
+      213: 1633398583172124464
+    second: 03_Pakistan_Main_text_98
+  - first:
+      213: 902788372734935886
+    second: 03_Pakistan_Main_text_99
+  - first:
+      213: -6382150626670720806
+    second: 03_Pakistan_Main_text_100
+  - first:
+      213: -1886492547263150784
+    second: 03_Pakistan_Main_text_101
+  - first:
+      213: -2672394204361639000
+    second: 03_Pakistan_Main_text_102
+  - first:
+      213: -2998894534195952385
+    second: 03_Pakistan_Main_text_103
+  - first:
+      213: 2273478213403305307
+    second: 03_Pakistan_Main_text_104
+  - first:
+      213: 5121117896425526884
+    second: 03_Pakistan_Main_text_105
+  - first:
+      213: -2657644844453536884
+    second: 03_Pakistan_Main_text_106
+  - first:
+      213: -9008333980536151093
+    second: 03_Pakistan_Main_text_107
+  - first:
+      213: 3923478395244428579
+    second: 03_Pakistan_Main_text_108
+  - first:
+      213: 1927351020141836851
+    second: 03_Pakistan_Main_text_109
+  - first:
+      213: 8772571595779918006
+    second: 03_Pakistan_Main_text_110
+  - first:
+      213: 4255058571423456664
+    second: 03_Pakistan_Main_text_111
+  - first:
+      213: -950442797501683660
+    second: 03_Pakistan_Main_text_112
+  - first:
+      213: 6323750472471128484
+    second: 03_Pakistan_Main_text_113
+  - first:
+      213: -3672088812694443485
+    second: 03_Pakistan_Main_text_114
+  - first:
+      213: -6887270425057283537
+    second: 03_Pakistan_Main_text_115
+  - first:
+      213: 3975707959534564618
+    second: 03_Pakistan_Main_text_116
+  - first:
+      213: 4126957934308368176
+    second: 03_Pakistan_Main_text_117
+  - first:
+      213: -3385059012203770763
+    second: 03_Pakistan_Main_text_118
+  - first:
+      213: 8789748242056140598
+    second: 03_Pakistan_Main_text_119
+  - first:
+      213: -5138116004290888239
+    second: 03_Pakistan_Main_text_120
+  - first:
+      213: -3574855142498198893
+    second: 03_Pakistan_Main_text_121
+  - first:
+      213: 116014788498221223
+    second: 03_Pakistan_Main_text_122
+  - first:
+      213: 1092234661063454716
+    second: 03_Pakistan_Main_text_123
+  - first:
+      213: 2401822592295634795
+    second: 03_Pakistan_Main_text_124
+  - first:
+      213: 7490618483247675127
+    second: 03_Pakistan_Main_text_125
+  - first:
+      213: -7701646855879661070
+    second: 03_Pakistan_Main_text_126
+  - first:
+      213: 3957850105912934302
+    second: 03_Pakistan_Main_text_127
+  - first:
+      213: 6433344483296693370
+    second: 03_Pakistan_Main_text_128
+  - first:
+      213: 5071486835473603745
+    second: 03_Pakistan_Main_text_129
+  - first:
+      213: -7298003917828304805
+    second: 03_Pakistan_Main_text_130
+  - first:
+      213: 2997670648254162473
+    second: 03_Pakistan_Main_text_131
+  - first:
+      213: -1649350928077420229
+    second: 03_Pakistan_Main_text_132
+  - first:
+      213: 3598350443224531920
+    second: 03_Pakistan_Main_text_133
+  - first:
+      213: 6010337359304307375
+    second: 03_Pakistan_Main_text_134
+  - first:
+      213: 598294743904412229
+    second: 03_Pakistan_Main_text_135
+  - first:
+      213: 5689705476048805251
+    second: 03_Pakistan_Main_text_136
+  - first:
+      213: -6080872127355013170
+    second: 03_Pakistan_Main_text_137
+  - first:
+      213: 4731881015828484093
+    second: 03_Pakistan_Main_text_138
+  - first:
+      213: 2857446811927459765
+    second: 03_Pakistan_Main_text_139
+  - first:
+      213: 3370878371223263165
+    second: 03_Pakistan_Main_text_140
+  - first:
+      213: 7337623230366751442
+    second: 03_Pakistan_Main_text_141
+  - first:
+      213: -5521289541803878875
+    second: 03_Pakistan_Main_text_142
+  - first:
+      213: -7551234182554630600
+    second: 03_Pakistan_Main_text_143
+  - first:
+      213: -4193068773654905391
+    second: 03_Pakistan_Main_text_144
+  - first:
+      213: 7203715877473116234
+    second: 03_Pakistan_Main_text_145
+  - first:
+      213: -3139634216237084241
+    second: 03_Pakistan_Main_text_146
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_0
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 365
+        width: 73
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3409e7f01a175f890800000000000000
+      internalID: -7424903474086768573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_1
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 366
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762788e07c7146e60800000000000000
+      internalID: 7954508985552892519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_2
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 366
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e8a33e64e9a2a00800000000000000
+      internalID: 732571916698291842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_3
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 365
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b7c21605788fc20800000000000000
+      internalID: 3240488711190510376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_4
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de54e0960a36dfb0800000000000000
+      internalID: -4623444167574135087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_5
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 366
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23441f1a4f07caa20800000000000000
+      internalID: 3074956841578480690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_6
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 366
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce4122a367b592f0800000000000000
+      internalID: -966664906451366193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_7
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64678ffdaef37ff0800000000000000
+      internalID: -39407948446342038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_8
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 366
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38bee564ced02b70800000000000000
+      internalID: 8872336201024976955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_9
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 366
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b58a1645585fc40800000000000000
+      internalID: 5545485113638804337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_10
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0738fd909f62c60800000000000000
+      internalID: 7793190026011177182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_11
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 366
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6f0cda36f50e290800000000000000
+      internalID: -7863180067667380492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_12
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 366
+        width: 44
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da6ea44d4f182610800000000000000
+      internalID: 1596560484628064979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_13
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 263
+        width: 58
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf64e61d5367bab80800000000000000
+      internalID: -8382476307901036804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_14
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 365
+        width: 73
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5965556454cd16840800000000000000
+      internalID: 5215692033562597013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_15
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 366
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf5ea9ae33843250800000000000000
+      internalID: 5923503715057033167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_16
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 366
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff86877dc73ee7dd0800000000000000
+      internalID: -2486299818931492609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_17
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 365
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30ca10c875d2fcb0800000000000000
+      internalID: -4831564735619350465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_18
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a77eec1aabb527a0800000000000000
+      internalID: -6402504955933067360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_19
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 366
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe0544ce7005f10800000000000000
+      internalID: 2256312124652449645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_20
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 366
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc483ce0e075218b0800000000000000
+      internalID: -5182984503261166389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_21
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5dc6d4e01303ed0800000000000000
+      internalID: -2436393460909156918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_22
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 366
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d924d738646d2ea0800000000000000
+      internalID: -5895945938382083625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_23
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 366
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d784091546886f0800000000000000
+      internalID: -682185042070831865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_24
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 366
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54438205f6d37a3d0800000000000000
+      internalID: -3195517862300601275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_25
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 366
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31345d653534120f0800000000000000
+      internalID: -1143558805157231853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_26
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 366
+        width: 44
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502af3964301f7390800000000000000
+      internalID: -7818512610801769979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_27
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 338
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adec4a3bf8db8d4b0800000000000000
+      internalID: -5415370127021125926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_28
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 338
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941e0a9e66d947680800000000000000
+      internalID: -8758202309996912311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_29
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 338
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d2ba64662d4ef20800000000000000
+      internalID: 3451114551186763118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_30
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 338
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b5bfcc56ec93130800000000000000
+      internalID: 3547093118157020023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_31
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 338
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864c20d3c662070f0800000000000000
+      internalID: -1121354060893338520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_32
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 338
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba7f074d1ebc1570800000000000000
+      internalID: 8438828834740992699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_33
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 338
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd552be11105f9c90800000000000000
+      internalID: -7160916848036129316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_34
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 338
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e233db196c506e00800000000000000
+      internalID: 1035929520803361511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_35
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 338
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520a65e8af5bd8110800000000000000
+      internalID: 1264867158095470629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_36
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 338
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993f746d5cd0ad840800000000000000
+      internalID: 5249523459008492441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_37
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 338
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63659f886dd957a20800000000000000
+      internalID: 3059525066614724150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_38
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 338
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27919185e71fe5480800000000000000
+      internalID: -8908417487946049166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_39
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 338
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7dc63d177e0d4c0800000000000000
+      internalID: -4264654371055413286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_40
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 338
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470e17355527867c0800000000000000
+      internalID: -4077883751786225548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_41
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 338
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4338b964c41cb10d0800000000000000
+      internalID: -3450952156103081164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_42
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 338
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9efdd1e7a17ca020800000000000000
+      internalID: 2354381671070826143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_43
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 338
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762aa3c00bd0b0fd0800000000000000
+      internalID: -2374789328737230233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_44
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 338
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab4d7760ee8ca9f0800000000000000
+      internalID: -455832367811179613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_45
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 338
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dafd9f05d9c32d50800000000000000
+      internalID: 6711429786639399634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_46
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 338
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980de59e8387a6de0800000000000000
+      internalID: -1339125753360494455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_47
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 338
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c54329e567273f0800000000000000
+      internalID: -904530426596139894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_48
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 338
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d7fa79e48de0b60800000000000000
+      internalID: 7714341043796147524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_49
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 338
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f9fc5d138672680800000000000000
+      internalID: -8779934385285652728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_50
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 338
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e24c5884f520dc20800000000000000
+      internalID: 3229122665014641381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_51
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 338
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0dc7e1d746d9cf0800000000000000
+      internalID: -243928316262952765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_52
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 338
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3329a705957d505a0800000000000000
+      internalID: -6555596903965617613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_53
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 338
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75ff10d06098e0d0800000000000000
+      internalID: -3393303573740653187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_54
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 338
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec52201450a01d90800000000000000
+      internalID: -7129021927219110687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_55
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 338
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126b6e942cfd41c30800000000000000
+      internalID: 4329331167366395425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_56
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 338
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f6de921a4fac960800000000000000
+      internalID: 7623174292308324236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_57
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 338
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3d994b96fcbf800800000000000000
+      internalID: 647339024366294012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_58
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 338
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166ae8f270936d5a0800000000000000
+      internalID: -6496942709409929631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_59
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 338
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3e5a28cf4b75b70800000000000000
+      internalID: 8887771386255631268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_60
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 338
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35da5ca4f1fd42b90800000000000000
+      internalID: -7267438573177688749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_61
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 338
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e79ad5cc2f58780800000000000000
+      internalID: -8681265747128123788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_62
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 338
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4eb63e74fca8740800000000000000
+      internalID: 5155160631144080629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_63
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 338
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9d4a73b7090da70800000000000000
+      internalID: 8849732126671952367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_64
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 338
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c6ea44276693730800000000000000
+      internalID: 3979324386723130514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_65
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 310
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1203f944470184140800000000000000
+      internalID: 4704027902342017057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_66
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 310
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca8586bba1a32ee0800000000000000
+      internalID: -1287007309624145208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_67
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 310
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b4278e5d8b55fe0800000000000000
+      internalID: -1200850496757019801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_68
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 306
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20348401003ed19c0800000000000000
+      internalID: -3954755308348751102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_69
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 311
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06014fbff65223050800000000000000
+      internalID: 5778722434768441440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_70
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1598a210a2b29ed50800000000000000
+      internalID: 6766987374509066577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_71
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 306
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60acff71d9cff2e80800000000000000
+      internalID: -8201058644775679482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_72
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda212e6be54661e0800000000000000
+      internalID: -2204998090083980579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_73
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474abbdcca9c4ebf0800000000000000
+      internalID: -295889931476425612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_74
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 310
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e5bcd296c43a960800000000000000
+      internalID: 7612011809809849993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_75
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca24d5ad94efb2b40800000000000000
+      internalID: 5416702569992766124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_76
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91499db0689ca8c0800000000000000
+      internalID: -3986644028864511588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_77
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624a837e9cff54310800000000000000
+      internalID: 1388797302746424358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_78
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b263389fdce1d50800000000000000
+      internalID: 6710026966360533835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_79
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 310
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baf0ff686e0dcf50800000000000000
+      internalID: 6903189645546289844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_80
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 306
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971f3343588ef43b0800000000000000
+      internalID: -5525942558956195463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_81
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6adad4844280240800000000000000
+      internalID: 4758092899276400330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_82
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 306
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11880fdd9e66c70a0800000000000000
+      internalID: -6882512975892019183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_83
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e278cc9181281cd0800000000000000
+      internalID: -2587281145359469854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_84
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 310
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fd690391ac9d2f0800000000000000
+      internalID: -947504037046591603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_85
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 310
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbf477ef028e20e0800000000000000
+      internalID: -2292752155465679881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_86
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 310
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd870cbb94810290800000000000000
+      internalID: -7925908064785953321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_87
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 310
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ed5b625a79aa300800000000000000
+      internalID: 264190263729446466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_88
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 311
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cae579aa0c4a020800000000000000
+      internalID: 2352216744310778991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_89
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1c07738e507a600800000000000000
+      internalID: 479358380258935267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_90
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 310
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28406bbbc59ebe0f0800000000000000
+      internalID: -1086518300584311678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_91
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 310
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444b2d7e011bbbb30800000000000000
+      internalID: 4304228555049579588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_92
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 311
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2b83d62f2cbd140800000000000000
+      internalID: 4745600978835255987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_93
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97aa9887a6ac65cb0800000000000000
+      internalID: -4875486987944351111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_94
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 310
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34cef2aafee21ea0800000000000000
+      internalID: -5903393401285458881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_95
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 311
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aed778510ee446e0800000000000000
+      internalID: -1854095457023172958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_96
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 306
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06577bcf2cdb600800000000000000
+      internalID: 485758725491351723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_97
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 310
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7bde38312bcd3c0800000000000000
+      internalID: -4333392944549742596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_98
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 310
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fc9967b5ffaa610800000000000000
+      internalID: 1633398583172124464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_99
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 310
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e430838ed39578c00800000000000000
+      internalID: 902788372734935886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_100
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 311
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad84142b1db0e67a0800000000000000
+      internalID: -6382150626670720806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_101
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 311
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04545f8f505d1d5e0800000000000000
+      internalID: -1886492547263150784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_102
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 310
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab363d41afb9ead0800000000000000
+      internalID: -2672394204361639000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_103
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 310
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4c36a5f49c166d0800000000000000
+      internalID: -2998894534195952385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_104
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 310
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b556e72c3640d8f10800000000000000
+      internalID: 2273478213403305307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_105
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 310
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466d65d089dd11740800000000000000
+      internalID: 5121117896425526884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_106
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 310
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bd23348162e1bd0800000000000000
+      internalID: -2657644844453536884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_107
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 311
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3ef0019f7fbf280800000000000000
+      internalID: -9008333980536151093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_108
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db67020def27630800000000000000
+      internalID: 3923478395244428579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_109
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 310
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a7a019a835fba10800000000000000
+      internalID: 1927351020141836851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_110
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 311
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8c425236f6eb970800000000000000
+      internalID: 8772571595779918006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_111
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 311
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d1d28f9310d0b30800000000000000
+      internalID: 4255058571423456664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_112
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 310
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4386593bf495fc2f0800000000000000
+      internalID: -950442797501683660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_113
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 310
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9a9dfcc8972c750800000000000000
+      internalID: 6323750472471128484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_114
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 283
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a69af2eae1a0dc0800000000000000
+      internalID: -3672088812694443485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_115
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 283
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22386ae9008b60a0800000000000000
+      internalID: -6887270425057283537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_116
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 283
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0530c2335d8c2730800000000000000
+      internalID: 3975707959534564618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_117
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 283
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f1e6d2066e54930800000000000000
+      internalID: 4126957934308368176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_118
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 278
+        width: 49
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c0cd163cad501d0800000000000000
+      internalID: -3385059012203770763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_119
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637ded0c4757bf970800000000000000
+      internalID: 8789748242056140598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_120
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 283
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddfd7d87beb1b8b0800000000000000
+      internalID: -5138116004290888239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_121
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 283
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a9ae33030936ec0800000000000000
+      internalID: -3574855142498198893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_122
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 283
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8e021e5da2c9100800000000000000
+      internalID: 116014788498221223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_123
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 283
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff6e0823a5682f00800000000000000
+      internalID: 1092234661063454716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_124
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 283
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b670a4b1cecf45120800000000000000
+      internalID: 2401822592295634795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_125
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 283
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6f3f1d2d504f760800000000000000
+      internalID: 7490618483247675127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_126
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 283
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9e9c95df04e1590800000000000000
+      internalID: -7701646855879661070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_127
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 283
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fbe25a3bb1de630800000000000000
+      internalID: 3957850105912934302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_128
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 283
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c4e94e8b4d74950800000000000000
+      internalID: 6433344483296693370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_129
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 283
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac597f286a816640800000000000000
+      internalID: 5071486835473603745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_130
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 283
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b505f6c6a1848ba90800000000000000
+      internalID: -7298003917828304805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_131
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 283
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926edce729dd99920800000000000000
+      internalID: 2997670648254162473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_132
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 283
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b390cfdc1145c19e0800000000000000
+      internalID: -1649350928077420229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_133
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 283
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d384c9c9a8efe130800000000000000
+      internalID: 3598350443224531920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_134
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 283
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2b791fbf1096350800000000000000
+      internalID: 6010337359304307375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_135
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 283
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542e76156e19d4800800000000000000
+      internalID: 598294743904412229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_136
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 283
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ddb703cf4e5fe40800000000000000
+      internalID: 5689705476048805251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_137
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 278
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec73e6c94076c9ba0800000000000000
+      internalID: -6080872127355013170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_138
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 283
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff0fdb96b40ba140800000000000000
+      internalID: 4731881015828484093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_139
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 283
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7328d6cb0b7a720800000000000000
+      internalID: 2857446811927459765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_140
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 278
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db75fc9d404c7ce20800000000000000
+      internalID: 3370878371223263165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_141
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 283
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da1aad937974d560800000000000000
+      internalID: 7337623230366751442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_142
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 283
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52653be2a607063b0800000000000000
+      internalID: -5521289541803878875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_143
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 278
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8364b05e480a43790800000000000000
+      internalID: -7551234182554630600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_144
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 283
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd348b8a2a3fc5c0800000000000000
+      internalID: -4193068773654905391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_145
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 283
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4060a37c6db8f360800000000000000
+      internalID: 7203715877473116234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Pakistan_Main_text_146
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1d6889057cd64d0800000000000000
+      internalID: -3139634216237084241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_Pakistan_Main_text_0: -7424903474086768573
+      03_Pakistan_Main_text_1: 7954508985552892519
+      03_Pakistan_Main_text_10: 7793190026011177182
+      03_Pakistan_Main_text_100: -6382150626670720806
+      03_Pakistan_Main_text_101: -1886492547263150784
+      03_Pakistan_Main_text_102: -2672394204361639000
+      03_Pakistan_Main_text_103: -2998894534195952385
+      03_Pakistan_Main_text_104: 2273478213403305307
+      03_Pakistan_Main_text_105: 5121117896425526884
+      03_Pakistan_Main_text_106: -2657644844453536884
+      03_Pakistan_Main_text_107: -9008333980536151093
+      03_Pakistan_Main_text_108: 3923478395244428579
+      03_Pakistan_Main_text_109: 1927351020141836851
+      03_Pakistan_Main_text_11: -7863180067667380492
+      03_Pakistan_Main_text_110: 8772571595779918006
+      03_Pakistan_Main_text_111: 4255058571423456664
+      03_Pakistan_Main_text_112: -950442797501683660
+      03_Pakistan_Main_text_113: 6323750472471128484
+      03_Pakistan_Main_text_114: -3672088812694443485
+      03_Pakistan_Main_text_115: -6887270425057283537
+      03_Pakistan_Main_text_116: 3975707959534564618
+      03_Pakistan_Main_text_117: 4126957934308368176
+      03_Pakistan_Main_text_118: -3385059012203770763
+      03_Pakistan_Main_text_119: 8789748242056140598
+      03_Pakistan_Main_text_12: 1596560484628064979
+      03_Pakistan_Main_text_120: -5138116004290888239
+      03_Pakistan_Main_text_121: -3574855142498198893
+      03_Pakistan_Main_text_122: 116014788498221223
+      03_Pakistan_Main_text_123: 1092234661063454716
+      03_Pakistan_Main_text_124: 2401822592295634795
+      03_Pakistan_Main_text_125: 7490618483247675127
+      03_Pakistan_Main_text_126: -7701646855879661070
+      03_Pakistan_Main_text_127: 3957850105912934302
+      03_Pakistan_Main_text_128: 6433344483296693370
+      03_Pakistan_Main_text_129: 5071486835473603745
+      03_Pakistan_Main_text_13: -8382476307901036804
+      03_Pakistan_Main_text_130: -7298003917828304805
+      03_Pakistan_Main_text_131: 2997670648254162473
+      03_Pakistan_Main_text_132: -1649350928077420229
+      03_Pakistan_Main_text_133: 3598350443224531920
+      03_Pakistan_Main_text_134: 6010337359304307375
+      03_Pakistan_Main_text_135: 598294743904412229
+      03_Pakistan_Main_text_136: 5689705476048805251
+      03_Pakistan_Main_text_137: -6080872127355013170
+      03_Pakistan_Main_text_138: 4731881015828484093
+      03_Pakistan_Main_text_139: 2857446811927459765
+      03_Pakistan_Main_text_14: 5215692033562597013
+      03_Pakistan_Main_text_140: 3370878371223263165
+      03_Pakistan_Main_text_141: 7337623230366751442
+      03_Pakistan_Main_text_142: -5521289541803878875
+      03_Pakistan_Main_text_143: -7551234182554630600
+      03_Pakistan_Main_text_144: -4193068773654905391
+      03_Pakistan_Main_text_145: 7203715877473116234
+      03_Pakistan_Main_text_146: -3139634216237084241
+      03_Pakistan_Main_text_15: 5923503715057033167
+      03_Pakistan_Main_text_16: -2486299818931492609
+      03_Pakistan_Main_text_17: -4831564735619350465
+      03_Pakistan_Main_text_18: -6402504955933067360
+      03_Pakistan_Main_text_19: 2256312124652449645
+      03_Pakistan_Main_text_2: 732571916698291842
+      03_Pakistan_Main_text_20: -5182984503261166389
+      03_Pakistan_Main_text_21: -2436393460909156918
+      03_Pakistan_Main_text_22: -5895945938382083625
+      03_Pakistan_Main_text_23: -682185042070831865
+      03_Pakistan_Main_text_24: -3195517862300601275
+      03_Pakistan_Main_text_25: -1143558805157231853
+      03_Pakistan_Main_text_26: -7818512610801769979
+      03_Pakistan_Main_text_27: -5415370127021125926
+      03_Pakistan_Main_text_28: -8758202309996912311
+      03_Pakistan_Main_text_29: 3451114551186763118
+      03_Pakistan_Main_text_3: 3240488711190510376
+      03_Pakistan_Main_text_30: 3547093118157020023
+      03_Pakistan_Main_text_31: -1121354060893338520
+      03_Pakistan_Main_text_32: 8438828834740992699
+      03_Pakistan_Main_text_33: -7160916848036129316
+      03_Pakistan_Main_text_34: 1035929520803361511
+      03_Pakistan_Main_text_35: 1264867158095470629
+      03_Pakistan_Main_text_36: 5249523459008492441
+      03_Pakistan_Main_text_37: 3059525066614724150
+      03_Pakistan_Main_text_38: -8908417487946049166
+      03_Pakistan_Main_text_39: -4264654371055413286
+      03_Pakistan_Main_text_4: -4623444167574135087
+      03_Pakistan_Main_text_40: -4077883751786225548
+      03_Pakistan_Main_text_41: -3450952156103081164
+      03_Pakistan_Main_text_42: 2354381671070826143
+      03_Pakistan_Main_text_43: -2374789328737230233
+      03_Pakistan_Main_text_44: -455832367811179613
+      03_Pakistan_Main_text_45: 6711429786639399634
+      03_Pakistan_Main_text_46: -1339125753360494455
+      03_Pakistan_Main_text_47: -904530426596139894
+      03_Pakistan_Main_text_48: 7714341043796147524
+      03_Pakistan_Main_text_49: -8779934385285652728
+      03_Pakistan_Main_text_5: 3074956841578480690
+      03_Pakistan_Main_text_50: 3229122665014641381
+      03_Pakistan_Main_text_51: -243928316262952765
+      03_Pakistan_Main_text_52: -6555596903965617613
+      03_Pakistan_Main_text_53: -3393303573740653187
+      03_Pakistan_Main_text_54: -7129021927219110687
+      03_Pakistan_Main_text_55: 4329331167366395425
+      03_Pakistan_Main_text_56: 7623174292308324236
+      03_Pakistan_Main_text_57: 647339024366294012
+      03_Pakistan_Main_text_58: -6496942709409929631
+      03_Pakistan_Main_text_59: 8887771386255631268
+      03_Pakistan_Main_text_6: -966664906451366193
+      03_Pakistan_Main_text_60: -7267438573177688749
+      03_Pakistan_Main_text_61: -8681265747128123788
+      03_Pakistan_Main_text_62: 5155160631144080629
+      03_Pakistan_Main_text_63: 8849732126671952367
+      03_Pakistan_Main_text_64: 3979324386723130514
+      03_Pakistan_Main_text_65: 4704027902342017057
+      03_Pakistan_Main_text_66: -1287007309624145208
+      03_Pakistan_Main_text_67: -1200850496757019801
+      03_Pakistan_Main_text_68: -3954755308348751102
+      03_Pakistan_Main_text_69: 5778722434768441440
+      03_Pakistan_Main_text_7: -39407948446342038
+      03_Pakistan_Main_text_70: 6766987374509066577
+      03_Pakistan_Main_text_71: -8201058644775679482
+      03_Pakistan_Main_text_72: -2204998090083980579
+      03_Pakistan_Main_text_73: -295889931476425612
+      03_Pakistan_Main_text_74: 7612011809809849993
+      03_Pakistan_Main_text_75: 5416702569992766124
+      03_Pakistan_Main_text_76: -3986644028864511588
+      03_Pakistan_Main_text_77: 1388797302746424358
+      03_Pakistan_Main_text_78: 6710026966360533835
+      03_Pakistan_Main_text_79: 6903189645546289844
+      03_Pakistan_Main_text_8: 8872336201024976955
+      03_Pakistan_Main_text_80: -5525942558956195463
+      03_Pakistan_Main_text_81: 4758092899276400330
+      03_Pakistan_Main_text_82: -6882512975892019183
+      03_Pakistan_Main_text_83: -2587281145359469854
+      03_Pakistan_Main_text_84: -947504037046591603
+      03_Pakistan_Main_text_85: -2292752155465679881
+      03_Pakistan_Main_text_86: -7925908064785953321
+      03_Pakistan_Main_text_87: 264190263729446466
+      03_Pakistan_Main_text_88: 2352216744310778991
+      03_Pakistan_Main_text_89: 479358380258935267
+      03_Pakistan_Main_text_9: 5545485113638804337
+      03_Pakistan_Main_text_90: -1086518300584311678
+      03_Pakistan_Main_text_91: 4304228555049579588
+      03_Pakistan_Main_text_92: 4745600978835255987
+      03_Pakistan_Main_text_93: -4875486987944351111
+      03_Pakistan_Main_text_94: -5903393401285458881
+      03_Pakistan_Main_text_95: -1854095457023172958
+      03_Pakistan_Main_text_96: 485758725491351723
+      03_Pakistan_Main_text_97: -4333392944549742596
+      03_Pakistan_Main_text_98: 1633398583172124464
+      03_Pakistan_Main_text_99: 902788372734935886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

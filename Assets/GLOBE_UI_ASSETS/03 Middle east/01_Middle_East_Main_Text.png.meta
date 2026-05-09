@@ -1,0 +1,3900 @@
+fileFormatVersion: 2
+guid: ce1ec77cc98ba6742ac43bc5b35c5792
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3834464456648325476
+    second: 01_Middle_East_Main_Text_0
+  - first:
+      213: 6283209705488646337
+    second: 01_Middle_East_Main_Text_1
+  - first:
+      213: 6084774456210027940
+    second: 01_Middle_East_Main_Text_2
+  - first:
+      213: 898978781902293880
+    second: 01_Middle_East_Main_Text_3
+  - first:
+      213: 836039766585113097
+    second: 01_Middle_East_Main_Text_4
+  - first:
+      213: -8986975223426594817
+    second: 01_Middle_East_Main_Text_5
+  - first:
+      213: 3359120687119538673
+    second: 01_Middle_East_Main_Text_6
+  - first:
+      213: 2101108673617935281
+    second: 01_Middle_East_Main_Text_7
+  - first:
+      213: 4686216340445162098
+    second: 01_Middle_East_Main_Text_8
+  - first:
+      213: -6866289528550049737
+    second: 01_Middle_East_Main_Text_9
+  - first:
+      213: -7050627060995186754
+    second: 01_Middle_East_Main_Text_10
+  - first:
+      213: 1630749004569989826
+    second: 01_Middle_East_Main_Text_11
+  - first:
+      213: -7335595893921532524
+    second: 01_Middle_East_Main_Text_12
+  - first:
+      213: 7354458749451978703
+    second: 01_Middle_East_Main_Text_13
+  - first:
+      213: -3290614694384850397
+    second: 01_Middle_East_Main_Text_14
+  - first:
+      213: -497322662687036565
+    second: 01_Middle_East_Main_Text_15
+  - first:
+      213: -5031810583713644441
+    second: 01_Middle_East_Main_Text_16
+  - first:
+      213: 2896595119755120975
+    second: 01_Middle_East_Main_Text_17
+  - first:
+      213: -4655508297007129037
+    second: 01_Middle_East_Main_Text_18
+  - first:
+      213: 3652054519483664672
+    second: 01_Middle_East_Main_Text_19
+  - first:
+      213: -7699865387547994252
+    second: 01_Middle_East_Main_Text_20
+  - first:
+      213: 9047790309267295346
+    second: 01_Middle_East_Main_Text_21
+  - first:
+      213: -6873154442495746675
+    second: 01_Middle_East_Main_Text_22
+  - first:
+      213: 4296820938586076361
+    second: 01_Middle_East_Main_Text_23
+  - first:
+      213: 1220279676876827815
+    second: 01_Middle_East_Main_Text_24
+  - first:
+      213: -5718439730154011082
+    second: 01_Middle_East_Main_Text_25
+  - first:
+      213: 122473824726099297
+    second: 01_Middle_East_Main_Text_26
+  - first:
+      213: -8215221482000801597
+    second: 01_Middle_East_Main_Text_27
+  - first:
+      213: 6101136496047913887
+    second: 01_Middle_East_Main_Text_28
+  - first:
+      213: -164046746419025889
+    second: 01_Middle_East_Main_Text_29
+  - first:
+      213: 1518630384411890490
+    second: 01_Middle_East_Main_Text_30
+  - first:
+      213: -6201404030892506979
+    second: 01_Middle_East_Main_Text_31
+  - first:
+      213: 4288521189638748563
+    second: 01_Middle_East_Main_Text_32
+  - first:
+      213: -8263604534783465422
+    second: 01_Middle_East_Main_Text_33
+  - first:
+      213: 1639136011817039018
+    second: 01_Middle_East_Main_Text_34
+  - first:
+      213: -1502860581666699019
+    second: 01_Middle_East_Main_Text_35
+  - first:
+      213: -7895789327009527146
+    second: 01_Middle_East_Main_Text_36
+  - first:
+      213: -5457870160881924503
+    second: 01_Middle_East_Main_Text_37
+  - first:
+      213: 4234779967115492530
+    second: 01_Middle_East_Main_Text_38
+  - first:
+      213: 4704576127260568353
+    second: 01_Middle_East_Main_Text_39
+  - first:
+      213: -4997994875507551942
+    second: 01_Middle_East_Main_Text_40
+  - first:
+      213: 914873337244584497
+    second: 01_Middle_East_Main_Text_41
+  - first:
+      213: 6429191456804891824
+    second: 01_Middle_East_Main_Text_42
+  - first:
+      213: -6131763054441847565
+    second: 01_Middle_East_Main_Text_43
+  - first:
+      213: -8316346011126611271
+    second: 01_Middle_East_Main_Text_44
+  - first:
+      213: 4015827866411197019
+    second: 01_Middle_East_Main_Text_45
+  - first:
+      213: 6988737351908110832
+    second: 01_Middle_East_Main_Text_46
+  - first:
+      213: -2897683688146486729
+    second: 01_Middle_East_Main_Text_47
+  - first:
+      213: -8859121038898958263
+    second: 01_Middle_East_Main_Text_48
+  - first:
+      213: -311818454098528653
+    second: 01_Middle_East_Main_Text_49
+  - first:
+      213: 7441542867471978739
+    second: 01_Middle_East_Main_Text_50
+  - first:
+      213: 1630755250265890549
+    second: 01_Middle_East_Main_Text_51
+  - first:
+      213: 1296521899151489445
+    second: 01_Middle_East_Main_Text_52
+  - first:
+      213: 2983699710131153819
+    second: 01_Middle_East_Main_Text_53
+  - first:
+      213: 8540655990306769516
+    second: 01_Middle_East_Main_Text_54
+  - first:
+      213: -6402317163990775343
+    second: 01_Middle_East_Main_Text_55
+  - first:
+      213: -389427146358588575
+    second: 01_Middle_East_Main_Text_56
+  - first:
+      213: 537751233558005038
+    second: 01_Middle_East_Main_Text_57
+  - first:
+      213: -3246963298882964180
+    second: 01_Middle_East_Main_Text_58
+  - first:
+      213: 688644463864609842
+    second: 01_Middle_East_Main_Text_59
+  - first:
+      213: -1909119224019448667
+    second: 01_Middle_East_Main_Text_60
+  - first:
+      213: 7582500725006238772
+    second: 01_Middle_East_Main_Text_61
+  - first:
+      213: -81030143728258488
+    second: 01_Middle_East_Main_Text_62
+  - first:
+      213: -855549344093981092
+    second: 01_Middle_East_Main_Text_63
+  - first:
+      213: 2664947616999203706
+    second: 01_Middle_East_Main_Text_64
+  - first:
+      213: -3005534606143342143
+    second: 01_Middle_East_Main_Text_65
+  - first:
+      213: -1826022496762639034
+    second: 01_Middle_East_Main_Text_66
+  - first:
+      213: 6642954833373198363
+    second: 01_Middle_East_Main_Text_67
+  - first:
+      213: 3448788336180490931
+    second: 01_Middle_East_Main_Text_68
+  - first:
+      213: 2966935508157089460
+    second: 01_Middle_East_Main_Text_69
+  - first:
+      213: -6137619442575087546
+    second: 01_Middle_East_Main_Text_70
+  - first:
+      213: 717587916186853819
+    second: 01_Middle_East_Main_Text_71
+  - first:
+      213: 5665854908606673173
+    second: 01_Middle_East_Main_Text_72
+  - first:
+      213: 375915910922046176
+    second: 01_Middle_East_Main_Text_73
+  - first:
+      213: -4731554583166054148
+    second: 01_Middle_East_Main_Text_74
+  - first:
+      213: 7669899050331260240
+    second: 01_Middle_East_Main_Text_75
+  - first:
+      213: -5320877295578894525
+    second: 01_Middle_East_Main_Text_76
+  - first:
+      213: 3604219676321803736
+    second: 01_Middle_East_Main_Text_77
+  - first:
+      213: -7624414868443554657
+    second: 01_Middle_East_Main_Text_78
+  - first:
+      213: -8292982454280767797
+    second: 01_Middle_East_Main_Text_79
+  - first:
+      213: -4620300237758429704
+    second: 01_Middle_East_Main_Text_80
+  - first:
+      213: -6229525387913380289
+    second: 01_Middle_East_Main_Text_81
+  - first:
+      213: 1836884002034989594
+    second: 01_Middle_East_Main_Text_82
+  - first:
+      213: 8993451493558892069
+    second: 01_Middle_East_Main_Text_83
+  - first:
+      213: -3724011618814049701
+    second: 01_Middle_East_Main_Text_84
+  - first:
+      213: 8175431939304529956
+    second: 01_Middle_East_Main_Text_85
+  - first:
+      213: -2263075696806187331
+    second: 01_Middle_East_Main_Text_86
+  - first:
+      213: -996372852625146069
+    second: 01_Middle_East_Main_Text_87
+  - first:
+      213: 777328472203831605
+    second: 01_Middle_East_Main_Text_88
+  - first:
+      213: -3040280029812488021
+    second: 01_Middle_East_Main_Text_89
+  - first:
+      213: 4479249596293046538
+    second: 01_Middle_East_Main_Text_90
+  - first:
+      213: 8558207229698268950
+    second: 01_Middle_East_Main_Text_91
+  - first:
+      213: 1504630345934962237
+    second: 01_Middle_East_Main_Text_92
+  - first:
+      213: 6819345454410260313
+    second: 01_Middle_East_Main_Text_93
+  - first:
+      213: -7274441909606971837
+    second: 01_Middle_East_Main_Text_94
+  - first:
+      213: 9187492922394590807
+    second: 01_Middle_East_Main_Text_95
+  - first:
+      213: 3514542818092779561
+    second: 01_Middle_East_Main_Text_96
+  - first:
+      213: -3019197219448484640
+    second: 01_Middle_East_Main_Text_97
+  - first:
+      213: -4299794344373568497
+    second: 01_Middle_East_Main_Text_98
+  - first:
+      213: 816310555985961877
+    second: 01_Middle_East_Main_Text_99
+  - first:
+      213: -5023089872724650192
+    second: 01_Middle_East_Main_Text_100
+  - first:
+      213: 7726529158258903160
+    second: 01_Middle_East_Main_Text_101
+  - first:
+      213: 6555785416402377417
+    second: 01_Middle_East_Main_Text_102
+  - first:
+      213: 6182199125938303241
+    second: 01_Middle_East_Main_Text_103
+  - first:
+      213: -7685815101338674536
+    second: 01_Middle_East_Main_Text_104
+  - first:
+      213: -995845855922304308
+    second: 01_Middle_East_Main_Text_105
+  - first:
+      213: 3898428571657542038
+    second: 01_Middle_East_Main_Text_106
+  - first:
+      213: 4164616371253987302
+    second: 01_Middle_East_Main_Text_107
+  - first:
+      213: -6831432764127524498
+    second: 01_Middle_East_Main_Text_108
+  - first:
+      213: 8023541438357812234
+    second: 01_Middle_East_Main_Text_109
+  - first:
+      213: -3821266722368677134
+    second: 01_Middle_East_Main_Text_110
+  - first:
+      213: -5286371677437602645
+    second: 01_Middle_East_Main_Text_111
+  - first:
+      213: 7089587250873680811
+    second: 01_Middle_East_Main_Text_112
+  - first:
+      213: -2833295606761765761
+    second: 01_Middle_East_Main_Text_113
+  - first:
+      213: -6078470966347914440
+    second: 01_Middle_East_Main_Text_114
+  - first:
+      213: 4380853443103371548
+    second: 01_Middle_East_Main_Text_115
+  - first:
+      213: -4297456013064427059
+    second: 01_Middle_East_Main_Text_116
+  - first:
+      213: -5237386003149459731
+    second: 01_Middle_East_Main_Text_117
+  - first:
+      213: -669960839978580291
+    second: 01_Middle_East_Main_Text_118
+  - first:
+      213: 8347306993428641578
+    second: 01_Middle_East_Main_Text_119
+  - first:
+      213: 6944611878479771104
+    second: 01_Middle_East_Main_Text_120
+  - first:
+      213: 4957289377534000216
+    second: 01_Middle_East_Main_Text_121
+  - first:
+      213: 893586694925000141
+    second: 01_Middle_East_Main_Text_122
+  - first:
+      213: 256808318666539272
+    second: 01_Middle_East_Main_Text_123
+  - first:
+      213: 6552755720503416400
+    second: 01_Middle_East_Main_Text_124
+  - first:
+      213: 2740784746638288072
+    second: 01_Middle_East_Main_Text_125
+  - first:
+      213: 6891974484894030966
+    second: 01_Middle_East_Main_Text_126
+  - first:
+      213: -6261968860458199650
+    second: 01_Middle_East_Main_Text_127
+  - first:
+      213: -2427474078727497357
+    second: 01_Middle_East_Main_Text_128
+  - first:
+      213: -3856090942799098288
+    second: 01_Middle_East_Main_Text_129
+  - first:
+      213: -2910550665289720561
+    second: 01_Middle_East_Main_Text_130
+  - first:
+      213: 5544901720209171775
+    second: 01_Middle_East_Main_Text_131
+  - first:
+      213: 4341331742039945014
+    second: 01_Middle_East_Main_Text_132
+  - first:
+      213: 4252369435154764255
+    second: 01_Middle_East_Main_Text_133
+  - first:
+      213: -1737529930689263022
+    second: 01_Middle_East_Main_Text_134
+  - first:
+      213: 4356488946531729614
+    second: 01_Middle_East_Main_Text_135
+  - first:
+      213: -2148723599432172292
+    second: 01_Middle_East_Main_Text_136
+  - first:
+      213: -7895898314262980939
+    second: 01_Middle_East_Main_Text_137
+  - first:
+      213: -3939067893708786578
+    second: 01_Middle_East_Main_Text_138
+  - first:
+      213: 609910353191410451
+    second: 01_Middle_East_Main_Text_139
+  - first:
+      213: -7462801434696024134
+    second: 01_Middle_East_Main_Text_140
+  - first:
+      213: -8313318927312659693
+    second: 01_Middle_East_Main_Text_141
+  - first:
+      213: 2846451472570185781
+    second: 01_Middle_East_Main_Text_142
+  - first:
+      213: 4602456853551477873
+    second: 01_Middle_East_Main_Text_143
+  - first:
+      213: -2063795464150927697
+    second: 01_Middle_East_Main_Text_144
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_0
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 677
+        width: 504
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c968d9d74ee39cac0800000000000000
+      internalID: -3834464456648325476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_1
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 602
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c000f0ffe1723750800000000000000
+      internalID: 6283209705488646337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_2
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 602
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5f4c02126717450800000000000000
+      internalID: 6084774456210027940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_3
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 602
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b46eb6070d97c00800000000000000
+      internalID: 898978781902293880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_4
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 602
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90af769fcb53a9b00800000000000000
+      internalID: 836039766585113097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_5
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 602
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7cb6a36a9d74380800000000000000
+      internalID: -8986975223426594817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_6
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 602
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f91d61b77efd9e20800000000000000
+      internalID: 3359120687119538673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_7
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 596
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb3d7dd433a82d10800000000000000
+      internalID: 2101108673617935281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_8
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a6dd8dee8c80140800000000000000
+      internalID: 4686216340445162098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 602
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7383acd8d0a06b0a0800000000000000
+      internalID: -6866289528550049737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 602
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf10a93b04272e90800000000000000
+      internalID: -7050627060995186754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_11
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2573f549591a610800000000000000
+      internalID: 1630749004569989826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_12
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4953efe666ab23a90800000000000000
+      internalID: -7335595893921532524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_13
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7495c5449401660800000000000000
+      internalID: 7354458749451978703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_14
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 595
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aa280be536552d0800000000000000
+      internalID: -3290614694384850397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_15
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 602
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ba9c75ca72919f0800000000000000
+      internalID: -497322662687036565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_16
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76082bc0fea6b2ab0800000000000000
+      internalID: -5031810583713644441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_17
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 595
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4152232ae5c23820800000000000000
+      internalID: 2896595119755120975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_18
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e910caedf446fb0800000000000000
+      internalID: -4655508297007129037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_19
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0290f2e6c34bea230800000000000000
+      internalID: 3652054519483664672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_20
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 602
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47750e4c935942590800000000000000
+      internalID: -7699865387547994252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_21
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c491a5955309d70800000000000000
+      internalID: 9047790309267295346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_22
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d94a83376ad90a0800000000000000
+      internalID: -6873154442495746675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_23
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c432ebc0ef51ab30800000000000000
+      internalID: 4296820938586076361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_24
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 602
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac2fda96ed4fe010800000000000000
+      internalID: 1220279676876827815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_25
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 602
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63680beec5504a0b0800000000000000
+      internalID: -5718439730154011082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_26
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 602
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16525117b4d13b100800000000000000
+      internalID: 122473824726099297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_27
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 602
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c02f26969badfd80800000000000000
+      internalID: -8215221482000801597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_28
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b7b1561579ba450800000000000000
+      internalID: 6101136496047913887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_29
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 602
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a2217a5039bdf0800000000000000
+      internalID: -164046746419025889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_30
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 602
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a335cffd942431510800000000000000
+      internalID: 1518630384411890490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_31
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 595
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d900afde3ef20f9a0800000000000000
+      internalID: -6201404030892506979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_32
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 602
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3993728ec43e38b30800000000000000
+      internalID: 4288521189638748563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_33
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 602
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238ace34577c15d80800000000000000
+      internalID: -8263604534783465422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_34
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 602
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4b7eaa4816fb610800000000000000
+      internalID: 1639136011817039018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_35
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 602
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8c1d27344c42be0800000000000000
+      internalID: -1502860581666699019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_36
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 602
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac646d0758c6290800000000000000
+      internalID: -7895789327009527146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_37
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966cd667100c144b0800000000000000
+      internalID: -5457870160881924503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_38
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 602
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcfbd971f5f4ca30800000000000000
+      internalID: 4234779967115492530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_39
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 618
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b2624df030a4140800000000000000
+      internalID: 4704576127260568353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_40
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a315628242e83aab0800000000000000
+      internalID: -4997994875507551942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_41
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 598
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a80f8f37842bc00800000000000000
+      internalID: 914873337244584497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_42
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 602
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bce4df0193193950800000000000000
+      internalID: 6429191456804891824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_43
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 602
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4212d4df997eaa0800000000000000
+      internalID: -6131763054441847565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_44
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2cf816d57669c80800000000000000
+      internalID: -8316346011126611271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_45
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 602
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52ed80fa261bb730800000000000000
+      internalID: 4015827866411197019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_46
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1bcf8f79bfcf060800000000000000
+      internalID: 6988737351908110832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_47
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ab598c90c59c7d0800000000000000
+      internalID: -2897683688146486729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_48
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 602
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940fc3e4a541e0580800000000000000
+      internalID: -8859121038898958263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_49
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 595
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376bb01a4c23cabf0800000000000000
+      internalID: -311818454098528653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_50
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 596
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0528c9fcba54760800000000000000
+      internalID: 7441542867471978739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_51
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 602
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe93bf824b91a610800000000000000
+      internalID: 1630755250265890549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_52
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 602
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9707a4ccb2ef110800000000000000
+      internalID: 1296521899151489445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_53
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 602
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9badcaf31b386920800000000000000
+      internalID: 2983699710131153819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_54
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 598
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a0c037f51868670800000000000000
+      internalID: 8540655990306769516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_55
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d981f4d5766627a0800000000000000
+      internalID: -6402317163990775343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_56
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bf66bd21a789af0800000000000000
+      internalID: -389427146358588575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_57
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c0c5d5e9767700800000000000000
+      internalID: 537751233558005038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_58
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 602
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25b953351870f2d0800000000000000
+      internalID: -3246963298882964180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_59
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 602
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c7035cd7e8e8900800000000000000
+      internalID: 688644463864609842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_60
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 602
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac83724e227185e0800000000000000
+      internalID: -1909119224019448667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_61
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 602
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434832f4c347a3960800000000000000
+      internalID: 7582500725006238772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_62
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 602
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8427afa738f10eef0800000000000000
+      internalID: -81030143728258488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_63
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 618
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56b579876a7024f0800000000000000
+      internalID: -855549344093981092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_64
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73e248fcbbcbf420800000000000000
+      internalID: 2664947616999203706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_65
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9bea023323a46d0800000000000000
+      internalID: -3005534606143342143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_66
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 602
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d4790c63aa8a6e0800000000000000
+      internalID: -1826022496762639034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_67
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 602
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b187c2e9934803c50800000000000000
+      internalID: 6642954833373198363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_68
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 602
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b27c8328be8cdf20800000000000000
+      internalID: 3448788336180490931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_69
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6423b002cac2920800000000000000
+      internalID: 2966935508157089460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_70
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648e7cea2abc2daa0800000000000000
+      internalID: -6137619442575087546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_71
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 602
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb12e67686265f900800000000000000
+      internalID: 717587916186853819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_72
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 598
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5117768350921ae40800000000000000
+      internalID: 5665854908606673173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_73
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 602
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea0def7785873500800000000000000
+      internalID: 375915910922046176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_74
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0140bec24265eb0800000000000000
+      internalID: -4731554583166054148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_75
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 602
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055c916ac84f07a60800000000000000
+      internalID: 7669899050331260240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_76
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 618
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f24977a427826b0800000000000000
+      internalID: -5320877295578894525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_77
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 602
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd62ab13b2c40230800000000000000
+      internalID: 3604219676321803736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_78
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 602
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c1732b213a03690800000000000000
+      internalID: -7624414868443554657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_79
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 602
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc63c0c556869ec80800000000000000
+      internalID: -8292982454280767797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_80
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 602
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f581c4c96561efb0800000000000000
+      internalID: -4620300237758429704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_81
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 602
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e35264aa74c89a0800000000000000
+      internalID: -6229525387913380289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_82
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 563
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ab4e2844ced7910800000000000000
+      internalID: 1836884002034989594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_83
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526b84aeb782fcc70800000000000000
+      internalID: 8993451493558892069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_84
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 563
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b524921d927a15cc0800000000000000
+      internalID: -3724011618814049701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_85
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42021a39808f47170800000000000000
+      internalID: 8175431939304529956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_86
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 563
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe2c00e4a0f790e0800000000000000
+      internalID: -2263075696806187331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_87
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f7f676b2c2c22f0800000000000000
+      internalID: -996372852625146069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_88
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539a1838020a9ca00800000000000000
+      internalID: 777328472203831605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_89
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 563
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba80055cb61cec5d0800000000000000
+      internalID: -3040280029812488021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_90
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01eb5796cd792e30800000000000000
+      internalID: 4479249596293046538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_91
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f5850d12cd4c670800000000000000
+      internalID: 8558207229698268950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_92
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 563
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ef9b7e35581e410800000000000000
+      internalID: 1504630345934962237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_93
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 563
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f5cc27f8e23ae50800000000000000
+      internalID: 6819345454410260313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_94
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 563
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34689a6ff9dfb0b90800000000000000
+      internalID: -7274441909606971837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_95
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 556
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ebebfa228808f70800000000000000
+      internalID: 9187492922394590807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_96
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928025c721a26c030800000000000000
+      internalID: 3514542818092779561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_97
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 563
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec0de31028a916d0800000000000000
+      internalID: -3019197219448484640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_98
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 563
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c316833df0454c0800000000000000
+      internalID: -4299794344373568497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_99
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 563
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593e1fb202e145b00800000000000000
+      internalID: 816310555985961877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_100
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037926dcf566a4ab0800000000000000
+      internalID: -5023089872724650192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_101
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 563
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87848b025552a3b60800000000000000
+      internalID: 7726529158258903160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_102
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 563
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca99582a14dafa50800000000000000
+      internalID: 6555785416402377417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_103
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 563
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9017840b9559bc550800000000000000
+      internalID: 6182199125938303241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_104
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a1063f2ef765590800000000000000
+      internalID: -7685815101338674536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_105
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 563
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccac4b2687b0e22f0800000000000000
+      internalID: -995845855922304308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_106
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 563
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69991e391200a1630800000000000000
+      internalID: 3898428571657542038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_107
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 563
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7ce5a4680bbc930800000000000000
+      internalID: 4164616371253987302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_108
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 563
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69c6337810e131a0800000000000000
+      internalID: -6831432764127524498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_109
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 563
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04b1f97d68595f60800000000000000
+      internalID: 8023541438357812234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_110
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 563
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa9135792228fac0800000000000000
+      internalID: -3821266722368677134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_111
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 563
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba455afb7f803a6b0800000000000000
+      internalID: -5286371677437602645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_112
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 556
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3c67cda06436260800000000000000
+      internalID: 7089587250873680811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_113
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 579
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f744a4738ac1ea8d0800000000000000
+      internalID: -2833295606761765761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_114
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 563
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833ae497cdee4aba0800000000000000
+      internalID: -6078470966347914440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_115
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 563
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c113939eefaebcc30800000000000000
+      internalID: 4380853443103371548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_116
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 563
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9ad67668e5c54c0800000000000000
+      internalID: -4297456013064427059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_117
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 563
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee6ca2dd211157b0800000000000000
+      internalID: -5237386003149459731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_118
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 563
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db687a76a22d3b6f0800000000000000
+      internalID: -669960839978580291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_119
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 563
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b27e0c7797d370800000000000000
+      internalID: 8347306993428641578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_120
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5beb795b7306060800000000000000
+      internalID: 6944611878479771104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_121
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c3bbc8c64dbc440800000000000000
+      internalID: 4957289377534000216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_122
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 563
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd15075d58a66c00800000000000000
+      internalID: 893586694925000141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_123
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 563
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8010c712ecd509300800000000000000
+      internalID: 256808318666539272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_124
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056d38c1c9010fa50800000000000000
+      internalID: 6552755720503416400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_125
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 556
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c42f2da439390620800000000000000
+      internalID: 2740784746638288072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_126
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c1a2d574635af50800000000000000
+      internalID: 6891974484894030966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_127
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 563
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95d4ddaf740919a0800000000000000
+      internalID: -6261968860458199650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_128
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 563
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3799afbcf21ef4ed0800000000000000
+      internalID: -2427474078727497357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_129
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ecbdcc7b96c7ac0800000000000000
+      internalID: -3856090942799098288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_130
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d11a63795ab97d0800000000000000
+      internalID: -2910550665289720561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_131
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 563
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3525838cb273fc40800000000000000
+      internalID: 5544901720209171775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_132
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 563
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f2b60d7328f3c30800000000000000
+      internalID: 4341331742039945014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_133
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 563
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d024a873730b30800000000000000
+      internalID: 4252369435154764255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_134
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a48aedbbd03e7e0800000000000000
+      internalID: -1737529930689263022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_135
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 563
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec080fd7d9b557c30800000000000000
+      internalID: 4356488946531729614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_136
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcb85f45433e22e0800000000000000
+      internalID: -2148723599432172292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_137
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 563
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6dfb341522c6290800000000000000
+      internalID: -7895898314262980939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_138
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 563
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e647759ee9e9559c0800000000000000
+      internalID: -3939067893708786578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_139
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 563
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b9eca1c36d67800800000000000000
+      internalID: 609910353191410451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_140
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 563
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abffaaf72adce6890800000000000000
+      internalID: -7462801434696024134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_141
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 563
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b5ff04b7821ac80800000000000000
+      internalID: -8313318927312659693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_142
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 563
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538feec7880a08720800000000000000
+      internalID: 2846451472570185781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_143
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 559
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1747ff99f163fdf30800000000000000
+      internalID: 4602456853551477873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Middle_East_Main_Text_144
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 563
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6b836b5fceb53e0800000000000000
+      internalID: -2063795464150927697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Middle_East_Main_Text_0: -3834464456648325476
+      01_Middle_East_Main_Text_1: 6283209705488646337
+      01_Middle_East_Main_Text_10: -7050627060995186754
+      01_Middle_East_Main_Text_100: -5023089872724650192
+      01_Middle_East_Main_Text_101: 7726529158258903160
+      01_Middle_East_Main_Text_102: 6555785416402377417
+      01_Middle_East_Main_Text_103: 6182199125938303241
+      01_Middle_East_Main_Text_104: -7685815101338674536
+      01_Middle_East_Main_Text_105: -995845855922304308
+      01_Middle_East_Main_Text_106: 3898428571657542038
+      01_Middle_East_Main_Text_107: 4164616371253987302
+      01_Middle_East_Main_Text_108: -6831432764127524498
+      01_Middle_East_Main_Text_109: 8023541438357812234
+      01_Middle_East_Main_Text_11: 1630749004569989826
+      01_Middle_East_Main_Text_110: -3821266722368677134
+      01_Middle_East_Main_Text_111: -5286371677437602645
+      01_Middle_East_Main_Text_112: 7089587250873680811
+      01_Middle_East_Main_Text_113: -2833295606761765761
+      01_Middle_East_Main_Text_114: -6078470966347914440
+      01_Middle_East_Main_Text_115: 4380853443103371548
+      01_Middle_East_Main_Text_116: -4297456013064427059
+      01_Middle_East_Main_Text_117: -5237386003149459731
+      01_Middle_East_Main_Text_118: -669960839978580291
+      01_Middle_East_Main_Text_119: 8347306993428641578
+      01_Middle_East_Main_Text_12: -7335595893921532524
+      01_Middle_East_Main_Text_120: 6944611878479771104
+      01_Middle_East_Main_Text_121: 4957289377534000216
+      01_Middle_East_Main_Text_122: 893586694925000141
+      01_Middle_East_Main_Text_123: 256808318666539272
+      01_Middle_East_Main_Text_124: 6552755720503416400
+      01_Middle_East_Main_Text_125: 2740784746638288072
+      01_Middle_East_Main_Text_126: 6891974484894030966
+      01_Middle_East_Main_Text_127: -6261968860458199650
+      01_Middle_East_Main_Text_128: -2427474078727497357
+      01_Middle_East_Main_Text_129: -3856090942799098288
+      01_Middle_East_Main_Text_13: 7354458749451978703
+      01_Middle_East_Main_Text_130: -2910550665289720561
+      01_Middle_East_Main_Text_131: 5544901720209171775
+      01_Middle_East_Main_Text_132: 4341331742039945014
+      01_Middle_East_Main_Text_133: 4252369435154764255
+      01_Middle_East_Main_Text_134: -1737529930689263022
+      01_Middle_East_Main_Text_135: 4356488946531729614
+      01_Middle_East_Main_Text_136: -2148723599432172292
+      01_Middle_East_Main_Text_137: -7895898314262980939
+      01_Middle_East_Main_Text_138: -3939067893708786578
+      01_Middle_East_Main_Text_139: 609910353191410451
+      01_Middle_East_Main_Text_14: -3290614694384850397
+      01_Middle_East_Main_Text_140: -7462801434696024134
+      01_Middle_East_Main_Text_141: -8313318927312659693
+      01_Middle_East_Main_Text_142: 2846451472570185781
+      01_Middle_East_Main_Text_143: 4602456853551477873
+      01_Middle_East_Main_Text_144: -2063795464150927697
+      01_Middle_East_Main_Text_15: -497322662687036565
+      01_Middle_East_Main_Text_16: -5031810583713644441
+      01_Middle_East_Main_Text_17: 2896595119755120975
+      01_Middle_East_Main_Text_18: -4655508297007129037
+      01_Middle_East_Main_Text_19: 3652054519483664672
+      01_Middle_East_Main_Text_2: 6084774456210027940
+      01_Middle_East_Main_Text_20: -7699865387547994252
+      01_Middle_East_Main_Text_21: 9047790309267295346
+      01_Middle_East_Main_Text_22: -6873154442495746675
+      01_Middle_East_Main_Text_23: 4296820938586076361
+      01_Middle_East_Main_Text_24: 1220279676876827815
+      01_Middle_East_Main_Text_25: -5718439730154011082
+      01_Middle_East_Main_Text_26: 122473824726099297
+      01_Middle_East_Main_Text_27: -8215221482000801597
+      01_Middle_East_Main_Text_28: 6101136496047913887
+      01_Middle_East_Main_Text_29: -164046746419025889
+      01_Middle_East_Main_Text_3: 898978781902293880
+      01_Middle_East_Main_Text_30: 1518630384411890490
+      01_Middle_East_Main_Text_31: -6201404030892506979
+      01_Middle_East_Main_Text_32: 4288521189638748563
+      01_Middle_East_Main_Text_33: -8263604534783465422
+      01_Middle_East_Main_Text_34: 1639136011817039018
+      01_Middle_East_Main_Text_35: -1502860581666699019
+      01_Middle_East_Main_Text_36: -7895789327009527146
+      01_Middle_East_Main_Text_37: -5457870160881924503
+      01_Middle_East_Main_Text_38: 4234779967115492530
+      01_Middle_East_Main_Text_39: 4704576127260568353
+      01_Middle_East_Main_Text_4: 836039766585113097
+      01_Middle_East_Main_Text_40: -4997994875507551942
+      01_Middle_East_Main_Text_41: 914873337244584497
+      01_Middle_East_Main_Text_42: 6429191456804891824
+      01_Middle_East_Main_Text_43: -6131763054441847565
+      01_Middle_East_Main_Text_44: -8316346011126611271
+      01_Middle_East_Main_Text_45: 4015827866411197019
+      01_Middle_East_Main_Text_46: 6988737351908110832
+      01_Middle_East_Main_Text_47: -2897683688146486729
+      01_Middle_East_Main_Text_48: -8859121038898958263
+      01_Middle_East_Main_Text_49: -311818454098528653
+      01_Middle_East_Main_Text_5: -8986975223426594817
+      01_Middle_East_Main_Text_50: 7441542867471978739
+      01_Middle_East_Main_Text_51: 1630755250265890549
+      01_Middle_East_Main_Text_52: 1296521899151489445
+      01_Middle_East_Main_Text_53: 2983699710131153819
+      01_Middle_East_Main_Text_54: 8540655990306769516
+      01_Middle_East_Main_Text_55: -6402317163990775343
+      01_Middle_East_Main_Text_56: -389427146358588575
+      01_Middle_East_Main_Text_57: 537751233558005038
+      01_Middle_East_Main_Text_58: -3246963298882964180
+      01_Middle_East_Main_Text_59: 688644463864609842
+      01_Middle_East_Main_Text_6: 3359120687119538673
+      01_Middle_East_Main_Text_60: -1909119224019448667
+      01_Middle_East_Main_Text_61: 7582500725006238772
+      01_Middle_East_Main_Text_62: -81030143728258488
+      01_Middle_East_Main_Text_63: -855549344093981092
+      01_Middle_East_Main_Text_64: 2664947616999203706
+      01_Middle_East_Main_Text_65: -3005534606143342143
+      01_Middle_East_Main_Text_66: -1826022496762639034
+      01_Middle_East_Main_Text_67: 6642954833373198363
+      01_Middle_East_Main_Text_68: 3448788336180490931
+      01_Middle_East_Main_Text_69: 2966935508157089460
+      01_Middle_East_Main_Text_7: 2101108673617935281
+      01_Middle_East_Main_Text_70: -6137619442575087546
+      01_Middle_East_Main_Text_71: 717587916186853819
+      01_Middle_East_Main_Text_72: 5665854908606673173
+      01_Middle_East_Main_Text_73: 375915910922046176
+      01_Middle_East_Main_Text_74: -4731554583166054148
+      01_Middle_East_Main_Text_75: 7669899050331260240
+      01_Middle_East_Main_Text_76: -5320877295578894525
+      01_Middle_East_Main_Text_77: 3604219676321803736
+      01_Middle_East_Main_Text_78: -7624414868443554657
+      01_Middle_East_Main_Text_79: -8292982454280767797
+      01_Middle_East_Main_Text_8: 4686216340445162098
+      01_Middle_East_Main_Text_80: -4620300237758429704
+      01_Middle_East_Main_Text_81: -6229525387913380289
+      01_Middle_East_Main_Text_82: 1836884002034989594
+      01_Middle_East_Main_Text_83: 8993451493558892069
+      01_Middle_East_Main_Text_84: -3724011618814049701
+      01_Middle_East_Main_Text_85: 8175431939304529956
+      01_Middle_East_Main_Text_86: -2263075696806187331
+      01_Middle_East_Main_Text_87: -996372852625146069
+      01_Middle_East_Main_Text_88: 777328472203831605
+      01_Middle_East_Main_Text_89: -3040280029812488021
+      01_Middle_East_Main_Text_9: -6866289528550049737
+      01_Middle_East_Main_Text_90: 4479249596293046538
+      01_Middle_East_Main_Text_91: 8558207229698268950
+      01_Middle_East_Main_Text_92: 1504630345934962237
+      01_Middle_East_Main_Text_93: 6819345454410260313
+      01_Middle_East_Main_Text_94: -7274441909606971837
+      01_Middle_East_Main_Text_95: 9187492922394590807
+      01_Middle_East_Main_Text_96: 3514542818092779561
+      01_Middle_East_Main_Text_97: -3019197219448484640
+      01_Middle_East_Main_Text_98: -4299794344373568497
+      01_Middle_East_Main_Text_99: 816310555985961877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

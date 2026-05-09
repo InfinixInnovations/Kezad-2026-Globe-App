@@ -1,0 +1,2990 @@
+fileFormatVersion: 2
+guid: a5e6c93ca95c48144af4d6971899e1a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 988765705723944020
+    second: Americas_00415_0
+  - first:
+      213: 7268748649704929676
+    second: Americas_00415_1
+  - first:
+      213: -5464991035052423312
+    second: Americas_00415_2
+  - first:
+      213: -7448267005255179855
+    second: Americas_00415_3
+  - first:
+      213: -8722838295026398338
+    second: Americas_00415_4
+  - first:
+      213: -819846618520104271
+    second: Americas_00415_5
+  - first:
+      213: 6929684784302623571
+    second: Americas_00415_6
+  - first:
+      213: 683980562002967709
+    second: Americas_00415_7
+  - first:
+      213: -5315148542494757845
+    second: Americas_00415_8
+  - first:
+      213: -6025247828992387290
+    second: Americas_00415_9
+  - first:
+      213: 4155787831852402683
+    second: Americas_00415_10
+  - first:
+      213: 7408019183756503277
+    second: Americas_00415_11
+  - first:
+      213: 4929300588271580921
+    second: Americas_00415_12
+  - first:
+      213: -3659028283332510993
+    second: Americas_00415_13
+  - first:
+      213: 3304959820160243109
+    second: Americas_00415_14
+  - first:
+      213: 5924013569155424406
+    second: Americas_00415_15
+  - first:
+      213: 8768282923816292159
+    second: Americas_00415_16
+  - first:
+      213: -6075258392085616693
+    second: Americas_00415_17
+  - first:
+      213: -1869307220368092316
+    second: Americas_00415_18
+  - first:
+      213: 7811628071184689471
+    second: Americas_00415_19
+  - first:
+      213: -1302972914762668844
+    second: Americas_00415_20
+  - first:
+      213: 8440134902017370618
+    second: Americas_00415_21
+  - first:
+      213: -420344087186959795
+    second: Americas_00415_22
+  - first:
+      213: 6610134241768593989
+    second: Americas_00415_23
+  - first:
+      213: -8058084426908405987
+    second: Americas_00415_24
+  - first:
+      213: 7931917889181772641
+    second: Americas_00415_25
+  - first:
+      213: -3172556554089355223
+    second: Americas_00415_26
+  - first:
+      213: 4192443080054116038
+    second: Americas_00415_27
+  - first:
+      213: -853501448698336111
+    second: Americas_00415_28
+  - first:
+      213: 3709747139153126657
+    second: Americas_00415_29
+  - first:
+      213: -448869752804439749
+    second: Americas_00415_30
+  - first:
+      213: -5641791052901544532
+    second: Americas_00415_31
+  - first:
+      213: -188751074406331371
+    second: Americas_00415_32
+  - first:
+      213: 1364647070967691251
+    second: Americas_00415_33
+  - first:
+      213: 6849792504976695582
+    second: Americas_00415_34
+  - first:
+      213: 3902116803710362780
+    second: Americas_00415_35
+  - first:
+      213: 6340299961459033736
+    second: Americas_00415_36
+  - first:
+      213: 4439986639935269955
+    second: Americas_00415_37
+  - first:
+      213: -9137735660713022084
+    second: Americas_00415_38
+  - first:
+      213: -8097851553481130943
+    second: Americas_00415_39
+  - first:
+      213: 6783575726849017960
+    second: Americas_00415_40
+  - first:
+      213: -7462932879599219632
+    second: Americas_00415_41
+  - first:
+      213: -2272556771894387602
+    second: Americas_00415_42
+  - first:
+      213: -8632134007846216460
+    second: Americas_00415_43
+  - first:
+      213: 1777448598113896051
+    second: Americas_00415_44
+  - first:
+      213: -4333395997108779437
+    second: Americas_00415_45
+  - first:
+      213: -8863845177734711977
+    second: Americas_00415_46
+  - first:
+      213: -5155499197760475480
+    second: Americas_00415_47
+  - first:
+      213: -7032599281466546164
+    second: Americas_00415_48
+  - first:
+      213: 6368679361186779290
+    second: Americas_00415_49
+  - first:
+      213: -6359341334452213256
+    second: Americas_00415_50
+  - first:
+      213: -1439063493507932402
+    second: Americas_00415_51
+  - first:
+      213: -3840352787043171619
+    second: Americas_00415_52
+  - first:
+      213: 3258791566502244025
+    second: Americas_00415_53
+  - first:
+      213: 2030891135281953773
+    second: Americas_00415_54
+  - first:
+      213: 768977717971685284
+    second: Americas_00415_55
+  - first:
+      213: -115601799093064513
+    second: Americas_00415_56
+  - first:
+      213: -1529130365963932208
+    second: Americas_00415_57
+  - first:
+      213: -7440870384427501161
+    second: Americas_00415_58
+  - first:
+      213: -3167205822812513055
+    second: Americas_00415_59
+  - first:
+      213: 7112101801268914138
+    second: Americas_00415_60
+  - first:
+      213: 3341124201278191581
+    second: Americas_00415_61
+  - first:
+      213: -4279516502242075729
+    second: Americas_00415_62
+  - first:
+      213: -8039487401100490813
+    second: Americas_00415_63
+  - first:
+      213: -8924579722636219441
+    second: Americas_00415_64
+  - first:
+      213: 2212640843998724213
+    second: Americas_00415_65
+  - first:
+      213: -9150130965887105384
+    second: Americas_00415_66
+  - first:
+      213: 1617588423363411137
+    second: Americas_00415_67
+  - first:
+      213: -1016107511314365226
+    second: Americas_00415_68
+  - first:
+      213: 1379769028790193007
+    second: Americas_00415_69
+  - first:
+      213: -8969653403456070263
+    second: Americas_00415_70
+  - first:
+      213: 7686210635790132639
+    second: Americas_00415_71
+  - first:
+      213: -7532576203257437590
+    second: Americas_00415_72
+  - first:
+      213: 7265242653050974830
+    second: Americas_00415_73
+  - first:
+      213: -8795427696279807486
+    second: Americas_00415_74
+  - first:
+      213: 1196350755106609096
+    second: Americas_00415_75
+  - first:
+      213: -922539081095386127
+    second: Americas_00415_76
+  - first:
+      213: -4042293987955034307
+    second: Americas_00415_77
+  - first:
+      213: -715813750252643056
+    second: Americas_00415_78
+  - first:
+      213: 7939981118462666053
+    second: Americas_00415_79
+  - first:
+      213: 7793497699184931120
+    second: Americas_00415_80
+  - first:
+      213: -5744216087859457823
+    second: Americas_00415_81
+  - first:
+      213: 3152216408808543996
+    second: Americas_00415_82
+  - first:
+      213: 1538707528643758272
+    second: Americas_00415_83
+  - first:
+      213: 9075648644499298157
+    second: Americas_00415_84
+  - first:
+      213: 3509904821462692541
+    second: Americas_00415_85
+  - first:
+      213: -7322315179881042514
+    second: Americas_00415_86
+  - first:
+      213: 4694946162826780912
+    second: Americas_00415_87
+  - first:
+      213: -7102332588476308128
+    second: Americas_00415_88
+  - first:
+      213: 1127505608425136619
+    second: Americas_00415_89
+  - first:
+      213: 9077256106090244559
+    second: Americas_00415_90
+  - first:
+      213: -4820756191913020472
+    second: Americas_00415_91
+  - first:
+      213: 3665348929259117484
+    second: Americas_00415_92
+  - first:
+      213: -7080047108462444512
+    second: Americas_00415_93
+  - first:
+      213: 5403373989635652298
+    second: Americas_00415_94
+  - first:
+      213: 5306263896383052924
+    second: Americas_00415_95
+  - first:
+      213: -4598919620711892806
+    second: Americas_00415_96
+  - first:
+      213: -5867649757243997863
+    second: Americas_00415_97
+  - first:
+      213: -9092326096796729458
+    second: Americas_00415_98
+  - first:
+      213: -8375032560073389209
+    second: Americas_00415_99
+  - first:
+      213: -5682758897175363129
+    second: Americas_00415_100
+  - first:
+      213: -3311605759078928251
+    second: Americas_00415_101
+  - first:
+      213: 4026914125786160143
+    second: Americas_00415_102
+  - first:
+      213: 6479923225291096438
+    second: Americas_00415_103
+  - first:
+      213: 5506975029195409594
+    second: Americas_00415_104
+  - first:
+      213: 1726519347424577809
+    second: Americas_00415_105
+  - first:
+      213: 9138055748562084616
+    second: Americas_00415_106
+  - first:
+      213: -512951356423091896
+    second: Americas_00415_107
+  - first:
+      213: -5406693364304389488
+    second: Americas_00415_108
+  - first:
+      213: -7109204887695450055
+    second: Americas_00415_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Americas_00415_0
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 677
+        width: 504
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c93cfab2dc8bd00800000000000000
+      internalID: 988765705723944020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_1
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 605
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89334ba268cfd460800000000000000
+      internalID: 7268748649704929676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_2
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077810fbb937824b0800000000000000
+      internalID: -5464991035052423312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 605
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1a08f0f9072a890800000000000000
+      internalID: -7448267005255179855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_4
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b07c749c042f680800000000000000
+      internalID: -8722838295026398338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_5
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 605
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2ddcc18d15f94f0800000000000000
+      internalID: -819846618520104271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_6
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 605
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b89c5a89f2b2060800000000000000
+      internalID: 6929684784302623571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_7
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 605
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c757f72bcfd7900800000000000000
+      internalID: 683980562002967709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_8
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 605
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c2a2cbf8ccc36b0800000000000000
+      internalID: -5315148542494757845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_9
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627173dc505026ca0800000000000000
+      internalID: -6025247828992387290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_10
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 605
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf70477c3035ca930800000000000000
+      internalID: 4155787831852402683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8e511c2329ec660800000000000000
+      internalID: 7408019183756503277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_12
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 605
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f63d0bb4c4686440800000000000000
+      internalID: 4929300588271580921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_13
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 605
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feabbd4a925883dc0800000000000000
+      internalID: -3659028283332510993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_14
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5179d22739ddd20800000000000000
+      internalID: 3304959820160243109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_15
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6906a1254f2563250800000000000000
+      internalID: 5924013569155424406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_16
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f8134ecd23fa970800000000000000
+      internalID: 8768282923816292159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_17
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 620
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7a6053ea850bba0800000000000000
+      internalID: -6075258392085616693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_18
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46313e1bcf2ee06e0800000000000000
+      internalID: -1869307220368092316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_19
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39ee6cc75a786c60800000000000000
+      internalID: 7811628071184689471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_20
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 605
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4ad979909eaede0800000000000000
+      internalID: -1302972914762668844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_21
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af92f13c9f1612570800000000000000
+      internalID: 8440134902017370618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_22
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4219cf9743aa2af0800000000000000
+      internalID: -420344087186959795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_23
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 605
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a5346221aebbb50800000000000000
+      internalID: 6610134241768593989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_24
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f640448eeeb2090800000000000000
+      internalID: -8058084426908405987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_25
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 605
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bee3c8b45d31e60800000000000000
+      internalID: 7931917889181772641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_26
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928aaab7f90d8f3d0800000000000000
+      internalID: -3172556554089355223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_27
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce8bafc4cc8e2a30800000000000000
+      internalID: 4192443080054116038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_28
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ced0754f0c724f0800000000000000
+      internalID: -853501448698336111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_29
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1056eb33e5bab7330800000000000000
+      internalID: 3709747139153126657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_30
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 605
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b398ca9865b45c9f0800000000000000
+      internalID: -448869752804439749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_31
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 605
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad83dacde454b1b0800000000000000
+      internalID: -5641791052901544532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_32
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c890bd5eb616df0800000000000000
+      internalID: -188751074406331371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_33
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f77ec4e74330f210800000000000000
+      internalID: 1364647070967691251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_34
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11e444ddf95f0f50800000000000000
+      internalID: 6849792504976695582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_35
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c942d350f8a172630800000000000000
+      internalID: 3902116803710362780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_36
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886403cf8354df750800000000000000
+      internalID: 6340299961459033736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_37
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c62d033500e9d30800000000000000
+      internalID: 4439986639935269955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_38
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7de7c394dd303180800000000000000
+      internalID: -9137735660713022084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_39
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c79e69ae6ae9f80800000000000000
+      internalID: -8097851553481130943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_40
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 605
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8684cc1ce2a142e50800000000000000
+      internalID: 6783575726849017960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_41
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 605
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cc7e816165e6890800000000000000
+      internalID: -7462932879599219632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_42
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c935f08a14670e0800000000000000
+      internalID: -2272556771894387602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_43
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 597
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcd1c8dadf743880800000000000000
+      internalID: -8632134007846216460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_44
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37648192514caa810800000000000000
+      internalID: 1777448598113896051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_45
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3564b39cc4facd3c0800000000000000
+      internalID: -4333395997108779437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_46
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755301506cb4df480800000000000000
+      internalID: -8863845177734711977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_47
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aeecad6bccf378b0800000000000000
+      internalID: -5155499197760475480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_48
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08e48cb630376e90800000000000000
+      internalID: -7032599281466546164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_49
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9056e3e228126850800000000000000
+      internalID: 6368679361186779290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_50
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 605
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f96482efb41fb7a0800000000000000
+      internalID: -6359341334452213256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_51
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f1a3c806b670ce0800000000000000
+      internalID: -1439063493507932402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_52
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd24c1cbc7354bac0800000000000000
+      internalID: -3840352787043171619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_53
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bea766f9ad893d20800000000000000
+      internalID: 3258791566502244025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_54
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb78f73abc2f2c10800000000000000
+      internalID: 2030891135281953773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_55
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af84e70925fbaa00800000000000000
+      internalID: 768977717971685284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_56
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 605
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc69a5b6cc456ef0800000000000000
+      internalID: -115601799093064513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_57
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dde479a80077cae0800000000000000
+      internalID: -1529130365963932208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_58
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799797c0fc7bcb890800000000000000
+      internalID: -7440870384427501161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_59
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec16b0b513db04d0800000000000000
+      internalID: -3167205822812513055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_60
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7ac0f18e243b260800000000000000
+      internalID: 7112101801268914138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_61
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 605
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7b5af42ce0e5e20800000000000000
+      internalID: 3341124201278191581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_62
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 605
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab50714a6a1c94c0800000000000000
+      internalID: -4279516502242075729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_63
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74d21cdc00e6090800000000000000
+      internalID: -8039487401100490813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_64
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb2d96d606852480800000000000000
+      internalID: -8924579722636219441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_65
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5708012ef11e4be10800000000000000
+      internalID: 2212640843998724213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_66
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 605
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8964ff1bd54340180800000000000000
+      internalID: -9150130965887105384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_67
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc3c57c914d27610800000000000000
+      internalID: 1617588423363411137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_68
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 601
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4408e1a9f06e1f0800000000000000
+      internalID: -1016107511314365226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_69
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b00211f9ce52310800000000000000
+      internalID: 1379769028790193007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_70
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 558
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d90a8b0c3658380800000000000000
+      internalID: -8969653403456070263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_71
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 558
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95a91799d7eaaa60800000000000000
+      internalID: 7686210635790132639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_72
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 558
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62a7493ad9e67790800000000000000
+      internalID: -7532576203257437590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_73
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62be1633b353d460800000000000000
+      internalID: 7265242653050974830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_74
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 558
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a1c934c1d50f580800000000000000
+      internalID: -8795427696279807486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_75
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c756e85caa4a9010800000000000000
+      internalID: 1196350755106609096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_76
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 558
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbe4e3f79b7233f0800000000000000
+      internalID: -922539081095386127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_77
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d373e32f803e6e7c0800000000000000
+      internalID: -4042293987955034307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_78
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 550
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01dd9dacf2be016f0800000000000000
+      internalID: -715813750252643056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_79
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 558
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545a64962ca703e60800000000000000
+      internalID: 7939981118462666053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_80
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031fdbd9dd0182c60800000000000000
+      internalID: 7793497699184931120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_81
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09d0af6e17840b0800000000000000
+      internalID: -5744216087859457823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_82
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 558
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6d0366f1ceebb20800000000000000
+      internalID: 3152216408808543996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_83
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 558
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8c70a48569a5510800000000000000
+      internalID: 1538707528643758272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_84
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67d2a97b5e23fd70800000000000000
+      internalID: 9075648644499298157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_85
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 558
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2f6beb6dfa5b030800000000000000
+      internalID: 3509904821462692541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_86
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead6db1a329e16a90800000000000000
+      internalID: -7322315179881042514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_87
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 558
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0afd209acc72140800000000000000
+      internalID: 4694946162826780912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_88
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065603bf3227f6d90800000000000000
+      internalID: -7102332588476308128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_89
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 558
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1e0788064b5af00800000000000000
+      internalID: 1127505608425136619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_90
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc921cac554e8fd70800000000000000
+      internalID: 9077256106090244559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_91
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 558
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c37240f8cb391db0800000000000000
+      internalID: -4820756191913020472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_92
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 558
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab195a6e6fedd230800000000000000
+      internalID: 3665348929259117484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_93
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0208013aaae9ebd90800000000000000
+      internalID: -7080047108462444512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_94
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca71d8e304acfa40800000000000000
+      internalID: 5403373989635652298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_95
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 558
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c546466e2a3a940800000000000000
+      internalID: 5306263896383052924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_96
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 558
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8b4e898fa5d20c0800000000000000
+      internalID: -4598919620711892806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_97
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951801942abe19ea0800000000000000
+      internalID: -5867649757243997863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_98
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fba62969191d180800000000000000
+      internalID: -9092326096796729458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_99
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 558
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bce7a6248e5cb80800000000000000
+      internalID: -8375032560073389209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_100
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 558
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c10cad34e8c221b0800000000000000
+      internalID: -5682758897175363129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_101
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 558
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58076f59b10da02d0800000000000000
+      internalID: -3311605759078928251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_102
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 558
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c9c78df0972e730800000000000000
+      internalID: 4026914125786160143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_103
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671874f57df4de950800000000000000
+      internalID: 6479923225291096438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_104
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 558
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab88322ac94bc6c40800000000000000
+      internalID: 5506975029195409594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_105
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119c411f234d5f710800000000000000
+      internalID: 1726519347424577809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_106
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 558
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80362cea945e0de70800000000000000
+      internalID: 9138055748562084616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_107
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 558
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849c8558571a1e8f0800000000000000
+      internalID: -512951356423091896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_108
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09adc23f70197f4b0800000000000000
+      internalID: -5406693364304389488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Americas_00415_109
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 558
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930217122d7075d90800000000000000
+      internalID: -7109204887695450055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Americas_00415_0: 988765705723944020
+      Americas_00415_1: 7268748649704929676
+      Americas_00415_10: 4155787831852402683
+      Americas_00415_100: -5682758897175363129
+      Americas_00415_101: -3311605759078928251
+      Americas_00415_102: 4026914125786160143
+      Americas_00415_103: 6479923225291096438
+      Americas_00415_104: 5506975029195409594
+      Americas_00415_105: 1726519347424577809
+      Americas_00415_106: 9138055748562084616
+      Americas_00415_107: -512951356423091896
+      Americas_00415_108: -5406693364304389488
+      Americas_00415_109: -7109204887695450055
+      Americas_00415_11: 7408019183756503277
+      Americas_00415_12: 4929300588271580921
+      Americas_00415_13: -3659028283332510993
+      Americas_00415_14: 3304959820160243109
+      Americas_00415_15: 5924013569155424406
+      Americas_00415_16: 8768282923816292159
+      Americas_00415_17: -6075258392085616693
+      Americas_00415_18: -1869307220368092316
+      Americas_00415_19: 7811628071184689471
+      Americas_00415_2: -5464991035052423312
+      Americas_00415_20: -1302972914762668844
+      Americas_00415_21: 8440134902017370618
+      Americas_00415_22: -420344087186959795
+      Americas_00415_23: 6610134241768593989
+      Americas_00415_24: -8058084426908405987
+      Americas_00415_25: 7931917889181772641
+      Americas_00415_26: -3172556554089355223
+      Americas_00415_27: 4192443080054116038
+      Americas_00415_28: -853501448698336111
+      Americas_00415_29: 3709747139153126657
+      Americas_00415_3: -7448267005255179855
+      Americas_00415_30: -448869752804439749
+      Americas_00415_31: -5641791052901544532
+      Americas_00415_32: -188751074406331371
+      Americas_00415_33: 1364647070967691251
+      Americas_00415_34: 6849792504976695582
+      Americas_00415_35: 3902116803710362780
+      Americas_00415_36: 6340299961459033736
+      Americas_00415_37: 4439986639935269955
+      Americas_00415_38: -9137735660713022084
+      Americas_00415_39: -8097851553481130943
+      Americas_00415_4: -8722838295026398338
+      Americas_00415_40: 6783575726849017960
+      Americas_00415_41: -7462932879599219632
+      Americas_00415_42: -2272556771894387602
+      Americas_00415_43: -8632134007846216460
+      Americas_00415_44: 1777448598113896051
+      Americas_00415_45: -4333395997108779437
+      Americas_00415_46: -8863845177734711977
+      Americas_00415_47: -5155499197760475480
+      Americas_00415_48: -7032599281466546164
+      Americas_00415_49: 6368679361186779290
+      Americas_00415_5: -819846618520104271
+      Americas_00415_50: -6359341334452213256
+      Americas_00415_51: -1439063493507932402
+      Americas_00415_52: -3840352787043171619
+      Americas_00415_53: 3258791566502244025
+      Americas_00415_54: 2030891135281953773
+      Americas_00415_55: 768977717971685284
+      Americas_00415_56: -115601799093064513
+      Americas_00415_57: -1529130365963932208
+      Americas_00415_58: -7440870384427501161
+      Americas_00415_59: -3167205822812513055
+      Americas_00415_6: 6929684784302623571
+      Americas_00415_60: 7112101801268914138
+      Americas_00415_61: 3341124201278191581
+      Americas_00415_62: -4279516502242075729
+      Americas_00415_63: -8039487401100490813
+      Americas_00415_64: -8924579722636219441
+      Americas_00415_65: 2212640843998724213
+      Americas_00415_66: -9150130965887105384
+      Americas_00415_67: 1617588423363411137
+      Americas_00415_68: -1016107511314365226
+      Americas_00415_69: 1379769028790193007
+      Americas_00415_7: 683980562002967709
+      Americas_00415_70: -8969653403456070263
+      Americas_00415_71: 7686210635790132639
+      Americas_00415_72: -7532576203257437590
+      Americas_00415_73: 7265242653050974830
+      Americas_00415_74: -8795427696279807486
+      Americas_00415_75: 1196350755106609096
+      Americas_00415_76: -922539081095386127
+      Americas_00415_77: -4042293987955034307
+      Americas_00415_78: -715813750252643056
+      Americas_00415_79: 7939981118462666053
+      Americas_00415_8: -5315148542494757845
+      Americas_00415_80: 7793497699184931120
+      Americas_00415_81: -5744216087859457823
+      Americas_00415_82: 3152216408808543996
+      Americas_00415_83: 1538707528643758272
+      Americas_00415_84: 9075648644499298157
+      Americas_00415_85: 3509904821462692541
+      Americas_00415_86: -7322315179881042514
+      Americas_00415_87: 4694946162826780912
+      Americas_00415_88: -7102332588476308128
+      Americas_00415_89: 1127505608425136619
+      Americas_00415_9: -6025247828992387290
+      Americas_00415_90: 9077256106090244559
+      Americas_00415_91: -4820756191913020472
+      Americas_00415_92: 3665348929259117484
+      Americas_00415_93: -7080047108462444512
+      Americas_00415_94: 5403373989635652298
+      Americas_00415_95: 5306263896383052924
+      Americas_00415_96: -4598919620711892806
+      Americas_00415_97: -5867649757243997863
+      Americas_00415_98: -9092326096796729458
+      Americas_00415_99: -8375032560073389209
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

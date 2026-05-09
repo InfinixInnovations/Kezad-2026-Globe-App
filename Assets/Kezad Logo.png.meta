@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 9c1f1ca6d5b12c74598c72b71b17defa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2450858071775866881
+    second: Kezad Logo_0
+  - first:
+      213: -7797642710297603415
+    second: Kezad Logo_1
+  - first:
+      213: 3552589046307431023
+    second: Kezad Logo_2
+  - first:
+      213: 4578130902706305007
+    second: Kezad Logo_3
+  - first:
+      213: 6560847098123178188
+    second: Kezad Logo_4
+  - first:
+      213: -977892398556406301
+    second: Kezad Logo_5
+  - first:
+      213: 2647117594656257635
+    second: Kezad Logo_6
+  - first:
+      213: -8392803986323315055
+    second: Kezad Logo_7
+  - first:
+      213: 4789050632192124378
+    second: Kezad Logo_8
+  - first:
+      213: 376724571384379933
+    second: Kezad Logo_9
+  - first:
+      213: -1708917685522660332
+    second: Kezad Logo_10
+  - first:
+      213: 6861810705273370454
+    second: Kezad Logo_11
+  - first:
+      213: -5636425877279544436
+    second: Kezad Logo_12
+  - first:
+      213: -3838689172611931336
+    second: Kezad Logo_13
+  - first:
+      213: 2464134090975074995
+    second: Kezad Logo_14
+  - first:
+      213: -5528389345805628401
+    second: Kezad Logo_15
+  - first:
+      213: 1795808853041686297
+    second: Kezad Logo_16
+  - first:
+      213: -270150235680259637
+    second: Kezad Logo_17
+  - first:
+      213: 4268337829818397575
+    second: Kezad Logo_18
+  - first:
+      213: -8421537091681610904
+    second: Kezad Logo_19
+  - first:
+      213: -8081251356811588382
+    second: Kezad Logo_20
+  - first:
+      213: -3377819663241179297
+    second: Kezad Logo_21
+  - first:
+      213: 2859727718760278681
+    second: Kezad Logo_22
+  - first:
+      213: -1357510875865455392
+    second: Kezad Logo_23
+  - first:
+      213: -4213681700428001587
+    second: Kezad Logo_24
+  - first:
+      213: 8362741810064200637
+    second: Kezad Logo_25
+  - first:
+      213: 994341597497246711
+    second: Kezad Logo_26
+  - first:
+      213: -7295296748431645430
+    second: Kezad Logo_27
+  - first:
+      213: -5378635469360400316
+    second: Kezad Logo_28
+  - first:
+      213: -4408892265253654367
+    second: Kezad Logo_29
+  - first:
+      213: 8593299622354491381
+    second: Kezad Logo_30
+  - first:
+      213: 3940666608126097838
+    second: Kezad Logo_31
+  - first:
+      213: 6293925558318408561
+    second: Kezad Logo_32
+  - first:
+      213: 5435605368622850066
+    second: Kezad Logo_33
+  - first:
+      213: -2231311949768624742
+    second: Kezad Logo_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kezad Logo_0
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 289
+        width: 33
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100791b5e62330220800000000000000
+      internalID: 2450858071775866881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_1
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 293
+        width: 25
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a21c47c44539c390800000000000000
+      internalID: -7797642710297603415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_2
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 259
+        width: 477
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62291a4ae45d4130800000000000000
+      internalID: 3552589046307431023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_3
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 379
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe73c0fccc9c88f30800000000000000
+      internalID: 4578130902706305007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_4
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 293
+        width: 212
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0d845ccafcc0b50800000000000000
+      internalID: 6560847098123178188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_5
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 382
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9d7b6b04dd62f0800000000000000
+      internalID: -977892398556406301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_6
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 382
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3663c246d637cb420800000000000000
+      internalID: 2647117594656257635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 267
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19667bdcd35c68b80800000000000000
+      internalID: -8392803986323315055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 304
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5eb2f2d20267240800000000000000
+      internalID: 4789050632192124378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 304
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1af68f60056a3500800000000000000
+      internalID: 376724571384379933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_10
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 267
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4140a045b64b848e0800000000000000
+      internalID: -1708917685522660332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_11
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 293
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657bac32b7c0a3f50800000000000000
+      internalID: 6861810705273370454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_12
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 259
+        width: 434
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8beee5178467c1b0800000000000000
+      internalID: -5636425877279544436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 236
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833e357298c3abac0800000000000000
+      internalID: -3838689172611931336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 170
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3badf7376ec523220800000000000000
+      internalID: 2464134090975074995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_15
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 236
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c833f3e273743b0800000000000000
+      internalID: -5528389345805628401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 197
+        width: 139
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9172d0223aefbe810800000000000000
+      internalID: 1795808853041686297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_17
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 197
+        width: 139
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc14a4ebacb304cf0800000000000000
+      internalID: -270150235680259637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_18
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 74
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783ffaf34ae2c3b30800000000000000
+      internalID: 4268337829818397575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_19
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 149
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8639a8362a0b02b80800000000000000
+      internalID: -8421537091681610904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_20
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 74
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec0a9015b0a9df80800000000000000
+      internalID: -8081251356811588382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_21
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 149
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f0e29a9e29f11d0800000000000000
+      internalID: -3377819663241179297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_22
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 67
+        width: 106
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a6b0f653bcfa720800000000000000
+      internalID: 2859727718760278681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_23
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 67
+        width: 94
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e46f410d07292de0800000000000000
+      internalID: -1357510875865455392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_24
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 67
+        width: 107
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcecc6981def585c0800000000000000
+      internalID: -4213681700428001587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_25
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 67
+        width: 128
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db31f295e5d6e0470800000000000000
+      internalID: 8362741810064200637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_26
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 67
+        width: 122
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3c7382a6c9ccd00800000000000000
+      internalID: 994341597497246711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_27
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 64
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a056baa6246e1ca90800000000000000
+      internalID: -7295296748431645430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_28
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 67
+        width: 108
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448f470b98f3b55b0800000000000000
+      internalID: -5378635469360400316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_29
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 64
+        width: 133
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0b69418d770d2c0800000000000000
+      internalID: -4408892265253654367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_30
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 64
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f710fe2a78814770800000000000000
+      internalID: 8593299622354491381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_31
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 67
+        width: 107
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9799bc66f00b630800000000000000
+      internalID: 3940666608126097838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_32
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 94
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173225ad2f3885750800000000000000
+      internalID: 6293925558318408561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_33
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 33
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210a8ff98462f6b40800000000000000
+      internalID: 5435605368622850066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kezad Logo_34
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 94
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95f4fa8a99c801e0800000000000000
+      internalID: -2231311949768624742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kezad Logo_0: 2450858071775866881
+      Kezad Logo_1: -7797642710297603415
+      Kezad Logo_10: -1708917685522660332
+      Kezad Logo_11: 6861810705273370454
+      Kezad Logo_12: -5636425877279544436
+      Kezad Logo_13: -3838689172611931336
+      Kezad Logo_14: 2464134090975074995
+      Kezad Logo_15: -5528389345805628401
+      Kezad Logo_16: 1795808853041686297
+      Kezad Logo_17: -270150235680259637
+      Kezad Logo_18: 4268337829818397575
+      Kezad Logo_19: -8421537091681610904
+      Kezad Logo_2: 3552589046307431023
+      Kezad Logo_20: -8081251356811588382
+      Kezad Logo_21: -3377819663241179297
+      Kezad Logo_22: 2859727718760278681
+      Kezad Logo_23: -1357510875865455392
+      Kezad Logo_24: -4213681700428001587
+      Kezad Logo_25: 8362741810064200637
+      Kezad Logo_26: 994341597497246711
+      Kezad Logo_27: -7295296748431645430
+      Kezad Logo_28: -5378635469360400316
+      Kezad Logo_29: -4408892265253654367
+      Kezad Logo_3: 4578130902706305007
+      Kezad Logo_30: 8593299622354491381
+      Kezad Logo_31: 3940666608126097838
+      Kezad Logo_32: 6293925558318408561
+      Kezad Logo_33: 5435605368622850066
+      Kezad Logo_34: -2231311949768624742
+      Kezad Logo_4: 6560847098123178188
+      Kezad Logo_5: -977892398556406301
+      Kezad Logo_6: 2647117594656257635
+      Kezad Logo_7: -8392803986323315055
+      Kezad Logo_8: 4789050632192124378
+      Kezad Logo_9: 376724571384379933
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

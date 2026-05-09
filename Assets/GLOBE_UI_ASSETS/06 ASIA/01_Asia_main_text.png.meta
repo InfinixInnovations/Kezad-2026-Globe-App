@@ -1,0 +1,2756 @@
+fileFormatVersion: 2
+guid: 8cadfc19f30dad047be52f18ab91d2e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7098665925569868494
+    second: 01_Asia_main_text_0
+  - first:
+      213: 3504837616573176784
+    second: 01_Asia_main_text_1
+  - first:
+      213: 8541996534633790566
+    second: 01_Asia_main_text_2
+  - first:
+      213: -8945184704310027695
+    second: 01_Asia_main_text_3
+  - first:
+      213: -7443724378146952878
+    second: 01_Asia_main_text_4
+  - first:
+      213: 2288750135995061365
+    second: 01_Asia_main_text_5
+  - first:
+      213: 7931779253492415851
+    second: 01_Asia_main_text_6
+  - first:
+      213: -2836796468777807724
+    second: 01_Asia_main_text_7
+  - first:
+      213: 8328822977000352423
+    second: 01_Asia_main_text_8
+  - first:
+      213: 4824548048165450779
+    second: 01_Asia_main_text_9
+  - first:
+      213: -5122667593142437862
+    second: 01_Asia_main_text_10
+  - first:
+      213: 3761713734000675966
+    second: 01_Asia_main_text_11
+  - first:
+      213: 2818831724858096199
+    second: 01_Asia_main_text_12
+  - first:
+      213: 3487396180213764768
+    second: 01_Asia_main_text_13
+  - first:
+      213: -2624757323246089350
+    second: 01_Asia_main_text_14
+  - first:
+      213: 7534257619081924661
+    second: 01_Asia_main_text_15
+  - first:
+      213: 8475393700900137774
+    second: 01_Asia_main_text_16
+  - first:
+      213: -3148787321313938738
+    second: 01_Asia_main_text_17
+  - first:
+      213: -4414176300712950904
+    second: 01_Asia_main_text_18
+  - first:
+      213: -3266876175530648518
+    second: 01_Asia_main_text_19
+  - first:
+      213: -4813493138276397343
+    second: 01_Asia_main_text_20
+  - first:
+      213: 3497270292094852331
+    second: 01_Asia_main_text_21
+  - first:
+      213: 1772482020676983949
+    second: 01_Asia_main_text_22
+  - first:
+      213: -4761016784504925853
+    second: 01_Asia_main_text_23
+  - first:
+      213: -6584466591651067125
+    second: 01_Asia_main_text_24
+  - first:
+      213: -3679854486110142139
+    second: 01_Asia_main_text_25
+  - first:
+      213: -5331389372189161440
+    second: 01_Asia_main_text_26
+  - first:
+      213: -5845511078965337589
+    second: 01_Asia_main_text_27
+  - first:
+      213: -4028772987398766477
+    second: 01_Asia_main_text_28
+  - first:
+      213: -6294317106648817150
+    second: 01_Asia_main_text_29
+  - first:
+      213: -983603215874441728
+    second: 01_Asia_main_text_30
+  - first:
+      213: -2704008068759802475
+    second: 01_Asia_main_text_31
+  - first:
+      213: 2625196092464581397
+    second: 01_Asia_main_text_32
+  - first:
+      213: 2516139210688081911
+    second: 01_Asia_main_text_33
+  - first:
+      213: -7550212098395773475
+    second: 01_Asia_main_text_34
+  - first:
+      213: 7169520844154037384
+    second: 01_Asia_main_text_35
+  - first:
+      213: -1426108310210145310
+    second: 01_Asia_main_text_36
+  - first:
+      213: 6342911364903393398
+    second: 01_Asia_main_text_37
+  - first:
+      213: -8415721111001961480
+    second: 01_Asia_main_text_38
+  - first:
+      213: 6974967424886852324
+    second: 01_Asia_main_text_39
+  - first:
+      213: 3315217444309494017
+    second: 01_Asia_main_text_40
+  - first:
+      213: 8086180283899705130
+    second: 01_Asia_main_text_41
+  - first:
+      213: -640427856723588522
+    second: 01_Asia_main_text_42
+  - first:
+      213: -7830864690494030356
+    second: 01_Asia_main_text_43
+  - first:
+      213: 8188469090013947778
+    second: 01_Asia_main_text_44
+  - first:
+      213: -1812778988546465491
+    second: 01_Asia_main_text_45
+  - first:
+      213: 4065894753568157747
+    second: 01_Asia_main_text_46
+  - first:
+      213: -8110414183230802365
+    second: 01_Asia_main_text_47
+  - first:
+      213: -5610934244681273610
+    second: 01_Asia_main_text_48
+  - first:
+      213: 6722386121050531726
+    second: 01_Asia_main_text_49
+  - first:
+      213: 6965068706969691875
+    second: 01_Asia_main_text_50
+  - first:
+      213: -3587304081006141990
+    second: 01_Asia_main_text_51
+  - first:
+      213: -3171691252101032825
+    second: 01_Asia_main_text_52
+  - first:
+      213: 7823169782136184850
+    second: 01_Asia_main_text_53
+  - first:
+      213: 8962807509199261715
+    second: 01_Asia_main_text_54
+  - first:
+      213: -3675678785603336559
+    second: 01_Asia_main_text_55
+  - first:
+      213: 5285239567493548756
+    second: 01_Asia_main_text_56
+  - first:
+      213: -3767217516661097976
+    second: 01_Asia_main_text_57
+  - first:
+      213: -5008195709891856286
+    second: 01_Asia_main_text_58
+  - first:
+      213: 3980626599036802138
+    second: 01_Asia_main_text_59
+  - first:
+      213: -2218551660421664625
+    second: 01_Asia_main_text_60
+  - first:
+      213: -3851264479177570719
+    second: 01_Asia_main_text_61
+  - first:
+      213: 6856746535323011837
+    second: 01_Asia_main_text_62
+  - first:
+      213: 2581118412284798202
+    second: 01_Asia_main_text_63
+  - first:
+      213: 7775482935138442442
+    second: 01_Asia_main_text_64
+  - first:
+      213: -529983951175744764
+    second: 01_Asia_main_text_65
+  - first:
+      213: 4901012821592614371
+    second: 01_Asia_main_text_66
+  - first:
+      213: 2975435937471874804
+    second: 01_Asia_main_text_67
+  - first:
+      213: -2626355557496436762
+    second: 01_Asia_main_text_68
+  - first:
+      213: -1510307858805462457
+    second: 01_Asia_main_text_69
+  - first:
+      213: 3841616729509046456
+    second: 01_Asia_main_text_70
+  - first:
+      213: 5190305558460785534
+    second: 01_Asia_main_text_71
+  - first:
+      213: 8304211015480883552
+    second: 01_Asia_main_text_72
+  - first:
+      213: -8355349011040403048
+    second: 01_Asia_main_text_73
+  - first:
+      213: 6048251090473660042
+    second: 01_Asia_main_text_74
+  - first:
+      213: 8498997919032734983
+    second: 01_Asia_main_text_75
+  - first:
+      213: 6455758304933976956
+    second: 01_Asia_main_text_76
+  - first:
+      213: 2764615495106722488
+    second: 01_Asia_main_text_77
+  - first:
+      213: -8700452499429218287
+    second: 01_Asia_main_text_78
+  - first:
+      213: 5472383175627500409
+    second: 01_Asia_main_text_79
+  - first:
+      213: 4236154131956327904
+    second: 01_Asia_main_text_80
+  - first:
+      213: 2341093943426788267
+    second: 01_Asia_main_text_81
+  - first:
+      213: -8221296999538588263
+    second: 01_Asia_main_text_82
+  - first:
+      213: 8538789565381490275
+    second: 01_Asia_main_text_83
+  - first:
+      213: -8511764588651772271
+    second: 01_Asia_main_text_84
+  - first:
+      213: 5494853418564994761
+    second: 01_Asia_main_text_85
+  - first:
+      213: -6699053885135936128
+    second: 01_Asia_main_text_86
+  - first:
+      213: 7345723279172792359
+    second: 01_Asia_main_text_87
+  - first:
+      213: 5852244814194270390
+    second: 01_Asia_main_text_88
+  - first:
+      213: 6056564165874855589
+    second: 01_Asia_main_text_89
+  - first:
+      213: -1745987404120501167
+    second: 01_Asia_main_text_90
+  - first:
+      213: -4015982358815577598
+    second: 01_Asia_main_text_91
+  - first:
+      213: 2273008281450692218
+    second: 01_Asia_main_text_92
+  - first:
+      213: -462269313060633540
+    second: 01_Asia_main_text_93
+  - first:
+      213: 7490731679243621869
+    second: 01_Asia_main_text_94
+  - first:
+      213: 4879503176034568067
+    second: 01_Asia_main_text_95
+  - first:
+      213: -6764638035564531260
+    second: 01_Asia_main_text_96
+  - first:
+      213: 8428096596202784651
+    second: 01_Asia_main_text_97
+  - first:
+      213: -7416189608661297150
+    second: 01_Asia_main_text_98
+  - first:
+      213: 8032461511052334827
+    second: 01_Asia_main_text_99
+  - first:
+      213: -3977435745517406074
+    second: 01_Asia_main_text_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Asia_main_text_0
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 677
+        width: 504
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d0d3773f87c7d90800000000000000
+      internalID: -7098665925569868494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_1
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 598
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db554b2e3fa3a030800000000000000
+      internalID: 3504837616573176784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cf67f37944b8670800000000000000
+      internalID: 8541996534633790566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_3
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ad751b7e15cd380800000000000000
+      internalID: -8945184704310027695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_4
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259a2aadd1492b890800000000000000
+      internalID: -7443724378146952878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_5
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 598
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574dc935f1643cf10800000000000000
+      internalID: 2288750135995061365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_6
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 592
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d7a39e437531e60800000000000000
+      internalID: 7931779253492415851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_7
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4909a6244aca1a8d0800000000000000
+      internalID: -2836796468777807724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_8
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 598
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aaa73d9e5ce59370800000000000000
+      internalID: 8328822977000352423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_9
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b4b463ec34f240800000000000000
+      internalID: 4824548048165450779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_10
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18f65017f0a8e8b0800000000000000
+      internalID: -5122667593142437862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_11
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c81dde5ba443430800000000000000
+      internalID: 3761713734000675966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ab4c9d4808e1720800000000000000
+      internalID: 2818831724858096199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_13
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a212b05958b56030800000000000000
+      internalID: 3487396180213764768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_14
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bcf4efe1df29bd0800000000000000
+      internalID: -2624757323246089350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_15
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 598
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53098a7e26f0f8860800000000000000
+      internalID: 7534257619081924661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_16
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b6cb99aa5ae9570800000000000000
+      internalID: 8475393700900137774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_17
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec234df3d924d44d0800000000000000
+      internalID: -3148787321313938738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_18
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8838e04ba02bdb2c0800000000000000
+      internalID: -4414176300712950904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_19
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 591
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c1f405d69b9a2d0800000000000000
+      internalID: -3266876175530648518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_20
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 598
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee41446e79033db0800000000000000
+      internalID: -4813493138276397343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_21
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec17d32dccc88030800000000000000
+      internalID: 3497270292094852331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_22
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cd73db10f199810800000000000000
+      internalID: 1772482020676983949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_23
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 598
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36159ed95787dedb0800000000000000
+      internalID: -4761016784504925853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_24
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b063955864f94a0800000000000000
+      internalID: -6584466591651067125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_25
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 598
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541074277d78eecc0800000000000000
+      internalID: -3679854486110142139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_26
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0284f57ec991306b0800000000000000
+      internalID: -5331389372189161440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_27
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0229aff4a290eea0800000000000000
+      internalID: -5845511078965337589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_28
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 598
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3704865305ce618c0800000000000000
+      internalID: -4028772987398766477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_29
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 598
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2026882b0f716a8a0800000000000000
+      internalID: -6294317106648817150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_30
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e3fd5261a8952f0800000000000000
+      internalID: -983603215874441728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_31
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d28c7ecfe697ad0800000000000000
+      internalID: -2704008068759802475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_32
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 598
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b481defe19e6420800000000000000
+      internalID: 2625196092464581397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_33
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffae72f74f1be220800000000000000
+      internalID: 2516139210688081911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_34
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd563486912483790800000000000000
+      internalID: -7550212098395773475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_35
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8846f85d8314f7360800000000000000
+      internalID: 7169520844154037384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_36
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e311b63c02753ce0800000000000000
+      internalID: -1426108310210145310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_37
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678dadab74c860850800000000000000
+      internalID: 6342911364903393398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_38
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbe8f9ec3a553b80800000000000000
+      internalID: -8415721111001961480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_39
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 598
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea4d400bef0cc060800000000000000
+      internalID: 6974967424886852324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_40
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109ee3963b4020e20800000000000000
+      internalID: 3315217444309494017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_41
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27fb933022e73070800000000000000
+      internalID: 8086180283899705130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_42
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 598
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac9b7e14ebc17f0800000000000000
+      internalID: -640427856723588522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_43
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced34febd0e235390800000000000000
+      internalID: -7830864690494030356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_44
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 591
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2872c84c04943a170800000000000000
+      internalID: 8188469090013947778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_45
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 594
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21656b4d17b7d6e0800000000000000
+      internalID: -1812778988546465491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_46
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 598
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330fd808cb5fc6830800000000000000
+      internalID: 4065894753568157747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_47
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346fc3b6545027f80800000000000000
+      internalID: -8110414183230802365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_48
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 591
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fea2bf4805f122b0800000000000000
+      internalID: -5610934244681273610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_49
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87ab347f86ba4d50800000000000000
+      internalID: 6722386121050531726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_50
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62e132615e8a060800000000000000
+      internalID: 6965068706969691875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_51
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 598
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addd156d1f5573ec0800000000000000
+      internalID: -3587304081006141990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_52
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 598
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784dd4d4c93ebf3d0800000000000000
+      internalID: -3171691252101032825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_53
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2102cc9c77b719c60800000000000000
+      internalID: 7823169782136184850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_54
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310960051f9426c70800000000000000
+      internalID: 8962807509199261715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_55
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1968cab7e9d5dfcc0800000000000000
+      internalID: -3675678785603336559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_56
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 598
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daca4d5261f85940800000000000000
+      internalID: 5285239567493548756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_57
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a39cfc0a728bbc0800000000000000
+      internalID: -3767217516661097976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_58
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 598
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268b24259805f7ab0800000000000000
+      internalID: -5008195709891856286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_59
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 592
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a545f033dc60e3730800000000000000
+      internalID: 3980626599036802138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_60
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80b6bce40f1631e0800000000000000
+      internalID: -2218551660421664625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_61
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1668a8e6c5f8d8ac0800000000000000
+      internalID: -3851264479177570719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_62
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 598
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa81d035ae082f50800000000000000
+      internalID: 6856746535323011837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_63
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4a4774589f1d320800000000000000
+      internalID: 2581118412284798202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_64
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd902888018eb60800000000000000
+      internalID: 7775482935138442442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_65
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4030385876e15a8f0800000000000000
+      internalID: -529983951175744764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_66
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5a9aec135e30440800000000000000
+      internalID: 4901012821592614371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_67
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 594
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f641f8783fda4920800000000000000
+      internalID: 2975435937471874804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_68
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e74d85198f4d8bd0800000000000000
+      internalID: -2626355557496436762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_69
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a6b6e110f4a0be0800000000000000
+      internalID: -1510307858805462457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_70
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 598
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8a59dcf0a205530800000000000000
+      internalID: 3841616729509046456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_71
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 598
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e736acfe76ba70840800000000000000
+      internalID: 5190305558460785534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_72
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069bf95cbeb7e3370800000000000000
+      internalID: 8304211015480883552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_73
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 598
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891868ec756db0c80800000000000000
+      internalID: -8355349011040403048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_74
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 598
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e2d006254bfe350800000000000000
+      internalID: 6048251090473660042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_75
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 598
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705fab6e39182f570800000000000000
+      internalID: 8498997919032734983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_76
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b1e5969f5779950800000000000000
+      internalID: 6455758304933976956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_77
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 598
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba706e2523ed5620800000000000000
+      internalID: 2764615495106722488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_78
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118ac5a7c88c14780800000000000000
+      internalID: -8700452499429218287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_79
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 598
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97be91a118fc1fb40800000000000000
+      internalID: 5472383175627500409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_80
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 559
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e56f092db7d9ca30800000000000000
+      internalID: 4236154131956327904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_81
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 559
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baba5c3b98c3d7020800000000000000
+      internalID: 2341093943426788267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_82
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 559
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995848defe518ed80800000000000000
+      internalID: -8221296999538588263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_83
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 559
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36630688edfdf7670800000000000000
+      internalID: 8538789565381490275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_84
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 575
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19689a1343320e980800000000000000
+      internalID: -8511764588651772271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_85
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 559
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6486a3214a14c40800000000000000
+      internalID: 5494853418564994761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_86
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 559
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085a54d0cfd2803a0800000000000000
+      internalID: -6699053885135936128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_87
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 559
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7207961376041f560800000000000000
+      internalID: 7345723279172792359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_88
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 559
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0eba8e6a9573150800000000000000
+      internalID: 5852244814194270390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_89
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 559
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aea452150d3d0450800000000000000
+      internalID: 6056564165874855589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_90
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1545713e4b105c7e0800000000000000
+      internalID: -1745987404120501167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_91
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 559
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20aef8e725d5448c0800000000000000
+      internalID: -4015982358815577598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_92
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 559
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eb3633df85b8f10800000000000000
+      internalID: 2273008281450692218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_93
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 559
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34057c4280b599f0800000000000000
+      internalID: -462269313060633540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_94
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 559
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5d41156cc64f760800000000000000
+      internalID: 7490731679243621869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_95
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 552
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3874eef294a77b340800000000000000
+      internalID: 4879503176034568067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_96
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 559
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c174181c8d2f12a0800000000000000
+      internalID: -6764638035564531260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_97
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b878855433d96f470800000000000000
+      internalID: 8428096596202784651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_98
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208dcc4f7d6641990800000000000000
+      internalID: -7416189608661297150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_99
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 559
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6954ebf29097f60800000000000000
+      internalID: 8032461511052334827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Asia_main_text_100
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 559
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6887e77434f4dc8c0800000000000000
+      internalID: -3977435745517406074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Asia_main_text_0: -7098665925569868494
+      01_Asia_main_text_1: 3504837616573176784
+      01_Asia_main_text_10: -5122667593142437862
+      01_Asia_main_text_100: -3977435745517406074
+      01_Asia_main_text_11: 3761713734000675966
+      01_Asia_main_text_12: 2818831724858096199
+      01_Asia_main_text_13: 3487396180213764768
+      01_Asia_main_text_14: -2624757323246089350
+      01_Asia_main_text_15: 7534257619081924661
+      01_Asia_main_text_16: 8475393700900137774
+      01_Asia_main_text_17: -3148787321313938738
+      01_Asia_main_text_18: -4414176300712950904
+      01_Asia_main_text_19: -3266876175530648518
+      01_Asia_main_text_2: 8541996534633790566
+      01_Asia_main_text_20: -4813493138276397343
+      01_Asia_main_text_21: 3497270292094852331
+      01_Asia_main_text_22: 1772482020676983949
+      01_Asia_main_text_23: -4761016784504925853
+      01_Asia_main_text_24: -6584466591651067125
+      01_Asia_main_text_25: -3679854486110142139
+      01_Asia_main_text_26: -5331389372189161440
+      01_Asia_main_text_27: -5845511078965337589
+      01_Asia_main_text_28: -4028772987398766477
+      01_Asia_main_text_29: -6294317106648817150
+      01_Asia_main_text_3: -8945184704310027695
+      01_Asia_main_text_30: -983603215874441728
+      01_Asia_main_text_31: -2704008068759802475
+      01_Asia_main_text_32: 2625196092464581397
+      01_Asia_main_text_33: 2516139210688081911
+      01_Asia_main_text_34: -7550212098395773475
+      01_Asia_main_text_35: 7169520844154037384
+      01_Asia_main_text_36: -1426108310210145310
+      01_Asia_main_text_37: 6342911364903393398
+      01_Asia_main_text_38: -8415721111001961480
+      01_Asia_main_text_39: 6974967424886852324
+      01_Asia_main_text_4: -7443724378146952878
+      01_Asia_main_text_40: 3315217444309494017
+      01_Asia_main_text_41: 8086180283899705130
+      01_Asia_main_text_42: -640427856723588522
+      01_Asia_main_text_43: -7830864690494030356
+      01_Asia_main_text_44: 8188469090013947778
+      01_Asia_main_text_45: -1812778988546465491
+      01_Asia_main_text_46: 4065894753568157747
+      01_Asia_main_text_47: -8110414183230802365
+      01_Asia_main_text_48: -5610934244681273610
+      01_Asia_main_text_49: 6722386121050531726
+      01_Asia_main_text_5: 2288750135995061365
+      01_Asia_main_text_50: 6965068706969691875
+      01_Asia_main_text_51: -3587304081006141990
+      01_Asia_main_text_52: -3171691252101032825
+      01_Asia_main_text_53: 7823169782136184850
+      01_Asia_main_text_54: 8962807509199261715
+      01_Asia_main_text_55: -3675678785603336559
+      01_Asia_main_text_56: 5285239567493548756
+      01_Asia_main_text_57: -3767217516661097976
+      01_Asia_main_text_58: -5008195709891856286
+      01_Asia_main_text_59: 3980626599036802138
+      01_Asia_main_text_6: 7931779253492415851
+      01_Asia_main_text_60: -2218551660421664625
+      01_Asia_main_text_61: -3851264479177570719
+      01_Asia_main_text_62: 6856746535323011837
+      01_Asia_main_text_63: 2581118412284798202
+      01_Asia_main_text_64: 7775482935138442442
+      01_Asia_main_text_65: -529983951175744764
+      01_Asia_main_text_66: 4901012821592614371
+      01_Asia_main_text_67: 2975435937471874804
+      01_Asia_main_text_68: -2626355557496436762
+      01_Asia_main_text_69: -1510307858805462457
+      01_Asia_main_text_7: -2836796468777807724
+      01_Asia_main_text_70: 3841616729509046456
+      01_Asia_main_text_71: 5190305558460785534
+      01_Asia_main_text_72: 8304211015480883552
+      01_Asia_main_text_73: -8355349011040403048
+      01_Asia_main_text_74: 6048251090473660042
+      01_Asia_main_text_75: 8498997919032734983
+      01_Asia_main_text_76: 6455758304933976956
+      01_Asia_main_text_77: 2764615495106722488
+      01_Asia_main_text_78: -8700452499429218287
+      01_Asia_main_text_79: 5472383175627500409
+      01_Asia_main_text_8: 8328822977000352423
+      01_Asia_main_text_80: 4236154131956327904
+      01_Asia_main_text_81: 2341093943426788267
+      01_Asia_main_text_82: -8221296999538588263
+      01_Asia_main_text_83: 8538789565381490275
+      01_Asia_main_text_84: -8511764588651772271
+      01_Asia_main_text_85: 5494853418564994761
+      01_Asia_main_text_86: -6699053885135936128
+      01_Asia_main_text_87: 7345723279172792359
+      01_Asia_main_text_88: 5852244814194270390
+      01_Asia_main_text_89: 6056564165874855589
+      01_Asia_main_text_9: 4824548048165450779
+      01_Asia_main_text_90: -1745987404120501167
+      01_Asia_main_text_91: -4015982358815577598
+      01_Asia_main_text_92: 2273008281450692218
+      01_Asia_main_text_93: -462269313060633540
+      01_Asia_main_text_94: 7490731679243621869
+      01_Asia_main_text_95: 4879503176034568067
+      01_Asia_main_text_96: -6764638035564531260
+      01_Asia_main_text_97: 8428096596202784651
+      01_Asia_main_text_98: -7416189608661297150
+      01_Asia_main_text_99: 8032461511052334827
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

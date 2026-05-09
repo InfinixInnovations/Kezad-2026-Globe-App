@@ -1,0 +1,3120 @@
+fileFormatVersion: 2
+guid: e1d07e1d521c3bd448bd95b8b171f735
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8649873980738452206
+    second: 01_Africa_Main_text_0
+  - first:
+      213: 1492326655476276647
+    second: 01_Africa_Main_text_1
+  - first:
+      213: 6216302286483751294
+    second: 01_Africa_Main_text_2
+  - first:
+      213: 2237609269419424084
+    second: 01_Africa_Main_text_3
+  - first:
+      213: 8746154996920223020
+    second: 01_Africa_Main_text_4
+  - first:
+      213: -6415506127734543429
+    second: 01_Africa_Main_text_5
+  - first:
+      213: 6159148668297476031
+    second: 01_Africa_Main_text_6
+  - first:
+      213: 1712661536931853542
+    second: 01_Africa_Main_text_7
+  - first:
+      213: 5514410769796060643
+    second: 01_Africa_Main_text_8
+  - first:
+      213: -6665466334083059122
+    second: 01_Africa_Main_text_9
+  - first:
+      213: -6752401385628951372
+    second: 01_Africa_Main_text_10
+  - first:
+      213: -1877300555397900609
+    second: 01_Africa_Main_text_11
+  - first:
+      213: -6510319408689192730
+    second: 01_Africa_Main_text_12
+  - first:
+      213: 2518619998876668445
+    second: 01_Africa_Main_text_13
+  - first:
+      213: -6839187488324597711
+    second: 01_Africa_Main_text_14
+  - first:
+      213: 4036029487096991470
+    second: 01_Africa_Main_text_15
+  - first:
+      213: 5198229531229828134
+    second: 01_Africa_Main_text_16
+  - first:
+      213: -7453180175177068321
+    second: 01_Africa_Main_text_17
+  - first:
+      213: 4105655006847527941
+    second: 01_Africa_Main_text_18
+  - first:
+      213: -4270056028924624791
+    second: 01_Africa_Main_text_19
+  - first:
+      213: 7438387082047918767
+    second: 01_Africa_Main_text_20
+  - first:
+      213: -7716869871964860644
+    second: 01_Africa_Main_text_21
+  - first:
+      213: -8076814730726863077
+    second: 01_Africa_Main_text_22
+  - first:
+      213: 4073057956467831025
+    second: 01_Africa_Main_text_23
+  - first:
+      213: -2107817024745707854
+    second: 01_Africa_Main_text_24
+  - first:
+      213: -4021284648141894806
+    second: 01_Africa_Main_text_25
+  - first:
+      213: -8068230291422041822
+    second: 01_Africa_Main_text_26
+  - first:
+      213: 8532701752338432363
+    second: 01_Africa_Main_text_27
+  - first:
+      213: -1394077560053644287
+    second: 01_Africa_Main_text_28
+  - first:
+      213: -5686825151787002092
+    second: 01_Africa_Main_text_29
+  - first:
+      213: -8645330659456521942
+    second: 01_Africa_Main_text_30
+  - first:
+      213: 2700618588890206657
+    second: 01_Africa_Main_text_31
+  - first:
+      213: 3725343003637258301
+    second: 01_Africa_Main_text_32
+  - first:
+      213: 9092772427203329482
+    second: 01_Africa_Main_text_33
+  - first:
+      213: 2365412704189570353
+    second: 01_Africa_Main_text_34
+  - first:
+      213: -8015391644868196877
+    second: 01_Africa_Main_text_35
+  - first:
+      213: -6499020909641033370
+    second: 01_Africa_Main_text_36
+  - first:
+      213: 368563169476248119
+    second: 01_Africa_Main_text_37
+  - first:
+      213: -2437395822637309209
+    second: 01_Africa_Main_text_38
+  - first:
+      213: -6135517908909741519
+    second: 01_Africa_Main_text_39
+  - first:
+      213: -1133193749480050119
+    second: 01_Africa_Main_text_40
+  - first:
+      213: 6604055876536214781
+    second: 01_Africa_Main_text_41
+  - first:
+      213: 9080078118866931345
+    second: 01_Africa_Main_text_42
+  - first:
+      213: -827594893733702311
+    second: 01_Africa_Main_text_43
+  - first:
+      213: -2001120777723927829
+    second: 01_Africa_Main_text_44
+  - first:
+      213: -5192338933105352175
+    second: 01_Africa_Main_text_45
+  - first:
+      213: -5654604827124877487
+    second: 01_Africa_Main_text_46
+  - first:
+      213: -7632120773638304785
+    second: 01_Africa_Main_text_47
+  - first:
+      213: 756904453438721143
+    second: 01_Africa_Main_text_48
+  - first:
+      213: 9190425548754603873
+    second: 01_Africa_Main_text_49
+  - first:
+      213: -3192150672844397459
+    second: 01_Africa_Main_text_50
+  - first:
+      213: -4785683379420260989
+    second: 01_Africa_Main_text_51
+  - first:
+      213: -4395140681186983987
+    second: 01_Africa_Main_text_52
+  - first:
+      213: -6916206064797370704
+    second: 01_Africa_Main_text_53
+  - first:
+      213: -1950275285206991222
+    second: 01_Africa_Main_text_54
+  - first:
+      213: 6289739948182543496
+    second: 01_Africa_Main_text_55
+  - first:
+      213: -1182836204733124607
+    second: 01_Africa_Main_text_56
+  - first:
+      213: -2678340938002105750
+    second: 01_Africa_Main_text_57
+  - first:
+      213: 6727937036426527604
+    second: 01_Africa_Main_text_58
+  - first:
+      213: -1006011233306198641
+    second: 01_Africa_Main_text_59
+  - first:
+      213: -5312787773460150652
+    second: 01_Africa_Main_text_60
+  - first:
+      213: 5161163341607075055
+    second: 01_Africa_Main_text_61
+  - first:
+      213: -5483568847482053924
+    second: 01_Africa_Main_text_62
+  - first:
+      213: -2557057064395835
+    second: 01_Africa_Main_text_63
+  - first:
+      213: -8918938593838963363
+    second: 01_Africa_Main_text_64
+  - first:
+      213: 698536814473060516
+    second: 01_Africa_Main_text_65
+  - first:
+      213: -4845203527841468380
+    second: 01_Africa_Main_text_66
+  - first:
+      213: 7991309509711197802
+    second: 01_Africa_Main_text_67
+  - first:
+      213: 5026239943050960027
+    second: 01_Africa_Main_text_68
+  - first:
+      213: -327518479015361044
+    second: 01_Africa_Main_text_69
+  - first:
+      213: 5687722871403091852
+    second: 01_Africa_Main_text_70
+  - first:
+      213: 3305375051770343990
+    second: 01_Africa_Main_text_71
+  - first:
+      213: 1165046599676048523
+    second: 01_Africa_Main_text_72
+  - first:
+      213: -5020854153874278260
+    second: 01_Africa_Main_text_73
+  - first:
+      213: 7029365283309056197
+    second: 01_Africa_Main_text_74
+  - first:
+      213: 1807302782442117333
+    second: 01_Africa_Main_text_75
+  - first:
+      213: -5151155101437755637
+    second: 01_Africa_Main_text_76
+  - first:
+      213: -4071405269124105093
+    second: 01_Africa_Main_text_77
+  - first:
+      213: -1123213041324998898
+    second: 01_Africa_Main_text_78
+  - first:
+      213: -8065053872567272509
+    second: 01_Africa_Main_text_79
+  - first:
+      213: -2442542412994437981
+    second: 01_Africa_Main_text_80
+  - first:
+      213: 7264848775847050573
+    second: 01_Africa_Main_text_81
+  - first:
+      213: -149231550146240673
+    second: 01_Africa_Main_text_82
+  - first:
+      213: 8026894172134606514
+    second: 01_Africa_Main_text_83
+  - first:
+      213: -1922769923427170499
+    second: 01_Africa_Main_text_84
+  - first:
+      213: 8549205117656757356
+    second: 01_Africa_Main_text_85
+  - first:
+      213: 2048777181625900529
+    second: 01_Africa_Main_text_86
+  - first:
+      213: 4963376131287012175
+    second: 01_Africa_Main_text_87
+  - first:
+      213: -1794306137608248642
+    second: 01_Africa_Main_text_88
+  - first:
+      213: 6518310163911998092
+    second: 01_Africa_Main_text_89
+  - first:
+      213: -4211428969066133451
+    second: 01_Africa_Main_text_90
+  - first:
+      213: 9012032856070402829
+    second: 01_Africa_Main_text_91
+  - first:
+      213: -4572888050548770429
+    second: 01_Africa_Main_text_92
+  - first:
+      213: -4995174180402659605
+    second: 01_Africa_Main_text_93
+  - first:
+      213: 3607716776555332853
+    second: 01_Africa_Main_text_94
+  - first:
+      213: -6790344179108362584
+    second: 01_Africa_Main_text_95
+  - first:
+      213: 6904108946647356924
+    second: 01_Africa_Main_text_96
+  - first:
+      213: 6230728613186318460
+    second: 01_Africa_Main_text_97
+  - first:
+      213: -2999874880086636329
+    second: 01_Africa_Main_text_98
+  - first:
+      213: 2677747408804081375
+    second: 01_Africa_Main_text_99
+  - first:
+      213: -8193605582220980117
+    second: 01_Africa_Main_text_100
+  - first:
+      213: -4300063096998796944
+    second: 01_Africa_Main_text_101
+  - first:
+      213: -86268640547084662
+    second: 01_Africa_Main_text_102
+  - first:
+      213: 926075537269206663
+    second: 01_Africa_Main_text_103
+  - first:
+      213: 7778700647110032480
+    second: 01_Africa_Main_text_104
+  - first:
+      213: 6586038654616473898
+    second: 01_Africa_Main_text_105
+  - first:
+      213: -7964312955132295270
+    second: 01_Africa_Main_text_106
+  - first:
+      213: -7623043448920098899
+    second: 01_Africa_Main_text_107
+  - first:
+      213: -2068736679444459810
+    second: 01_Africa_Main_text_108
+  - first:
+      213: -455954504085802604
+    second: 01_Africa_Main_text_109
+  - first:
+      213: -7047964495426011661
+    second: 01_Africa_Main_text_110
+  - first:
+      213: -4471032409799375425
+    second: 01_Africa_Main_text_111
+  - first:
+      213: -3952907270902697476
+    second: 01_Africa_Main_text_112
+  - first:
+      213: 3380867908431713350
+    second: 01_Africa_Main_text_113
+  - first:
+      213: -5580243908930066307
+    second: 01_Africa_Main_text_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_0
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 677
+        width: 504
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea3fc57e868a0870800000000000000
+      internalID: 8649873980738452206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 598
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad928cbf2fc5b410800000000000000
+      internalID: 1492326655476276647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_2
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 591
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7100528efdb44650800000000000000
+      internalID: 6216302286483751294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_3
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459bdd176c59d0f10800000000000000
+      internalID: 2237609269419424084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_4
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2500fd61a5906970800000000000000
+      internalID: 8746154996920223020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 598
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb6a0aea2b87f6a0800000000000000
+      internalID: -6415506127734543429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_6
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7f0bcc411b97550800000000000000
+      internalID: 6159148668297476031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_7
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e43c41089894c710800000000000000
+      internalID: 1712661536931853542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_8
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e55847e06f178c40800000000000000
+      internalID: 5514410769796060643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_9
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 591
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4277ae2fa18f73a0800000000000000
+      internalID: -6665466334083059122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_10
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc1bbc27b6aa42a0800000000000000
+      internalID: -6752401385628951372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_11
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb65dda571d72f5e0800000000000000
+      internalID: -1877300555397900609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_12
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0efbeadf2b6a5a0800000000000000
+      internalID: -6510319408689192730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_13
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d121d357b8fe3f220800000000000000
+      internalID: 2518619998876668445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_14
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138cd1607335611a0800000000000000
+      internalID: -6839187488324597711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_15
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee0b694f6bd20830800000000000000
+      internalID: 4036029487096991470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_16
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 598
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62436ed9732d32840800000000000000
+      internalID: 5198229531229828134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_17
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0569b8e1cf09890800000000000000
+      internalID: -7453180175177068321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_18
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c637dd9773af830800000000000000
+      internalID: 4105655006847527941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_19
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 598
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960cee85aa6bdb4c0800000000000000
+      internalID: -4270056028924624791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_20
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2125f04a57a3760800000000000000
+      internalID: 7438387082047918767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_21
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 592
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fce97bcbb28e490800000000000000
+      internalID: -7716869871964860644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_22
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f02629bc369ef80800000000000000
+      internalID: -8076814730726863077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_23
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 598
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0f7d4a1a8668830800000000000000
+      internalID: 4073057956467831025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_24
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 598
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6e28c65978fb2e0800000000000000
+      internalID: -2107817024745707854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_25
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b45ce0be68138c0800000000000000
+      internalID: -4021284648141894806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_26
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 598
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2292eb91c43e70090800000000000000
+      internalID: -8068230291422041822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_27
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b614c7a190f3a6670800000000000000
+      internalID: 8532701752338432363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 598
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104c8a368dd37ace0800000000000000
+      internalID: -1394077560053644287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_29
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 598
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4179aff87a65411b0800000000000000
+      internalID: -5686825151787002092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_30
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 592
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29ec45f19d950880800000000000000
+      internalID: -8645330659456521942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_31
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 598
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c11e905c468a7520800000000000000
+      internalID: 2700618588890206657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_32
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38194e59b313b330800000000000000
+      internalID: 3725343003637258301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_33
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdbbe2d854003e70800000000000000
+      internalID: 9092772427203329482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_34
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d5a6c6252a3d020800000000000000
+      internalID: 2365412704189570353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_35
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 598
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f54fff24cb93c090800000000000000
+      internalID: -8015391644868196877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_36
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669920d7ae6dec5a0800000000000000
+      internalID: -6499020909641033370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_37
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 598
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7328ce9ff366d1500800000000000000
+      internalID: 368563169476248119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_38
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2aea6c961ac2ed0800000000000000
+      internalID: -2437395822637309209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_39
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a236e18f24adaa0800000000000000
+      internalID: -6135517908909741519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_40
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9327c8ce9461640f0800000000000000
+      internalID: -1133193749480050119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_41
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4a5c574d156ab50800000000000000
+      internalID: 6604055876536214781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_42
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e4cd7d0fae20e70800000000000000
+      internalID: 9080078118866931345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_43
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 598
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955531534dac384f0800000000000000
+      internalID: -827594893733702311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_44
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2ac1b41479a34e0800000000000000
+      internalID: -2001120777723927829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_45
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11223d2204b11f7b0800000000000000
+      internalID: -5192338933105352175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_46
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157330e7edec681b0800000000000000
+      internalID: -5654604827124877487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_47
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 598
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febc864d792451690800000000000000
+      internalID: -7632120773638304785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_48
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c40241790118a00800000000000000
+      internalID: 756904453438721143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_49
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f4138f753fa8f70800000000000000
+      internalID: 9190425548754603873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_50
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64e59330e333b3d0800000000000000
+      internalID: -3192150672844397459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_51
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3851a227256d59db0800000000000000
+      internalID: -4785683379420260989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_52
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf3bff36d25103c0800000000000000
+      internalID: -4395140681186983987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_53
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6b95a4a33b400a0800000000000000
+      internalID: -6916206064797370704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_54
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 598
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e730b06fa3fe4e0800000000000000
+      internalID: -1950275285206991222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_55
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 598
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c110d8825a94750800000000000000
+      internalID: 6289739948182543496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_56
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100396d1db8b59fe0800000000000000
+      internalID: -1182836204733124607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_57
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 591
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a7ffa7b1f94dad0800000000000000
+      internalID: -2678340938002105750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_58
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473c567a61f6e5d50800000000000000
+      internalID: 6727937036426527604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_59
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d3bb60d1ee902f0800000000000000
+      internalID: -1006011233306198641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_60
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 598
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4868edb1baf2546b0800000000000000
+      internalID: -5312787773460150652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_61
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecf144d6b220a740800000000000000
+      internalID: 5161163341607075055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_62
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda1f68bf2376e3b0800000000000000
+      internalID: -5483568847482053924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_63
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb9102ce5ae6fff0800000000000000
+      internalID: -2557057064395835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_64
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55e4bc7a90993480800000000000000
+      internalID: -8918938593838963363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_65
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a023312883b1b900800000000000000
+      internalID: 698536814473060516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_66
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 598
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4203a8aff0162ccb0800000000000000
+      internalID: -4845203527841468380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_67
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a667988c8a5d6ee60800000000000000
+      internalID: 7991309509711197802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_68
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c9e69199ac0c540800000000000000
+      internalID: 5026239943050960027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_69
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5c9e8bdab647bf0800000000000000
+      internalID: -327518479015361044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_70
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 598
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8798d211d9deee40800000000000000
+      internalID: 5687722871403091852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_71
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 598
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632b532d81d0fdd20800000000000000
+      internalID: 3305375051770343990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_72
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 598
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84b770b5b31b2010800000000000000
+      internalID: 1165046599676048523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_73
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 598
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c887749afb7525ab0800000000000000
+      internalID: -5020854153874278260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_74
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 614
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c079146b725d8160800000000000000
+      internalID: 7029365283309056197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_75
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 598
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8990d1e44d41910800000000000000
+      internalID: 1807302782442117333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_76
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 614
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f7cdb2abb6388b0800000000000000
+      internalID: -5151155101437755637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_77
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 598
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c343d9a767f77c0800000000000000
+      internalID: -4071405269124105093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_78
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 591
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fbcb0a0bb8960f0800000000000000
+      internalID: -1123213041324998898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_79
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 594
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb3d3fbb3c231090800000000000000
+      internalID: -8065053872567272509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_80
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 594
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac14a4dd985a1ed0800000000000000
+      internalID: -2442542412994437981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_81
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 594
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d7b47887de1d460800000000000000
+      internalID: 7264848775847050573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_82
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 559
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f904022b2ddedf0800000000000000
+      internalID: -149231550146240673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_83
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 552
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b68cb3a8b1456f60800000000000000
+      internalID: 8026894172134606514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_84
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37815121f2f055e0800000000000000
+      internalID: -1922769923427170499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_85
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64f1e542c0e4a670800000000000000
+      internalID: 8549205117656757356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_86
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fddcb6edf7be6c10800000000000000
+      internalID: 2048777181625900529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_87
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 559
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43d3085b4471e440800000000000000
+      internalID: 4963376131287012175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_88
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2ae8113185917e0800000000000000
+      internalID: -1794306137608248642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_89
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 552
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8afacffe80b57a50800000000000000
+      internalID: 6518310163911998092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_90
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 559
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538060e6aaffd85c0800000000000000
+      internalID: -4211428969066133451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_91
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 559
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03b932822c211d70800000000000000
+      internalID: 9012032856070402829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_92
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 559
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3897965db86d980c0800000000000000
+      internalID: -4572888050548770429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_93
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 559
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee75e96c839daab0800000000000000
+      internalID: -4995174180402659605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_94
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 559
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f44cc43b4f211230800000000000000
+      internalID: 3607716776555332853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_95
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 559
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6ca9522f9d3c1a0800000000000000
+      internalID: -6790344179108362584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_96
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 559
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf51387e18250df50800000000000000
+      internalID: 6904108946647356924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_97
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 559
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7035d079aef77650800000000000000
+      internalID: 6230728613186318460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_98
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d881d9c0bd4e56d0800000000000000
+      internalID: -2999874880086636329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_99
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 559
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde6dfbb415492520800000000000000
+      internalID: 2677747408804081375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_100
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 559
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b609f0272277a4e80800000000000000
+      internalID: -8193605582220980117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_101
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 559
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071ee9f556b1354c0800000000000000
+      internalID: -4300063096998796944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_102
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a866fe4e0238dcef0800000000000000
+      internalID: -86268640547084662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_103
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 559
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e2c1a6bc41adc00800000000000000
+      internalID: 926075537269206663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_104
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 559
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c3815760f73fb60800000000000000
+      internalID: 7778700647110032480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_105
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 559
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a211865134f466b50800000000000000
+      internalID: 6586038654616473898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_106
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 559
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a974c456093197190800000000000000
+      internalID: -7964312955132295270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_107
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 559
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7bfbf2f52853690800000000000000
+      internalID: -7623043448920098899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_108
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 575
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede44ef53fe5a43e0800000000000000
+      internalID: -2068736679444459810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_109
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 559
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491f9365bcf1ca9f0800000000000000
+      internalID: -455954504085802604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_110
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 559
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd319412a9903e90800000000000000
+      internalID: -7047964495426011661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_111
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 559
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb546aa36b3b3f1c0800000000000000
+      internalID: -4471032409799375425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_112
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 555
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf139cfc7c37429c0800000000000000
+      internalID: -3952907270902697476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_113
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 555
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644179a33714bee20800000000000000
+      internalID: 3380867908431713350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Africa_Main_text_114
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 559
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78af20fabdfe82b0800000000000000
+      internalID: -5580243908930066307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Africa_Main_text_0: 8649873980738452206
+      01_Africa_Main_text_1: 1492326655476276647
+      01_Africa_Main_text_10: -6752401385628951372
+      01_Africa_Main_text_100: -8193605582220980117
+      01_Africa_Main_text_101: -4300063096998796944
+      01_Africa_Main_text_102: -86268640547084662
+      01_Africa_Main_text_103: 926075537269206663
+      01_Africa_Main_text_104: 7778700647110032480
+      01_Africa_Main_text_105: 6586038654616473898
+      01_Africa_Main_text_106: -7964312955132295270
+      01_Africa_Main_text_107: -7623043448920098899
+      01_Africa_Main_text_108: -2068736679444459810
+      01_Africa_Main_text_109: -455954504085802604
+      01_Africa_Main_text_11: -1877300555397900609
+      01_Africa_Main_text_110: -7047964495426011661
+      01_Africa_Main_text_111: -4471032409799375425
+      01_Africa_Main_text_112: -3952907270902697476
+      01_Africa_Main_text_113: 3380867908431713350
+      01_Africa_Main_text_114: -5580243908930066307
+      01_Africa_Main_text_12: -6510319408689192730
+      01_Africa_Main_text_13: 2518619998876668445
+      01_Africa_Main_text_14: -6839187488324597711
+      01_Africa_Main_text_15: 4036029487096991470
+      01_Africa_Main_text_16: 5198229531229828134
+      01_Africa_Main_text_17: -7453180175177068321
+      01_Africa_Main_text_18: 4105655006847527941
+      01_Africa_Main_text_19: -4270056028924624791
+      01_Africa_Main_text_2: 6216302286483751294
+      01_Africa_Main_text_20: 7438387082047918767
+      01_Africa_Main_text_21: -7716869871964860644
+      01_Africa_Main_text_22: -8076814730726863077
+      01_Africa_Main_text_23: 4073057956467831025
+      01_Africa_Main_text_24: -2107817024745707854
+      01_Africa_Main_text_25: -4021284648141894806
+      01_Africa_Main_text_26: -8068230291422041822
+      01_Africa_Main_text_27: 8532701752338432363
+      01_Africa_Main_text_28: -1394077560053644287
+      01_Africa_Main_text_29: -5686825151787002092
+      01_Africa_Main_text_3: 2237609269419424084
+      01_Africa_Main_text_30: -8645330659456521942
+      01_Africa_Main_text_31: 2700618588890206657
+      01_Africa_Main_text_32: 3725343003637258301
+      01_Africa_Main_text_33: 9092772427203329482
+      01_Africa_Main_text_34: 2365412704189570353
+      01_Africa_Main_text_35: -8015391644868196877
+      01_Africa_Main_text_36: -6499020909641033370
+      01_Africa_Main_text_37: 368563169476248119
+      01_Africa_Main_text_38: -2437395822637309209
+      01_Africa_Main_text_39: -6135517908909741519
+      01_Africa_Main_text_4: 8746154996920223020
+      01_Africa_Main_text_40: -1133193749480050119
+      01_Africa_Main_text_41: 6604055876536214781
+      01_Africa_Main_text_42: 9080078118866931345
+      01_Africa_Main_text_43: -827594893733702311
+      01_Africa_Main_text_44: -2001120777723927829
+      01_Africa_Main_text_45: -5192338933105352175
+      01_Africa_Main_text_46: -5654604827124877487
+      01_Africa_Main_text_47: -7632120773638304785
+      01_Africa_Main_text_48: 756904453438721143
+      01_Africa_Main_text_49: 9190425548754603873
+      01_Africa_Main_text_5: -6415506127734543429
+      01_Africa_Main_text_50: -3192150672844397459
+      01_Africa_Main_text_51: -4785683379420260989
+      01_Africa_Main_text_52: -4395140681186983987
+      01_Africa_Main_text_53: -6916206064797370704
+      01_Africa_Main_text_54: -1950275285206991222
+      01_Africa_Main_text_55: 6289739948182543496
+      01_Africa_Main_text_56: -1182836204733124607
+      01_Africa_Main_text_57: -2678340938002105750
+      01_Africa_Main_text_58: 6727937036426527604
+      01_Africa_Main_text_59: -1006011233306198641
+      01_Africa_Main_text_6: 6159148668297476031
+      01_Africa_Main_text_60: -5312787773460150652
+      01_Africa_Main_text_61: 5161163341607075055
+      01_Africa_Main_text_62: -5483568847482053924
+      01_Africa_Main_text_63: -2557057064395835
+      01_Africa_Main_text_64: -8918938593838963363
+      01_Africa_Main_text_65: 698536814473060516
+      01_Africa_Main_text_66: -4845203527841468380
+      01_Africa_Main_text_67: 7991309509711197802
+      01_Africa_Main_text_68: 5026239943050960027
+      01_Africa_Main_text_69: -327518479015361044
+      01_Africa_Main_text_7: 1712661536931853542
+      01_Africa_Main_text_70: 5687722871403091852
+      01_Africa_Main_text_71: 3305375051770343990
+      01_Africa_Main_text_72: 1165046599676048523
+      01_Africa_Main_text_73: -5020854153874278260
+      01_Africa_Main_text_74: 7029365283309056197
+      01_Africa_Main_text_75: 1807302782442117333
+      01_Africa_Main_text_76: -5151155101437755637
+      01_Africa_Main_text_77: -4071405269124105093
+      01_Africa_Main_text_78: -1123213041324998898
+      01_Africa_Main_text_79: -8065053872567272509
+      01_Africa_Main_text_8: 5514410769796060643
+      01_Africa_Main_text_80: -2442542412994437981
+      01_Africa_Main_text_81: 7264848775847050573
+      01_Africa_Main_text_82: -149231550146240673
+      01_Africa_Main_text_83: 8026894172134606514
+      01_Africa_Main_text_84: -1922769923427170499
+      01_Africa_Main_text_85: 8549205117656757356
+      01_Africa_Main_text_86: 2048777181625900529
+      01_Africa_Main_text_87: 4963376131287012175
+      01_Africa_Main_text_88: -1794306137608248642
+      01_Africa_Main_text_89: 6518310163911998092
+      01_Africa_Main_text_9: -6665466334083059122
+      01_Africa_Main_text_90: -4211428969066133451
+      01_Africa_Main_text_91: 9012032856070402829
+      01_Africa_Main_text_92: -4572888050548770429
+      01_Africa_Main_text_93: -4995174180402659605
+      01_Africa_Main_text_94: 3607716776555332853
+      01_Africa_Main_text_95: -6790344179108362584
+      01_Africa_Main_text_96: 6904108946647356924
+      01_Africa_Main_text_97: 6230728613186318460
+      01_Africa_Main_text_98: -2999874880086636329
+      01_Africa_Main_text_99: 2677747408804081375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

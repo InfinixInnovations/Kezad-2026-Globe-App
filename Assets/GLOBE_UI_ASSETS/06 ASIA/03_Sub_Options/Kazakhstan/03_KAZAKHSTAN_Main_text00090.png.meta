@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: a034126b417fe0743a80ff3d1dd44b3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5300203367604740902
+    second: 03_KAZAKHSTAN_Main_text00090_0
+  - first:
+      213: 2132904453250467431
+    second: 03_KAZAKHSTAN_Main_text00090_1
+  - first:
+      213: 6103478753588829677
+    second: 03_KAZAKHSTAN_Main_text00090_2
+  - first:
+      213: 6752566051764605612
+    second: 03_KAZAKHSTAN_Main_text00090_3
+  - first:
+      213: 6584573909915607934
+    second: 03_KAZAKHSTAN_Main_text00090_4
+  - first:
+      213: -5259203200701429341
+    second: 03_KAZAKHSTAN_Main_text00090_5
+  - first:
+      213: 8847791445998947522
+    second: 03_KAZAKHSTAN_Main_text00090_6
+  - first:
+      213: 2184077224733429442
+    second: 03_KAZAKHSTAN_Main_text00090_7
+  - first:
+      213: -395150568790862074
+    second: 03_KAZAKHSTAN_Main_text00090_8
+  - first:
+      213: 5663122601392434985
+    second: 03_KAZAKHSTAN_Main_text00090_9
+  - first:
+      213: -8657869538207554672
+    second: 03_KAZAKHSTAN_Main_text00090_10
+  - first:
+      213: 9220875587169139318
+    second: 03_KAZAKHSTAN_Main_text00090_11
+  - first:
+      213: -7363748715962376874
+    second: 03_KAZAKHSTAN_Main_text00090_12
+  - first:
+      213: 8814774888162684946
+    second: 03_KAZAKHSTAN_Main_text00090_13
+  - first:
+      213: -3734689882368229472
+    second: 03_KAZAKHSTAN_Main_text00090_14
+  - first:
+      213: -5318282329690253774
+    second: 03_KAZAKHSTAN_Main_text00090_15
+  - first:
+      213: -3658321911728155642
+    second: 03_KAZAKHSTAN_Main_text00090_16
+  - first:
+      213: 1463834164259764633
+    second: 03_KAZAKHSTAN_Main_text00090_17
+  - first:
+      213: 3144227375144520882
+    second: 03_KAZAKHSTAN_Main_text00090_18
+  - first:
+      213: 5356427879611693866
+    second: 03_KAZAKHSTAN_Main_text00090_19
+  - first:
+      213: 7929942408444862244
+    second: 03_KAZAKHSTAN_Main_text00090_20
+  - first:
+      213: 5697547242004518472
+    second: 03_KAZAKHSTAN_Main_text00090_21
+  - first:
+      213: 6143540108775474943
+    second: 03_KAZAKHSTAN_Main_text00090_22
+  - first:
+      213: 338790725469637740
+    second: 03_KAZAKHSTAN_Main_text00090_23
+  - first:
+      213: -3282592668820643482
+    second: 03_KAZAKHSTAN_Main_text00090_24
+  - first:
+      213: -4636081597366434839
+    second: 03_KAZAKHSTAN_Main_text00090_25
+  - first:
+      213: -49958805754355255
+    second: 03_KAZAKHSTAN_Main_text00090_26
+  - first:
+      213: -4265113021735005046
+    second: 03_KAZAKHSTAN_Main_text00090_27
+  - first:
+      213: 2942004949570585786
+    second: 03_KAZAKHSTAN_Main_text00090_28
+  - first:
+      213: -5328550589368787794
+    second: 03_KAZAKHSTAN_Main_text00090_29
+  - first:
+      213: -6053393924160696030
+    second: 03_KAZAKHSTAN_Main_text00090_30
+  - first:
+      213: 502047333094982791
+    second: 03_KAZAKHSTAN_Main_text00090_31
+  - first:
+      213: 2091646564916589341
+    second: 03_KAZAKHSTAN_Main_text00090_32
+  - first:
+      213: -3638291285784059913
+    second: 03_KAZAKHSTAN_Main_text00090_33
+  - first:
+      213: 4312606168787376543
+    second: 03_KAZAKHSTAN_Main_text00090_34
+  - first:
+      213: 7996661367832227347
+    second: 03_KAZAKHSTAN_Main_text00090_35
+  - first:
+      213: 523425650798674940
+    second: 03_KAZAKHSTAN_Main_text00090_36
+  - first:
+      213: -6574067851803895280
+    second: 03_KAZAKHSTAN_Main_text00090_37
+  - first:
+      213: -1788614686335975508
+    second: 03_KAZAKHSTAN_Main_text00090_38
+  - first:
+      213: 1434967338861417708
+    second: 03_KAZAKHSTAN_Main_text00090_39
+  - first:
+      213: 685307887100278548
+    second: 03_KAZAKHSTAN_Main_text00090_40
+  - first:
+      213: 4125319272078133576
+    second: 03_KAZAKHSTAN_Main_text00090_41
+  - first:
+      213: 9071314017754895129
+    second: 03_KAZAKHSTAN_Main_text00090_42
+  - first:
+      213: -255100488886363561
+    second: 03_KAZAKHSTAN_Main_text00090_43
+  - first:
+      213: 4694005800458232388
+    second: 03_KAZAKHSTAN_Main_text00090_44
+  - first:
+      213: 2838701557190169325
+    second: 03_KAZAKHSTAN_Main_text00090_45
+  - first:
+      213: 2857671346171824839
+    second: 03_KAZAKHSTAN_Main_text00090_46
+  - first:
+      213: -5081809116665058901
+    second: 03_KAZAKHSTAN_Main_text00090_47
+  - first:
+      213: 1762538406706841515
+    second: 03_KAZAKHSTAN_Main_text00090_48
+  - first:
+      213: 892966652221908413
+    second: 03_KAZAKHSTAN_Main_text00090_49
+  - first:
+      213: -158021770007634008
+    second: 03_KAZAKHSTAN_Main_text00090_50
+  - first:
+      213: -5997241162732548853
+    second: 03_KAZAKHSTAN_Main_text00090_51
+  - first:
+      213: -1663103284247613665
+    second: 03_KAZAKHSTAN_Main_text00090_52
+  - first:
+      213: 292085371467353339
+    second: 03_KAZAKHSTAN_Main_text00090_53
+  - first:
+      213: -3843471017851723463
+    second: 03_KAZAKHSTAN_Main_text00090_54
+  - first:
+      213: -502031468370942593
+    second: 03_KAZAKHSTAN_Main_text00090_55
+  - first:
+      213: 2953927989271575583
+    second: 03_KAZAKHSTAN_Main_text00090_56
+  - first:
+      213: -6719998375014984236
+    second: 03_KAZAKHSTAN_Main_text00090_57
+  - first:
+      213: -140693378808594515
+    second: 03_KAZAKHSTAN_Main_text00090_58
+  - first:
+      213: 5784051281412068534
+    second: 03_KAZAKHSTAN_Main_text00090_59
+  - first:
+      213: -4065725881887203449
+    second: 03_KAZAKHSTAN_Main_text00090_60
+  - first:
+      213: 9013361379558303919
+    second: 03_KAZAKHSTAN_Main_text00090_61
+  - first:
+      213: -4319348381325828425
+    second: 03_KAZAKHSTAN_Main_text00090_62
+  - first:
+      213: 1417295089539632915
+    second: 03_KAZAKHSTAN_Main_text00090_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_0
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 337
+        width: 57
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e86391ea1e8940800000000000000
+      internalID: 5300203367604740902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_1
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 337
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766c7d3bc49999d10800000000000000
+      internalID: 2132904453250467431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_2
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 337
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded5ec9b699e3b450800000000000000
+      internalID: 6103478753588829677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_3
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 337
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca29ac52c0fe5bd50800000000000000
+      internalID: 6752566051764605612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_4
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7323d1a51b116b50800000000000000
+      internalID: 6584573909915607934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9089cad8e8307b0800000000000000
+      internalID: -5259203200701429341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_6
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 337
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccc189417ba9ca70800000000000000
+      internalID: 8847791445998947522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_7
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 337
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cec1460aa66f4e10800000000000000
+      internalID: 2184077224733429442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_8
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 337
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6075d6ab6a4248af0800000000000000
+      internalID: -395150568790862074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_9
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 337
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f6b7f5004779e40800000000000000
+      internalID: 5663122601392434985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_10
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 337
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093a67fb68119d780800000000000000
+      internalID: -8657869538207554672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_11
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 334
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ab9430e7127ff70800000000000000
+      internalID: 9220875587169139318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_12
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 337
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dd2d1ce85bec990800000000000000
+      internalID: -7363748715962376874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_13
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 337
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21078ffde0f545a70800000000000000
+      internalID: 8814774888162684946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_14
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 337
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af3237d657bb2cc0800000000000000
+      internalID: -3734689882368229472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_15
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 337
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236539b066aa136b0800000000000000
+      internalID: -5318282329690253774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_16
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 310
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6045a699a970b3dc0800000000000000
+      internalID: -3658321911728155642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_17
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 310
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999b8caaa65905410800000000000000
+      internalID: 1463834164259764633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_18
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc4c8c832a82ab20800000000000000
+      internalID: 3144227375144520882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_19
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 310
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bf045e6cad55a40800000000000000
+      internalID: 5356427879611693866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_20
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f59a81b90dc0e60800000000000000
+      internalID: 7929942408444862244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_21
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 310
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8469faa9701c11f40800000000000000
+      internalID: 5697547242004518472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_22
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 310
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff64de6dd2d324550800000000000000
+      internalID: 6143540108775474943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_23
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c80dcae50a3b400800000000000000
+      internalID: 338790725469637740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_24
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661e4a01c53e172d0800000000000000
+      internalID: -3282592668820643482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_25
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 310
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e38f37a95459afb0800000000000000
+      internalID: -4636081597366434839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_26
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 305
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1eb991bb28e4ff0800000000000000
+      internalID: -49958805754355255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_27
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 310
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a849794ed464fc4c0800000000000000
+      internalID: -4265113021735005046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_28
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 305
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4889a0ae914d820800000000000000
+      internalID: 2942004949570585786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_29
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac99f8887f2d06b0800000000000000
+      internalID: -5328550589368787794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_30
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 310
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221d4e85c460efba0800000000000000
+      internalID: -6053393924160696030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_31
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 310
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7840f85b361a7f600800000000000000
+      internalID: 502047333094982791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_32
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13f4810875070d10800000000000000
+      internalID: 2091646564916589341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_33
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 305
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff11712a51328dc0800000000000000
+      internalID: -3638291285784059913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_34
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 305
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99daba167479db30800000000000000
+      internalID: 4312606168787376543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_35
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 310
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eaaba5529d9fe60800000000000000
+      internalID: 7996661367832227347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_36
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 310
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3ce2e2bd4934700800000000000000
+      internalID: 523425650798674940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_37
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ad9e3ae1834c4a0800000000000000
+      internalID: -6574067851803895280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_38
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 305
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafb5e45b609d27e0800000000000000
+      internalID: -1788614686335975508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_39
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 310
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce45f1121370ae310800000000000000
+      internalID: 1434967338861417708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 310
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417b26474e3b28900800000000000000
+      internalID: 685307887100278548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_41
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8494a456504104930800000000000000
+      internalID: 4125319272078133576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_42
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 310
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9135d4a8908c3ed70800000000000000
+      internalID: 9071314017754895129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_43
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 310
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a56e9f473b57cf0800000000000000
+      internalID: -255100488886363561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_44
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442afe5d765742140800000000000000
+      internalID: 4694005800458232388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_45
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 305
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de21ba3b608156720800000000000000
+      internalID: 2838701557190169325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_46
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 310
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca4261e2fc78a720800000000000000
+      internalID: 2857671346171824839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_47
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 310
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba966d07889c979b0800000000000000
+      internalID: -5081809116665058901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_48
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 310
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba78eb2b75bc57810800000000000000
+      internalID: 1762538406706841515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_49
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 310
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5e4f56074746c00800000000000000
+      internalID: 892966652221908413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_50
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af9ae399089ecdf0800000000000000
+      internalID: -158021770007634008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_51
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 310
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dc9feefe485cca0800000000000000
+      internalID: -5997241162732548853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_52
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 310
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fa2addf587be8e0800000000000000
+      internalID: -1663103284247613665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_53
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc466a0912bd0400800000000000000
+      internalID: 292085371467353339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_54
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 310
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931607c097f39aac0800000000000000
+      internalID: -3843471017851723463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_55
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 310
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75aea51a0d6809f0800000000000000
+      internalID: -502031468370942593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_56
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 310
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cbd9c0bd57ef820800000000000000
+      internalID: 2953927989271575583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_57
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 310
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5970ef415cdb2a0800000000000000
+      internalID: -6719998375014984236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_58
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 310
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf3ddd0e182c0ef0800000000000000
+      internalID: -140693378808594515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_59
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 310
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b49537cef3154050800000000000000
+      internalID: 5784051281412068534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_60
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 310
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f50000ad3a397c0800000000000000
+      internalID: -4065725881887203449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_61
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 310
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa82ccc7b64e51d70800000000000000
+      internalID: 9013361379558303919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_62
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be5ae538879e04c0800000000000000
+      internalID: -4319348381325828425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_KAZAKHSTAN_Main_text00090_63
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 305
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f4ae1ff5e3ba310800000000000000
+      internalID: 1417295089539632915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_KAZAKHSTAN_Main_text00090_0: 5300203367604740902
+      03_KAZAKHSTAN_Main_text00090_1: 2132904453250467431
+      03_KAZAKHSTAN_Main_text00090_10: -8657869538207554672
+      03_KAZAKHSTAN_Main_text00090_11: 9220875587169139318
+      03_KAZAKHSTAN_Main_text00090_12: -7363748715962376874
+      03_KAZAKHSTAN_Main_text00090_13: 8814774888162684946
+      03_KAZAKHSTAN_Main_text00090_14: -3734689882368229472
+      03_KAZAKHSTAN_Main_text00090_15: -5318282329690253774
+      03_KAZAKHSTAN_Main_text00090_16: -3658321911728155642
+      03_KAZAKHSTAN_Main_text00090_17: 1463834164259764633
+      03_KAZAKHSTAN_Main_text00090_18: 3144227375144520882
+      03_KAZAKHSTAN_Main_text00090_19: 5356427879611693866
+      03_KAZAKHSTAN_Main_text00090_2: 6103478753588829677
+      03_KAZAKHSTAN_Main_text00090_20: 7929942408444862244
+      03_KAZAKHSTAN_Main_text00090_21: 5697547242004518472
+      03_KAZAKHSTAN_Main_text00090_22: 6143540108775474943
+      03_KAZAKHSTAN_Main_text00090_23: 338790725469637740
+      03_KAZAKHSTAN_Main_text00090_24: -3282592668820643482
+      03_KAZAKHSTAN_Main_text00090_25: -4636081597366434839
+      03_KAZAKHSTAN_Main_text00090_26: -49958805754355255
+      03_KAZAKHSTAN_Main_text00090_27: -4265113021735005046
+      03_KAZAKHSTAN_Main_text00090_28: 2942004949570585786
+      03_KAZAKHSTAN_Main_text00090_29: -5328550589368787794
+      03_KAZAKHSTAN_Main_text00090_3: 6752566051764605612
+      03_KAZAKHSTAN_Main_text00090_30: -6053393924160696030
+      03_KAZAKHSTAN_Main_text00090_31: 502047333094982791
+      03_KAZAKHSTAN_Main_text00090_32: 2091646564916589341
+      03_KAZAKHSTAN_Main_text00090_33: -3638291285784059913
+      03_KAZAKHSTAN_Main_text00090_34: 4312606168787376543
+      03_KAZAKHSTAN_Main_text00090_35: 7996661367832227347
+      03_KAZAKHSTAN_Main_text00090_36: 523425650798674940
+      03_KAZAKHSTAN_Main_text00090_37: -6574067851803895280
+      03_KAZAKHSTAN_Main_text00090_38: -1788614686335975508
+      03_KAZAKHSTAN_Main_text00090_39: 1434967338861417708
+      03_KAZAKHSTAN_Main_text00090_4: 6584573909915607934
+      03_KAZAKHSTAN_Main_text00090_40: 685307887100278548
+      03_KAZAKHSTAN_Main_text00090_41: 4125319272078133576
+      03_KAZAKHSTAN_Main_text00090_42: 9071314017754895129
+      03_KAZAKHSTAN_Main_text00090_43: -255100488886363561
+      03_KAZAKHSTAN_Main_text00090_44: 4694005800458232388
+      03_KAZAKHSTAN_Main_text00090_45: 2838701557190169325
+      03_KAZAKHSTAN_Main_text00090_46: 2857671346171824839
+      03_KAZAKHSTAN_Main_text00090_47: -5081809116665058901
+      03_KAZAKHSTAN_Main_text00090_48: 1762538406706841515
+      03_KAZAKHSTAN_Main_text00090_49: 892966652221908413
+      03_KAZAKHSTAN_Main_text00090_5: -5259203200701429341
+      03_KAZAKHSTAN_Main_text00090_50: -158021770007634008
+      03_KAZAKHSTAN_Main_text00090_51: -5997241162732548853
+      03_KAZAKHSTAN_Main_text00090_52: -1663103284247613665
+      03_KAZAKHSTAN_Main_text00090_53: 292085371467353339
+      03_KAZAKHSTAN_Main_text00090_54: -3843471017851723463
+      03_KAZAKHSTAN_Main_text00090_55: -502031468370942593
+      03_KAZAKHSTAN_Main_text00090_56: 2953927989271575583
+      03_KAZAKHSTAN_Main_text00090_57: -6719998375014984236
+      03_KAZAKHSTAN_Main_text00090_58: -140693378808594515
+      03_KAZAKHSTAN_Main_text00090_59: 5784051281412068534
+      03_KAZAKHSTAN_Main_text00090_6: 8847791445998947522
+      03_KAZAKHSTAN_Main_text00090_60: -4065725881887203449
+      03_KAZAKHSTAN_Main_text00090_61: 9013361379558303919
+      03_KAZAKHSTAN_Main_text00090_62: -4319348381325828425
+      03_KAZAKHSTAN_Main_text00090_63: 1417295089539632915
+      03_KAZAKHSTAN_Main_text00090_7: 2184077224733429442
+      03_KAZAKHSTAN_Main_text00090_8: -395150568790862074
+      03_KAZAKHSTAN_Main_text00090_9: 5663122601392434985
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

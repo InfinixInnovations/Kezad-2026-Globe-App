@@ -1,0 +1,1690 @@
+fileFormatVersion: 2
+guid: 88ee83c664de1b24486e6bd16e3503ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5994534152328127038
+    second: 03_Angola_Main_Text_0
+  - first:
+      213: 1199716444342293148
+    second: 03_Angola_Main_Text_1
+  - first:
+      213: -5337622423885058849
+    second: 03_Angola_Main_Text_2
+  - first:
+      213: -5395199582707111505
+    second: 03_Angola_Main_Text_3
+  - first:
+      213: 914902320917143266
+    second: 03_Angola_Main_Text_4
+  - first:
+      213: 4914603874304798762
+    second: 03_Angola_Main_Text_5
+  - first:
+      213: -7642933304657677694
+    second: 03_Angola_Main_Text_6
+  - first:
+      213: 4838912324907979815
+    second: 03_Angola_Main_Text_7
+  - first:
+      213: -5813892189311111407
+    second: 03_Angola_Main_Text_8
+  - first:
+      213: 9155336003862160247
+    second: 03_Angola_Main_Text_9
+  - first:
+      213: -3079657504711143168
+    second: 03_Angola_Main_Text_10
+  - first:
+      213: 4428511355355421827
+    second: 03_Angola_Main_Text_11
+  - first:
+      213: -7901051183887069408
+    second: 03_Angola_Main_Text_12
+  - first:
+      213: 1733062096842211231
+    second: 03_Angola_Main_Text_13
+  - first:
+      213: 1451491491154793013
+    second: 03_Angola_Main_Text_14
+  - first:
+      213: 2572025664998582081
+    second: 03_Angola_Main_Text_15
+  - first:
+      213: -7734462808139097948
+    second: 03_Angola_Main_Text_16
+  - first:
+      213: 6734008769572006479
+    second: 03_Angola_Main_Text_17
+  - first:
+      213: 7451508733876070134
+    second: 03_Angola_Main_Text_18
+  - first:
+      213: 8485395902313815162
+    second: 03_Angola_Main_Text_19
+  - first:
+      213: -7272983278619375266
+    second: 03_Angola_Main_Text_20
+  - first:
+      213: 5108748486515931887
+    second: 03_Angola_Main_Text_21
+  - first:
+      213: -1856399376405024555
+    second: 03_Angola_Main_Text_22
+  - first:
+      213: -8789890156846554753
+    second: 03_Angola_Main_Text_23
+  - first:
+      213: -4822105451203028141
+    second: 03_Angola_Main_Text_24
+  - first:
+      213: -1825325515285897251
+    second: 03_Angola_Main_Text_25
+  - first:
+      213: 5335147756401860103
+    second: 03_Angola_Main_Text_26
+  - first:
+      213: 2391568839555120311
+    second: 03_Angola_Main_Text_27
+  - first:
+      213: -4806151802343363618
+    second: 03_Angola_Main_Text_28
+  - first:
+      213: 1848588053027568658
+    second: 03_Angola_Main_Text_29
+  - first:
+      213: 7682909086314605368
+    second: 03_Angola_Main_Text_30
+  - first:
+      213: 5260539453167405747
+    second: 03_Angola_Main_Text_31
+  - first:
+      213: 5507981824587704532
+    second: 03_Angola_Main_Text_32
+  - first:
+      213: -8333016438609190883
+    second: 03_Angola_Main_Text_33
+  - first:
+      213: 6592108639734796497
+    second: 03_Angola_Main_Text_34
+  - first:
+      213: -1532954335990069653
+    second: 03_Angola_Main_Text_35
+  - first:
+      213: 5434919081369768610
+    second: 03_Angola_Main_Text_36
+  - first:
+      213: 3664292858156861471
+    second: 03_Angola_Main_Text_37
+  - first:
+      213: -7552367359451549007
+    second: 03_Angola_Main_Text_38
+  - first:
+      213: -703010211228388978
+    second: 03_Angola_Main_Text_39
+  - first:
+      213: 3814364895656789095
+    second: 03_Angola_Main_Text_40
+  - first:
+      213: -6024319653955685578
+    second: 03_Angola_Main_Text_41
+  - first:
+      213: -4862719569682637510
+    second: 03_Angola_Main_Text_42
+  - first:
+      213: -4829519493492238013
+    second: 03_Angola_Main_Text_43
+  - first:
+      213: 5229261306382181241
+    second: 03_Angola_Main_Text_44
+  - first:
+      213: -5975675336895191524
+    second: 03_Angola_Main_Text_45
+  - first:
+      213: -4255327598520568171
+    second: 03_Angola_Main_Text_46
+  - first:
+      213: -604687063938467972
+    second: 03_Angola_Main_Text_47
+  - first:
+      213: 7679395417946659167
+    second: 03_Angola_Main_Text_48
+  - first:
+      213: 6633220287453189041
+    second: 03_Angola_Main_Text_49
+  - first:
+      213: 3708932826439882315
+    second: 03_Angola_Main_Text_50
+  - first:
+      213: 4063351283156180942
+    second: 03_Angola_Main_Text_51
+  - first:
+      213: -4574524600808458898
+    second: 03_Angola_Main_Text_52
+  - first:
+      213: 8377061359102198483
+    second: 03_Angola_Main_Text_53
+  - first:
+      213: -2013303101743323314
+    second: 03_Angola_Main_Text_54
+  - first:
+      213: 4931626406545387100
+    second: 03_Angola_Main_Text_55
+  - first:
+      213: -3039094236206467559
+    second: 03_Angola_Main_Text_56
+  - first:
+      213: 4731935669107476085
+    second: 03_Angola_Main_Text_57
+  - first:
+      213: 7713495529404197827
+    second: 03_Angola_Main_Text_58
+  - first:
+      213: -2589428295036751386
+    second: 03_Angola_Main_Text_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_0
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 337
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdd888e2f22fcca0800000000000000
+      internalID: -5994534152328127038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_1
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 337
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c929730ffbf36a010800000000000000
+      internalID: 1199716444342293148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_2
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdceb277fa4fce5b0800000000000000
+      internalID: -5337622423885058849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_3
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 337
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9286480966025b0800000000000000
+      internalID: -5395199582707111505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_4
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 337
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee527240d262bc00800000000000000
+      internalID: 914902320917143266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_5
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2032bb5f2e243440800000000000000
+      internalID: 4914603874304798762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_6
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 337
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28270e547a8dee590800000000000000
+      internalID: -7642933304657677694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_7
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 337
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72456613f15472340800000000000000
+      internalID: 4838912324907979815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_8
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 337
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f61bd6bd7e05fa0800000000000000
+      internalID: -5813892189311111407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_9
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 337
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7736c85a6994e0f70800000000000000
+      internalID: 9155336003862160247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_10
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 337
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00193d1f0dbd245d0800000000000000
+      internalID: -3079657504711143168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c5ebb4d9b357d30800000000000000
+      internalID: 4428511355355421827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_12
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 337
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f4b305fc3d95290800000000000000
+      internalID: -7901051183887069408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_13
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 337
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f39ff7bc21d0810800000000000000
+      internalID: 1733062096842211231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_14
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 337
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53298c422dbb42410800000000000000
+      internalID: 1451491491154793013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_15
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 337
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147ad6317bba1b320800000000000000
+      internalID: 2572025664998582081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_16
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 310
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a816601e0ba9a490800000000000000
+      internalID: -7734462808139097948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_17
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a64b03c41047d50800000000000000
+      internalID: 6734008769572006479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_18
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 310
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f66763b6b3196760800000000000000
+      internalID: 7451508733876070134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 310
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c58f79d9e22c570800000000000000
+      internalID: 8485395902313815162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_20
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 305
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e594984fd3c211b90800000000000000
+      internalID: -7272983278619375266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_21
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feab8916eabe5e640800000000000000
+      internalID: 5108748486515931887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_22
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 310
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d03f105a9ebc36e0800000000000000
+      internalID: -1856399376405024555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_23
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 305
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7165722979040680800000000000000
+      internalID: -8789890156846554753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_24
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 310
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b919704a0741db0800000000000000
+      internalID: -4822105451203028141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_25
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 310
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf5de56d142ba6e0800000000000000
+      internalID: -1825325515285897251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_26
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 310
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e1e8c1e904a0a40800000000000000
+      internalID: 5335147756401860103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_27
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 310
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc7391403f803120800000000000000
+      internalID: 2391568839555120311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_28
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 310
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb68bc566e1d4db0800000000000000
+      internalID: -4806151802343363618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_29
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 310
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c3dbc3a0187a910800000000000000
+      internalID: 1848588053027568658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_30
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 310
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b2763bb1d2f9a60800000000000000
+      internalID: 7682909086314605368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_31
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba88f8d2c0310940800000000000000
+      internalID: 5260539453167405747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_32
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8abd37948407c40800000000000000
+      internalID: 5507981824587704532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_33
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 310
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10653503bd2b5c80800000000000000
+      internalID: -8333016438609190883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_34
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 310
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d01d20a1efdb7b50800000000000000
+      internalID: 6592108639734796497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_35
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 310
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66ca62472ad9bae0800000000000000
+      internalID: -1532954335990069653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_36
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2990ceb16bc6b40800000000000000
+      internalID: 5434919081369768610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_37
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 310
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18c073b0fe2ad230800000000000000
+      internalID: 3664292858156861471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_38
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 310
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2b2a696e9903790800000000000000
+      internalID: -7552367359451549007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_39
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 310
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81724600f76e36f0800000000000000
+      internalID: -703010211228388978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_40
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 305
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764c759c9a85fe430800000000000000
+      internalID: 3814364895656789095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_41
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 310
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63331946131556ca0800000000000000
+      internalID: -6024319653955685578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_42
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 310
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dd9bea056248cb0800000000000000
+      internalID: -4862719569682637510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_43
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349129acb991afcb0800000000000000
+      internalID: -4829519493492238013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_44
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 310
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973ea9cc371129840800000000000000
+      internalID: 5229261306382181241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_45
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 305
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16ac4b01f2221da0800000000000000
+      internalID: -5975675336895191524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_46
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 310
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596f347481a02f4c0800000000000000
+      internalID: -4255327598520568171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_47
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 310
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c777ca1b158bb97f0800000000000000
+      internalID: -604687063938467972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_48
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 310
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5919780271b29a60800000000000000
+      internalID: 7679395417946659167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_49
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 310
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3df8605beed0c50800000000000000
+      internalID: 6633220287453189041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_50
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 310
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b461cbf31c6c87330800000000000000
+      internalID: 3708932826439882315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_51
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfd626a67ce36830800000000000000
+      internalID: 4063351283156180942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_52
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65b688cc160480c0800000000000000
+      internalID: -4574524600808458898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_53
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 310
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d200fa2cec414470800000000000000
+      internalID: 8377061359102198483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_54
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 310
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a563fe7f4f04e0800000000000000
+      internalID: -2013303101743323314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_55
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 310
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ee21f7618a07440800000000000000
+      internalID: 4931626406545387100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_56
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 310
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f9fbd4e7f2d5d0800000000000000
+      internalID: -3039094236206467559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_57
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 310
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576c6219b663ba140800000000000000
+      internalID: 4731935669107476085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_58
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 310
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb63bee057db0b60800000000000000
+      internalID: 7713495529404197827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Angola_Main_Text_59
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 310
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e13dfe5fa0801cd0800000000000000
+      internalID: -2589428295036751386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_Angola_Main_Text_0: -5994534152328127038
+      03_Angola_Main_Text_1: 1199716444342293148
+      03_Angola_Main_Text_10: -3079657504711143168
+      03_Angola_Main_Text_11: 4428511355355421827
+      03_Angola_Main_Text_12: -7901051183887069408
+      03_Angola_Main_Text_13: 1733062096842211231
+      03_Angola_Main_Text_14: 1451491491154793013
+      03_Angola_Main_Text_15: 2572025664998582081
+      03_Angola_Main_Text_16: -7734462808139097948
+      03_Angola_Main_Text_17: 6734008769572006479
+      03_Angola_Main_Text_18: 7451508733876070134
+      03_Angola_Main_Text_19: 8485395902313815162
+      03_Angola_Main_Text_2: -5337622423885058849
+      03_Angola_Main_Text_20: -7272983278619375266
+      03_Angola_Main_Text_21: 5108748486515931887
+      03_Angola_Main_Text_22: -1856399376405024555
+      03_Angola_Main_Text_23: -8789890156846554753
+      03_Angola_Main_Text_24: -4822105451203028141
+      03_Angola_Main_Text_25: -1825325515285897251
+      03_Angola_Main_Text_26: 5335147756401860103
+      03_Angola_Main_Text_27: 2391568839555120311
+      03_Angola_Main_Text_28: -4806151802343363618
+      03_Angola_Main_Text_29: 1848588053027568658
+      03_Angola_Main_Text_3: -5395199582707111505
+      03_Angola_Main_Text_30: 7682909086314605368
+      03_Angola_Main_Text_31: 5260539453167405747
+      03_Angola_Main_Text_32: 5507981824587704532
+      03_Angola_Main_Text_33: -8333016438609190883
+      03_Angola_Main_Text_34: 6592108639734796497
+      03_Angola_Main_Text_35: -1532954335990069653
+      03_Angola_Main_Text_36: 5434919081369768610
+      03_Angola_Main_Text_37: 3664292858156861471
+      03_Angola_Main_Text_38: -7552367359451549007
+      03_Angola_Main_Text_39: -703010211228388978
+      03_Angola_Main_Text_4: 914902320917143266
+      03_Angola_Main_Text_40: 3814364895656789095
+      03_Angola_Main_Text_41: -6024319653955685578
+      03_Angola_Main_Text_42: -4862719569682637510
+      03_Angola_Main_Text_43: -4829519493492238013
+      03_Angola_Main_Text_44: 5229261306382181241
+      03_Angola_Main_Text_45: -5975675336895191524
+      03_Angola_Main_Text_46: -4255327598520568171
+      03_Angola_Main_Text_47: -604687063938467972
+      03_Angola_Main_Text_48: 7679395417946659167
+      03_Angola_Main_Text_49: 6633220287453189041
+      03_Angola_Main_Text_5: 4914603874304798762
+      03_Angola_Main_Text_50: 3708932826439882315
+      03_Angola_Main_Text_51: 4063351283156180942
+      03_Angola_Main_Text_52: -4574524600808458898
+      03_Angola_Main_Text_53: 8377061359102198483
+      03_Angola_Main_Text_54: -2013303101743323314
+      03_Angola_Main_Text_55: 4931626406545387100
+      03_Angola_Main_Text_56: -3039094236206467559
+      03_Angola_Main_Text_57: 4731935669107476085
+      03_Angola_Main_Text_58: 7713495529404197827
+      03_Angola_Main_Text_59: -2589428295036751386
+      03_Angola_Main_Text_6: -7642933304657677694
+      03_Angola_Main_Text_7: 4838912324907979815
+      03_Angola_Main_Text_8: -5813892189311111407
+      03_Angola_Main_Text_9: 9155336003862160247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3172 @@
+fileFormatVersion: 2
+guid: 43a709422f15ff645a124794556ffa6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7596602587374251907
+    second: 01_Europe_Main_Text_0
+  - first:
+      213: -3010699075285968014
+    second: 01_Europe_Main_Text_1
+  - first:
+      213: -6904456736063934333
+    second: 01_Europe_Main_Text_2
+  - first:
+      213: -4354614370706538042
+    second: 01_Europe_Main_Text_3
+  - first:
+      213: 1634363407634670895
+    second: 01_Europe_Main_Text_4
+  - first:
+      213: -3706967411964673916
+    second: 01_Europe_Main_Text_5
+  - first:
+      213: -4907532397758111465
+    second: 01_Europe_Main_Text_6
+  - first:
+      213: -3658284708359592140
+    second: 01_Europe_Main_Text_7
+  - first:
+      213: -8542624599117848205
+    second: 01_Europe_Main_Text_8
+  - first:
+      213: 7054912245170658680
+    second: 01_Europe_Main_Text_9
+  - first:
+      213: 4596816110052760702
+    second: 01_Europe_Main_Text_10
+  - first:
+      213: -5800438047052747694
+    second: 01_Europe_Main_Text_11
+  - first:
+      213: -1636743485744787642
+    second: 01_Europe_Main_Text_12
+  - first:
+      213: -5525038304388192203
+    second: 01_Europe_Main_Text_13
+  - first:
+      213: 5764994990220485033
+    second: 01_Europe_Main_Text_14
+  - first:
+      213: 7789263677754477442
+    second: 01_Europe_Main_Text_15
+  - first:
+      213: -5764478663504608241
+    second: 01_Europe_Main_Text_16
+  - first:
+      213: -2923740083578116183
+    second: 01_Europe_Main_Text_17
+  - first:
+      213: -4550324453679634467
+    second: 01_Europe_Main_Text_18
+  - first:
+      213: 5622712327786558570
+    second: 01_Europe_Main_Text_19
+  - first:
+      213: -1861455504774858822
+    second: 01_Europe_Main_Text_20
+  - first:
+      213: 5893365035864077467
+    second: 01_Europe_Main_Text_21
+  - first:
+      213: 491590550677444481
+    second: 01_Europe_Main_Text_22
+  - first:
+      213: 6428392758683091529
+    second: 01_Europe_Main_Text_23
+  - first:
+      213: 2411044578874700449
+    second: 01_Europe_Main_Text_24
+  - first:
+      213: -7235253597501498998
+    second: 01_Europe_Main_Text_25
+  - first:
+      213: -1703545019655307718
+    second: 01_Europe_Main_Text_26
+  - first:
+      213: -3806954050629112457
+    second: 01_Europe_Main_Text_27
+  - first:
+      213: 820364076184896250
+    second: 01_Europe_Main_Text_28
+  - first:
+      213: 3556956028678533242
+    second: 01_Europe_Main_Text_29
+  - first:
+      213: 862128440153690700
+    second: 01_Europe_Main_Text_30
+  - first:
+      213: -2828338490481795189
+    second: 01_Europe_Main_Text_31
+  - first:
+      213: 2062584710173746153
+    second: 01_Europe_Main_Text_32
+  - first:
+      213: 2911048758452026300
+    second: 01_Europe_Main_Text_33
+  - first:
+      213: 6895369787952068522
+    second: 01_Europe_Main_Text_34
+  - first:
+      213: -388869035602948333
+    second: 01_Europe_Main_Text_35
+  - first:
+      213: 6535200114027812613
+    second: 01_Europe_Main_Text_36
+  - first:
+      213: -121946255604262149
+    second: 01_Europe_Main_Text_37
+  - first:
+      213: 3684821375263364198
+    second: 01_Europe_Main_Text_38
+  - first:
+      213: 386887004540182530
+    second: 01_Europe_Main_Text_39
+  - first:
+      213: -8934560060068706599
+    second: 01_Europe_Main_Text_40
+  - first:
+      213: -8378287523752862893
+    second: 01_Europe_Main_Text_41
+  - first:
+      213: 4648270213878992873
+    second: 01_Europe_Main_Text_42
+  - first:
+      213: -4887441210711478021
+    second: 01_Europe_Main_Text_43
+  - first:
+      213: -9062855514134534121
+    second: 01_Europe_Main_Text_44
+  - first:
+      213: -1939436781042725447
+    second: 01_Europe_Main_Text_45
+  - first:
+      213: -1271776311544236305
+    second: 01_Europe_Main_Text_46
+  - first:
+      213: -6455475451726173677
+    second: 01_Europe_Main_Text_47
+  - first:
+      213: 2190371697247739944
+    second: 01_Europe_Main_Text_48
+  - first:
+      213: 2422386451214208356
+    second: 01_Europe_Main_Text_49
+  - first:
+      213: -2879427132752233670
+    second: 01_Europe_Main_Text_50
+  - first:
+      213: -7438886240846350511
+    second: 01_Europe_Main_Text_51
+  - first:
+      213: -5430692681290467934
+    second: 01_Europe_Main_Text_52
+  - first:
+      213: 1930424685613291448
+    second: 01_Europe_Main_Text_53
+  - first:
+      213: 1108286697599132796
+    second: 01_Europe_Main_Text_54
+  - first:
+      213: 1089282795632818688
+    second: 01_Europe_Main_Text_55
+  - first:
+      213: 1826563484489692974
+    second: 01_Europe_Main_Text_56
+  - first:
+      213: -1091028321871934118
+    second: 01_Europe_Main_Text_57
+  - first:
+      213: 1929450164345599066
+    second: 01_Europe_Main_Text_58
+  - first:
+      213: -1238909598571401207
+    second: 01_Europe_Main_Text_59
+  - first:
+      213: -5000856456631801115
+    second: 01_Europe_Main_Text_60
+  - first:
+      213: 6113254364899582335
+    second: 01_Europe_Main_Text_61
+  - first:
+      213: 2497790937577899329
+    second: 01_Europe_Main_Text_62
+  - first:
+      213: 2556158628090400549
+    second: 01_Europe_Main_Text_63
+  - first:
+      213: -4155428787210000515
+    second: 01_Europe_Main_Text_64
+  - first:
+      213: 5246716346859612662
+    second: 01_Europe_Main_Text_65
+  - first:
+      213: -2159554828194254365
+    second: 01_Europe_Main_Text_66
+  - first:
+      213: -6896076880836439905
+    second: 01_Europe_Main_Text_67
+  - first:
+      213: -6473328613900547204
+    second: 01_Europe_Main_Text_68
+  - first:
+      213: -4550789343962146302
+    second: 01_Europe_Main_Text_69
+  - first:
+      213: 8782397646015384605
+    second: 01_Europe_Main_Text_70
+  - first:
+      213: 8773555845054466400
+    second: 01_Europe_Main_Text_71
+  - first:
+      213: 496587205058230568
+    second: 01_Europe_Main_Text_72
+  - first:
+      213: 6881863026649405439
+    second: 01_Europe_Main_Text_73
+  - first:
+      213: 4212083687532615314
+    second: 01_Europe_Main_Text_74
+  - first:
+      213: 6608818221271900880
+    second: 01_Europe_Main_Text_75
+  - first:
+      213: 1267621495844130303
+    second: 01_Europe_Main_Text_76
+  - first:
+      213: -8209674101875670732
+    second: 01_Europe_Main_Text_77
+  - first:
+      213: 4596692521355363122
+    second: 01_Europe_Main_Text_78
+  - first:
+      213: -8512633985135148904
+    second: 01_Europe_Main_Text_79
+  - first:
+      213: -8975874294346387399
+    second: 01_Europe_Main_Text_80
+  - first:
+      213: 5545985398744982085
+    second: 01_Europe_Main_Text_81
+  - first:
+      213: 4710540817905553022
+    second: 01_Europe_Main_Text_82
+  - first:
+      213: -6533128320622265540
+    second: 01_Europe_Main_Text_83
+  - first:
+      213: -6997547068186305390
+    second: 01_Europe_Main_Text_84
+  - first:
+      213: -3594205236291420154
+    second: 01_Europe_Main_Text_85
+  - first:
+      213: 3340655236629301512
+    second: 01_Europe_Main_Text_86
+  - first:
+      213: -6610822596056869020
+    second: 01_Europe_Main_Text_87
+  - first:
+      213: 4587000933643001455
+    second: 01_Europe_Main_Text_88
+  - first:
+      213: 1092463786622034809
+    second: 01_Europe_Main_Text_89
+  - first:
+      213: 1783898709032992519
+    second: 01_Europe_Main_Text_90
+  - first:
+      213: 179289262391849378
+    second: 01_Europe_Main_Text_91
+  - first:
+      213: 6811558443720448571
+    second: 01_Europe_Main_Text_92
+  - first:
+      213: -2389660832083921951
+    second: 01_Europe_Main_Text_93
+  - first:
+      213: 4743374191667987381
+    second: 01_Europe_Main_Text_94
+  - first:
+      213: 2024399706898353366
+    second: 01_Europe_Main_Text_95
+  - first:
+      213: 3130329342451109103
+    second: 01_Europe_Main_Text_96
+  - first:
+      213: -6634799259324804719
+    second: 01_Europe_Main_Text_97
+  - first:
+      213: -8078219694439077795
+    second: 01_Europe_Main_Text_98
+  - first:
+      213: 8001025151542985727
+    second: 01_Europe_Main_Text_99
+  - first:
+      213: 6315862671768230889
+    second: 01_Europe_Main_Text_100
+  - first:
+      213: 6745784202221355248
+    second: 01_Europe_Main_Text_101
+  - first:
+      213: 4156367706389365555
+    second: 01_Europe_Main_Text_102
+  - first:
+      213: -5007340822601765221
+    second: 01_Europe_Main_Text_103
+  - first:
+      213: -4744797902869147568
+    second: 01_Europe_Main_Text_104
+  - first:
+      213: -5431958266910274855
+    second: 01_Europe_Main_Text_105
+  - first:
+      213: -1248876441253995804
+    second: 01_Europe_Main_Text_106
+  - first:
+      213: -375476244510644115
+    second: 01_Europe_Main_Text_107
+  - first:
+      213: 6671793505986328746
+    second: 01_Europe_Main_Text_108
+  - first:
+      213: 5213729660892455035
+    second: 01_Europe_Main_Text_109
+  - first:
+      213: 1838031083471848031
+    second: 01_Europe_Main_Text_110
+  - first:
+      213: 4929657234427933202
+    second: 01_Europe_Main_Text_111
+  - first:
+      213: 8054433761888231212
+    second: 01_Europe_Main_Text_112
+  - first:
+      213: -2913209183160505516
+    second: 01_Europe_Main_Text_113
+  - first:
+      213: 1037409662189532783
+    second: 01_Europe_Main_Text_114
+  - first:
+      213: -5412041051611578953
+    second: 01_Europe_Main_Text_115
+  - first:
+      213: 8208313688448185933
+    second: 01_Europe_Main_Text_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_0
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 677
+        width: 504
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d709ebff132739690800000000000000
+      internalID: -7596602587374251907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_1
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 605
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b9bf37429d736d0800000000000000
+      internalID: -3010699075285968014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_2
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 605
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3803bdf0e217e20a0800000000000000
+      internalID: -6904456736063934333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1c9343d4d4193c0800000000000000
+      internalID: -4354614370706538042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_4
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 597
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2526f92cdc6ea610800000000000000
+      internalID: 1634363407634670895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_5
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48085e777c43e8cc0800000000000000
+      internalID: -3706967411964673916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71128e31941f4ebb0800000000000000
+      internalID: -4907532397758111465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_7
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437abfea0792b3dc0800000000000000
+      internalID: -3658284708359592140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 605
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37121181030827980800000000000000
+      internalID: -8542624599117848205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_9
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 605
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d53f6fe4518e160800000000000000
+      internalID: 7054912245170658680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_10
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cdc79a5eb2bcf30800000000000000
+      internalID: 4596816110052760702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_11
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 605
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ca2c70454b08fa0800000000000000
+      internalID: -5800438047052747694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f4fb7b87e1949e0800000000000000
+      internalID: -1636743485744787642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_13
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538e3806fee1353b0800000000000000
+      internalID: -5525038304388192203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_14
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 605
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1affb3660610050800000000000000
+      internalID: 5764994990220485033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_15
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b886eab06091c60800000000000000
+      internalID: 7789263677754477442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_16
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f044d7272357000b0800000000000000
+      internalID: -5764478663504608241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_17
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 605
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a761c672e9cc67d0800000000000000
+      internalID: -2923740083578116183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_18
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7e6ad94000ad0c0800000000000000
+      internalID: -4550324453679634467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_19
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 605
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a647deb5213e70e40800000000000000
+      internalID: 5622712327786558570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_20
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7f2b0b418ca26e0800000000000000
+      internalID: -1861455504774858822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_21
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b266964079c150800000000000000
+      internalID: 5893365035864077467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_22
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1875114500b72d600800000000000000
+      internalID: 491590550677444481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_23
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942cff9a72d363950800000000000000
+      internalID: 6428392758683091529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_24
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 605
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2357d2540c57120800000000000000
+      internalID: 2411044578874700449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_25
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 597
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a895e05ef27379b90800000000000000
+      internalID: -7235253597501498998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_26
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e3f8494dacb58e0800000000000000
+      internalID: -1703545019655307718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_27
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 605
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d6408067bfa2bc0800000000000000
+      internalID: -3806954050629112457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_28
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af20e73e7c4826b00800000000000000
+      internalID: 820364076184896250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_29
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 605
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70711b99a8dc5130800000000000000
+      internalID: 3556956028678533242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_30
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c425f12af35e6fb00800000000000000
+      internalID: 862128440153690700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_31
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 597
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f944ac029bfb8d0800000000000000
+      internalID: -2828338490481795189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_32
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3ee09add5cf9c10800000000000000
+      internalID: 2062584710173746153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_33
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbff532c6f166820800000000000000
+      internalID: 2911048758452026300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_34
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7f7d5f94641bf50800000000000000
+      internalID: 6895369787952068522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_35
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fccb42ca57a9af0800000000000000
+      internalID: -388869035602948333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_36
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50758b4f0e1b1ba50800000000000000
+      internalID: 6535200114027812613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_37
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 605
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad401d682ce4ef0800000000000000
+      internalID: -121946255604262149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_38
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 605
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664d65d848d132330800000000000000
+      internalID: 3684821375263364198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_39
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 605
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20025d94eaf7e5500800000000000000
+      internalID: 386887004540182530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_40
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6463376f0120480800000000000000
+      internalID: -8934560060068706599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_41
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 605
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b9f9023e75abb80800000000000000
+      internalID: -8378287523752862893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_42
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef4946c129f18040800000000000000
+      internalID: 4648270213878992873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_43
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0ffe61d125c2cb0800000000000000
+      internalID: -4887441210711478021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_44
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 605
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718225d4de44a3280800000000000000
+      internalID: -9062855514134534121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_45
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 605
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd0f91f58cb515e0800000000000000
+      internalID: -1939436781042725447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_46
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe636acce2eb95ee0800000000000000
+      internalID: -1271776311544236305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_47
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a6b9b774b8966a0800000000000000
+      internalID: -6455475451726173677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_48
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 605
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820658c1473c56e10800000000000000
+      internalID: 2190371697247739944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_49
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 597
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d875d94ab0e9120800000000000000
+      internalID: 2422386451214208356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_50
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 605
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b7ea357483a08d0800000000000000
+      internalID: -2879427132752233670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_51
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 624
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157ffc97064c3c890800000000000000
+      internalID: -7438886240846350511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_52
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a53e5787cd42a4b0800000000000000
+      internalID: -5430692681290467934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_53
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 605
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b710a3160f3aca10800000000000000
+      internalID: 1930424685613291448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_54
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 605
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74efa721ec616f00800000000000000
+      internalID: 1108286697599132796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_55
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 605
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a73ad6ee8ed1f00800000000000000
+      internalID: 1089282795632818688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_56
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2735b4cfc1495910800000000000000
+      internalID: 1826563484489692974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_57
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dcee29583ebd0f0800000000000000
+      internalID: -1091028321871934118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_58
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5473a9a3b8c6ca10800000000000000
+      internalID: 1929450164345599066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_59
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900745cb8428ecee0800000000000000
+      internalID: -1238909598571401207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_60
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea2eb16c83699ab0800000000000000
+      internalID: -5000856456631801115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_61
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 598
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7122799474a6d450800000000000000
+      internalID: 6113254364899582335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_62
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 605
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1454585bf9fe9a220800000000000000
+      internalID: 2497790937577899329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_63
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 597
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fc0e8aabc497320800000000000000
+      internalID: 2556158628090400549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_64
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d776ae0d883f456c0800000000000000
+      internalID: -4155428787210000515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_65
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 605
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f96dcb18b410d840800000000000000
+      internalID: 5246716346859612662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_66
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e170885358b702e0800000000000000
+      internalID: -2159554828194254365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_67
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 597
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90d5f52d963c40a0800000000000000
+      internalID: -6896076880836439905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_68
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b061e3ced1a26a0800000000000000
+      internalID: -6473328613900547204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_69
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 605
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ad089e33958d0c0800000000000000
+      internalID: -4550789343962146302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_70
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 605
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c49feb02851e970800000000000000
+      internalID: 8782397646015384605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_71
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 597
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06906898e8ee1c970800000000000000
+      internalID: 8773555845054466400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_72
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 624
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829ff759e6b34e600800000000000000
+      internalID: 496587205058230568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_73
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 605
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7155806f9418f50800000000000000
+      internalID: 6881863026649405439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_74
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 605
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29659971cc3547a30800000000000000
+      internalID: 4212083687532615314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_75
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 601
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d26a00482d37bb50800000000000000
+      internalID: 6608818221271900880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_76
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 601
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd4079c80f779110800000000000000
+      internalID: 1267621495844130303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_77
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 601
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4310afba6e0611e80800000000000000
+      internalID: -8209674101875670732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_78
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 558
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233c41d6e7bbacf30800000000000000
+      internalID: 4596692521355363122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_79
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8900a1d0e7c0dd980800000000000000
+      internalID: -8512633985135148904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_80
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 558
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9307ce0b2e94f6380800000000000000
+      internalID: -8975874294346387399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_81
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542a2b5165c47fc40800000000000000
+      internalID: 5545985398744982085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_82
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e0d379ae33f5140800000000000000
+      internalID: 4710540817905553022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_83
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 558
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bf349086aa555a0800000000000000
+      internalID: -6533128320622265540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_84
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cddad1408b3ee90800000000000000
+      internalID: -6997547068186305390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_85
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 558
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60040096161de1ec0800000000000000
+      internalID: -3594205236291420154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_86
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 558
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8098658fc346c5e20800000000000000
+      internalID: 3340655236629301512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_87
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 558
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46797e0efd3a144a0800000000000000
+      internalID: -6610822596056869020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_88
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 558
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e1d22db0d48af30800000000000000
+      internalID: 4587000933643001455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_89
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 558
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a59b9606392f00800000000000000
+      internalID: 1092463786622034809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_90
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f7033ac6ea1c810800000000000000
+      internalID: 1783898709032992519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_91
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 558
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a178ec52a6fc7200800000000000000
+      internalID: 179289262391849378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_92
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 551
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a15ccb054878e50800000000000000
+      internalID: 6811558443720448571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_93
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 573
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e339f9522836ded0800000000000000
+      internalID: -2389660832083921951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_94
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 558
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3402322b9d3d140800000000000000
+      internalID: 4743374191667987381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_95
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 577
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcc415cecc181c10800000000000000
+      internalID: 2024399706898353366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_96
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 558
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecc7c6a3f9217b20800000000000000
+      internalID: 3130329342451109103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_97
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 558
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1919befe9357ce3a0800000000000000
+      internalID: -6634799259324804719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_98
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 558
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58e467fcf564ef80800000000000000
+      internalID: -8078219694439077795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_99
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 558
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff38facebf9590f60800000000000000
+      internalID: 8001025151542985727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_100
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 558
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb15e813a376a750800000000000000
+      internalID: 6315862671768230889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_101
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f088d0cdf6dd9d50800000000000000
+      internalID: 6745784202221355248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_102
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3334e3758626ea930800000000000000
+      internalID: 4156367706389365555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_103
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 558
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e62874d0a528ab0800000000000000
+      internalID: -5007340822601765221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_104
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05057744277172eb0800000000000000
+      internalID: -4744797902869147568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_105
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 558
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da011a6cbecd94b0800000000000000
+      internalID: -5431958266910274855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_106
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 558
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea93b65e791baee0800000000000000
+      internalID: -1248876441253995804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_107
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d686850585a0acaf0800000000000000
+      internalID: -375476244510644115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_108
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 558
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8b21358d8f69c50800000000000000
+      internalID: 6671793505986328746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_109
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 558
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70a968c083ea5840800000000000000
+      internalID: 5213729660892455035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_110
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 551
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f524778388ff18910800000000000000
+      internalID: 1838031083471848031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_111
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 558
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212f282e229a96440800000000000000
+      internalID: 4929657234427933202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_112
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 558
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fd24c05d817cf60800000000000000
+      internalID: 8054433761888231212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_113
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 558
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bef49cea33297d0800000000000000
+      internalID: -2913209183160505516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_114
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 558
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f667d51679e956e00800000000000000
+      internalID: 1037409662189532783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_115
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 558
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3cd8765194e4b0800000000000000
+      internalID: -5412041051611578953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Europe_Main_Text_116
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 558
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d463ee46fc9c9e170800000000000000
+      internalID: 8208313688448185933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Europe_Main_Text_0: -7596602587374251907
+      01_Europe_Main_Text_1: -3010699075285968014
+      01_Europe_Main_Text_10: 4596816110052760702
+      01_Europe_Main_Text_100: 6315862671768230889
+      01_Europe_Main_Text_101: 6745784202221355248
+      01_Europe_Main_Text_102: 4156367706389365555
+      01_Europe_Main_Text_103: -5007340822601765221
+      01_Europe_Main_Text_104: -4744797902869147568
+      01_Europe_Main_Text_105: -5431958266910274855
+      01_Europe_Main_Text_106: -1248876441253995804
+      01_Europe_Main_Text_107: -375476244510644115
+      01_Europe_Main_Text_108: 6671793505986328746
+      01_Europe_Main_Text_109: 5213729660892455035
+      01_Europe_Main_Text_11: -5800438047052747694
+      01_Europe_Main_Text_110: 1838031083471848031
+      01_Europe_Main_Text_111: 4929657234427933202
+      01_Europe_Main_Text_112: 8054433761888231212
+      01_Europe_Main_Text_113: -2913209183160505516
+      01_Europe_Main_Text_114: 1037409662189532783
+      01_Europe_Main_Text_115: -5412041051611578953
+      01_Europe_Main_Text_116: 8208313688448185933
+      01_Europe_Main_Text_12: -1636743485744787642
+      01_Europe_Main_Text_13: -5525038304388192203
+      01_Europe_Main_Text_14: 5764994990220485033
+      01_Europe_Main_Text_15: 7789263677754477442
+      01_Europe_Main_Text_16: -5764478663504608241
+      01_Europe_Main_Text_17: -2923740083578116183
+      01_Europe_Main_Text_18: -4550324453679634467
+      01_Europe_Main_Text_19: 5622712327786558570
+      01_Europe_Main_Text_2: -6904456736063934333
+      01_Europe_Main_Text_20: -1861455504774858822
+      01_Europe_Main_Text_21: 5893365035864077467
+      01_Europe_Main_Text_22: 491590550677444481
+      01_Europe_Main_Text_23: 6428392758683091529
+      01_Europe_Main_Text_24: 2411044578874700449
+      01_Europe_Main_Text_25: -7235253597501498998
+      01_Europe_Main_Text_26: -1703545019655307718
+      01_Europe_Main_Text_27: -3806954050629112457
+      01_Europe_Main_Text_28: 820364076184896250
+      01_Europe_Main_Text_29: 3556956028678533242
+      01_Europe_Main_Text_3: -4354614370706538042
+      01_Europe_Main_Text_30: 862128440153690700
+      01_Europe_Main_Text_31: -2828338490481795189
+      01_Europe_Main_Text_32: 2062584710173746153
+      01_Europe_Main_Text_33: 2911048758452026300
+      01_Europe_Main_Text_34: 6895369787952068522
+      01_Europe_Main_Text_35: -388869035602948333
+      01_Europe_Main_Text_36: 6535200114027812613
+      01_Europe_Main_Text_37: -121946255604262149
+      01_Europe_Main_Text_38: 3684821375263364198
+      01_Europe_Main_Text_39: 386887004540182530
+      01_Europe_Main_Text_4: 1634363407634670895
+      01_Europe_Main_Text_40: -8934560060068706599
+      01_Europe_Main_Text_41: -8378287523752862893
+      01_Europe_Main_Text_42: 4648270213878992873
+      01_Europe_Main_Text_43: -4887441210711478021
+      01_Europe_Main_Text_44: -9062855514134534121
+      01_Europe_Main_Text_45: -1939436781042725447
+      01_Europe_Main_Text_46: -1271776311544236305
+      01_Europe_Main_Text_47: -6455475451726173677
+      01_Europe_Main_Text_48: 2190371697247739944
+      01_Europe_Main_Text_49: 2422386451214208356
+      01_Europe_Main_Text_5: -3706967411964673916
+      01_Europe_Main_Text_50: -2879427132752233670
+      01_Europe_Main_Text_51: -7438886240846350511
+      01_Europe_Main_Text_52: -5430692681290467934
+      01_Europe_Main_Text_53: 1930424685613291448
+      01_Europe_Main_Text_54: 1108286697599132796
+      01_Europe_Main_Text_55: 1089282795632818688
+      01_Europe_Main_Text_56: 1826563484489692974
+      01_Europe_Main_Text_57: -1091028321871934118
+      01_Europe_Main_Text_58: 1929450164345599066
+      01_Europe_Main_Text_59: -1238909598571401207
+      01_Europe_Main_Text_6: -4907532397758111465
+      01_Europe_Main_Text_60: -5000856456631801115
+      01_Europe_Main_Text_61: 6113254364899582335
+      01_Europe_Main_Text_62: 2497790937577899329
+      01_Europe_Main_Text_63: 2556158628090400549
+      01_Europe_Main_Text_64: -4155428787210000515
+      01_Europe_Main_Text_65: 5246716346859612662
+      01_Europe_Main_Text_66: -2159554828194254365
+      01_Europe_Main_Text_67: -6896076880836439905
+      01_Europe_Main_Text_68: -6473328613900547204
+      01_Europe_Main_Text_69: -4550789343962146302
+      01_Europe_Main_Text_7: -3658284708359592140
+      01_Europe_Main_Text_70: 8782397646015384605
+      01_Europe_Main_Text_71: 8773555845054466400
+      01_Europe_Main_Text_72: 496587205058230568
+      01_Europe_Main_Text_73: 6881863026649405439
+      01_Europe_Main_Text_74: 4212083687532615314
+      01_Europe_Main_Text_75: 6608818221271900880
+      01_Europe_Main_Text_76: 1267621495844130303
+      01_Europe_Main_Text_77: -8209674101875670732
+      01_Europe_Main_Text_78: 4596692521355363122
+      01_Europe_Main_Text_79: -8512633985135148904
+      01_Europe_Main_Text_8: -8542624599117848205
+      01_Europe_Main_Text_80: -8975874294346387399
+      01_Europe_Main_Text_81: 5545985398744982085
+      01_Europe_Main_Text_82: 4710540817905553022
+      01_Europe_Main_Text_83: -6533128320622265540
+      01_Europe_Main_Text_84: -6997547068186305390
+      01_Europe_Main_Text_85: -3594205236291420154
+      01_Europe_Main_Text_86: 3340655236629301512
+      01_Europe_Main_Text_87: -6610822596056869020
+      01_Europe_Main_Text_88: 4587000933643001455
+      01_Europe_Main_Text_89: 1092463786622034809
+      01_Europe_Main_Text_9: 7054912245170658680
+      01_Europe_Main_Text_90: 1783898709032992519
+      01_Europe_Main_Text_91: 179289262391849378
+      01_Europe_Main_Text_92: 6811558443720448571
+      01_Europe_Main_Text_93: -2389660832083921951
+      01_Europe_Main_Text_94: 4743374191667987381
+      01_Europe_Main_Text_95: 2024399706898353366
+      01_Europe_Main_Text_96: 3130329342451109103
+      01_Europe_Main_Text_97: -6634799259324804719
+      01_Europe_Main_Text_98: -8078219694439077795
+      01_Europe_Main_Text_99: 8001025151542985727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

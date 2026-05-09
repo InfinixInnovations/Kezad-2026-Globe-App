@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 5e0020f8f939fb848ba93f1f74842801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2461731173610437827
+    second: 02_Congo_title_0
+  - first:
+      213: 7839535963991163237
+    second: 02_Congo_title_1
+  - first:
+      213: 1071154205442197386
+    second: 02_Congo_title_2
+  - first:
+      213: -1808440309949386815
+    second: 02_Congo_title_3
+  - first:
+      213: 1038197585105585763
+    second: 02_Congo_title_4
+  - first:
+      213: 996907110812879027
+    second: 02_Congo_title_5
+  - first:
+      213: -4276049277438597662
+    second: 02_Congo_title_6
+  - first:
+      213: 7146696303869505923
+    second: 02_Congo_title_7
+  - first:
+      213: -2479653514210746286
+    second: 02_Congo_title_8
+  - first:
+      213: -2447802389495289581
+    second: 02_Congo_title_9
+  - first:
+      213: -7718991782827048810
+    second: 02_Congo_title_10
+  - first:
+      213: 2626663226704108634
+    second: 02_Congo_title_11
+  - first:
+      213: -361398107569190461
+    second: 02_Congo_title_12
+  - first:
+      213: -7030425836390494240
+    second: 02_Congo_title_13
+  - first:
+      213: 574469549241253396
+    second: 02_Congo_title_14
+  - first:
+      213: 7971004348460862166
+    second: 02_Congo_title_15
+  - first:
+      213: -7857156950880239340
+    second: 02_Congo_title_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_Congo_title_0
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 443
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33c1785a8c26ddd0800000000000000
+      internalID: -2461731173610437827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_1
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 443
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561c7917c60abcc60800000000000000
+      internalID: 7839535963991163237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 443
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a874c0b13118dde00800000000000000
+      internalID: 1071154205442197386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_3
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 443
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf28ff9e1127e6e0800000000000000
+      internalID: -1808440309949386815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_4
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 443
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36603eaf33b686e00800000000000000
+      internalID: 1038197585105585763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_5
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 443
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b800164cb9b5dd00800000000000000
+      internalID: 996907110812879027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_6
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 443
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5e43076db68a4c0800000000000000
+      internalID: -4276049277438597662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_7
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 443
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3813dbd6c6a2e2360800000000000000
+      internalID: 7146696303869505923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_8
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 443
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2506b6f3440869dd0800000000000000
+      internalID: -2479653514210746286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_9
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 443
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319e7cd12b8a70ed0800000000000000
+      internalID: -2447802389495289581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_10
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 443
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6904f68ded1a0e490800000000000000
+      internalID: -7718991782827048810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_11
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 443
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c974cb948c37420800000000000000
+      internalID: 2626663226704108634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_12
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 443
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c907dff55e0cfaf0800000000000000
+      internalID: -361398107569190461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_13
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 443
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef473a53f8ee6e90800000000000000
+      internalID: -7030425836390494240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_14
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 443
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ebdc8e20de8f700800000000000000
+      internalID: 574469549241253396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_15
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 443
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da8a150932be9e60800000000000000
+      internalID: 7971004348460862166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Congo_title_16
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 443
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411ca46d165c5f290800000000000000
+      internalID: -7857156950880239340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_Congo_title_0: -2461731173610437827
+      02_Congo_title_1: 7839535963991163237
+      02_Congo_title_10: -7718991782827048810
+      02_Congo_title_11: 2626663226704108634
+      02_Congo_title_12: -361398107569190461
+      02_Congo_title_13: -7030425836390494240
+      02_Congo_title_14: 574469549241253396
+      02_Congo_title_15: 7971004348460862166
+      02_Congo_title_16: -7857156950880239340
+      02_Congo_title_2: 1071154205442197386
+      02_Congo_title_3: -1808440309949386815
+      02_Congo_title_4: 1038197585105585763
+      02_Congo_title_5: 996907110812879027
+      02_Congo_title_6: -4276049277438597662
+      02_Congo_title_7: 7146696303869505923
+      02_Congo_title_8: -2479653514210746286
+      02_Congo_title_9: -2447802389495289581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
